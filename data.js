@@ -1,0 +1,3262 @@
+window.POETRY_DATA = {
+  "meta": {
+    "title": "臺北文學獎・古典律詩組詩 20 輪自寫自評演化檔案",
+    "subtitle": "對標第 25–28 屆官方《決審會議紀錄》評審標準｜含 AI 味扣分、格律檢核與末位淘汰紀錄",
+    "completed_rounds": 20,
+    "total_sets": 26,
+    "total_poems": 104,
+    "updated_at": "2026-12-25"
+  },
+  "timeline": [
+    {
+      "round": 0,
+      "label": "初始",
+      "avg_net": 66.5,
+      "avg_ai": 7.17,
+      "top1_net": 86.0,
+      "top1_id": "原#2",
+      "top1_title": "《城隅四詠》",
+      "cutline_net": 47.0,
+      "added_id": null,
+      "eliminated_id": null
+    },
+    {
+      "round": 1,
+      "label": "R1",
+      "avg_net": 73.08,
+      "avg_ai": 5.58,
+      "top1_net": 86.5,
+      "top1_id": "R1",
+      "top1_title": "《公館頂加夏夜四首》",
+      "cutline_net": 54.0,
+      "added_id": "R1",
+      "added_title": "《公館頂加夏夜四首》",
+      "added_net": 86.5,
+      "eliminated_id": "原#6",
+      "eliminated_title": "《北投四詠》",
+      "eliminated_net": 47.0
+    },
+    {
+      "round": 2,
+      "label": "R2",
+      "avg_net": 79.17,
+      "avg_ai": 4.17,
+      "top1_net": 90.5,
+      "top1_id": "R2",
+      "top1_title": "《城東早泳四首》",
+      "cutline_net": 67.0,
+      "added_id": "R2",
+      "added_title": "《城東早泳四首》",
+      "added_net": 90.5,
+      "eliminated_id": "原#3",
+      "eliminated_title": "《城南四記》",
+      "eliminated_net": 54.0
+    },
+    {
+      "round": 3,
+      "label": "R3",
+      "avg_net": 82.25,
+      "avg_ai": 3.92,
+      "top1_net": 90.5,
+      "top1_id": "R2",
+      "top1_title": "《城東早泳四首》",
+      "cutline_net": 69.0,
+      "added_id": "R3",
+      "added_title": "《大稻埕修鐘老鋪四首》",
+      "added_net": 85.5,
+      "eliminated_id": "原#4",
+      "eliminated_title": "《臺北歲暮四記》",
+      "eliminated_net": 67.0
+    },
+    {
+      "round": 4,
+      "label": "R4",
+      "avg_net": 85.75,
+      "avg_ai": 3.58,
+      "top1_net": 90.5,
+      "top1_id": "R2",
+      "top1_title": "《城東早泳四首》",
+      "cutline_net": 76.0,
+      "added_id": "R4",
+      "added_title": "《颱風夜守家四首》",
+      "added_net": 90.0,
+      "eliminated_id": "原#5",
+      "eliminated_title": "《臺北小記四首》",
+      "eliminated_net": 69.0
+    },
+    {
+      "round": 5,
+      "label": "R5",
+      "avg_net": 87.58,
+      "avg_ai": 2.5,
+      "top1_net": 90.5,
+      "top1_id": "R2",
+      "top1_title": "《城東早泳四首》",
+      "cutline_net": 85.5,
+      "added_id": "R5",
+      "added_title": "《市立醫院急診夜班四首》",
+      "added_net": 87.0,
+      "eliminated_id": "原#1",
+      "eliminated_title": "《臺北冬城四記》",
+      "eliminated_net": 76.0
+    },
+    {
+      "round": 6,
+      "label": "R6",
+      "avg_net": 88.08,
+      "avg_ai": 2.33,
+      "top1_net": 90.5,
+      "top1_id": "R2",
+      "top1_title": "《城東早泳四首》",
+      "cutline_net": 86.0,
+      "added_id": "R6",
+      "added_title": "《淡水線舊軌尋蹤四首》",
+      "added_net": 88.5,
+      "eliminated_id": "R3",
+      "eliminated_title": "《大稻埕修鐘老鋪四首》",
+      "eliminated_net": 85.5
+    },
+    {
+      "round": 7,
+      "label": "R7",
+      "avg_net": 89.33,
+      "avg_ai": 2.08,
+      "top1_net": 93.5,
+      "top1_id": "R7",
+      "top1_title": "《木柵茶山清明掃墓四首》",
+      "cutline_net": 86.5,
+      "added_id": "R7",
+      "added_title": "《木柵茶山清明掃墓四首》",
+      "added_net": 93.5,
+      "eliminated_id": "原#2",
+      "eliminated_title": "《城隅四詠》",
+      "eliminated_net": 86.0
+    },
+    {
+      "round": 8,
+      "label": "R8",
+      "avg_net": 90.58,
+      "avg_ai": 1.83,
+      "top1_net": 94.0,
+      "top1_id": "R8",
+      "top1_title": "《南機場老宅改建前夕四首》",
+      "cutline_net": 87.0,
+      "added_id": "R8",
+      "added_title": "《南機場老宅改建前夕四首》",
+      "added_net": 94.0,
+      "eliminated_id": "R1",
+      "eliminated_title": "《公館頂加夏夜四首》",
+      "eliminated_net": 86.5
+    },
+    {
+      "round": 9,
+      "label": "R9",
+      "avg_net": 91.58,
+      "avg_ai": 1.58,
+      "top1_net": 94.0,
+      "top1_id": "R8",
+      "top1_title": "《南機場老宅改建前夕四首》",
+      "cutline_net": 88.5,
+      "added_id": "R9",
+      "added_title": "《基隆河堤夜跑觀機四首》",
+      "added_net": 93.0,
+      "eliminated_id": "R5",
+      "eliminated_title": "《市立醫院急診夜班四首》",
+      "eliminated_net": 87.0
+    },
+    {
+      "round": 10,
+      "label": "R10",
+      "avg_net": 92.75,
+      "avg_ai": 1.42,
+      "top1_net": 95.5,
+      "top1_id": "R10",
+      "top1_title": "《華山舊酒廠冬雨看展四首》",
+      "cutline_net": 90.0,
+      "added_id": "R10",
+      "added_title": "《華山舊酒廠冬雨看展四首》",
+      "added_net": 95.5,
+      "eliminated_id": "R6",
+      "eliminated_title": "《淡水線舊軌尋蹤四首》",
+      "eliminated_net": 88.5
+    },
+    {
+      "round": 11,
+      "label": "R11",
+      "avg_net": 92.92,
+      "avg_ai": 1.42,
+      "top1_net": 95.5,
+      "top1_id": "R10",
+      "top1_title": "《華山舊酒廠冬雨看展四首》",
+      "cutline_net": 90.5,
+      "added_id": "R11",
+      "added_title": "《建國高架橋下週末花市四首》",
+      "added_net": 91.0,
+      "eliminated_id": "R4",
+      "eliminated_title": "《颱風夜守家四首》",
+      "eliminated_net": 90.0
+    },
+    {
+      "round": 12,
+      "label": "R12",
+      "avg_net": 93.58,
+      "avg_ai": 1.33,
+      "top1_net": 95.5,
+      "top1_id": "R10",
+      "top1_title": "《華山舊酒廠冬雨看展四首》",
+      "cutline_net": 91.0,
+      "added_id": "R12",
+      "added_title": "《臺大醫院舊館紅磚長廊陪病四首》",
+      "added_net": 94.5,
+      "eliminated_id": "R2",
+      "eliminated_title": "《城東早泳四首》",
+      "eliminated_net": 90.5
+    },
+    {
+      "round": 13,
+      "label": "R13",
+      "avg_net": 94.42,
+      "avg_ai": 1.17,
+      "top1_net": 96.0,
+      "top1_id": "R13",
+      "top1_title": "《永樂布市二樓觀裁四首》",
+      "cutline_net": 93.0,
+      "added_id": "R13",
+      "added_title": "《永樂布市二樓觀裁四首》",
+      "added_net": 96.0,
+      "eliminated_id": "R11",
+      "eliminated_title": "《建國高架橋下週末花市四首》",
+      "eliminated_net": 91.0
+    },
+    {
+      "round": 14,
+      "label": "R14",
+      "avg_net": 94.42,
+      "avg_ai": 1.17,
+      "top1_net": 96.0,
+      "top1_id": "R13",
+      "top1_title": "《永樂布市二樓觀裁四首》",
+      "cutline_net": 93.0,
+      "added_id": "R14",
+      "added_title": "《景美溪晨霧觀拳聽鳥四首》",
+      "added_net": 85.0,
+      "eliminated_id": "R14",
+      "eliminated_title": "《景美溪晨霧觀拳聽鳥四首》",
+      "eliminated_net": 85.0
+    },
+    {
+      "round": 15,
+      "label": "R15",
+      "avg_net": 94.42,
+      "avg_ai": 1.17,
+      "top1_net": 96.0,
+      "top1_id": "R13",
+      "top1_title": "《永樂布市二樓觀裁四首》",
+      "cutline_net": 93.0,
+      "added_id": "R15",
+      "added_title": "《西門町老戲院雨夜散場四首》",
+      "added_net": 91.5,
+      "eliminated_id": "R15",
+      "eliminated_title": "《西門町老戲院雨夜散場四首》",
+      "eliminated_net": 91.5
+    },
+    {
+      "round": 16,
+      "label": "R16",
+      "avg_net": 94.42,
+      "avg_ai": 1.17,
+      "top1_net": 96.0,
+      "top1_id": "R13",
+      "top1_title": "《永樂布市二樓觀裁四首》",
+      "cutline_net": 93.0,
+      "added_id": "R16",
+      "added_title": "《士林夜市凌晨洗街四首》",
+      "added_net": 90.5,
+      "eliminated_id": "R16",
+      "eliminated_title": "《士林夜市凌晨洗街四首》",
+      "eliminated_net": 90.5
+    },
+    {
+      "round": 17,
+      "label": "R17",
+      "avg_net": 94.42,
+      "avg_ai": 1.17,
+      "top1_net": 96.0,
+      "top1_id": "R13",
+      "top1_title": "《永樂布市二樓觀裁四首》",
+      "cutline_net": 93.0,
+      "added_id": "R17",
+      "added_title": "《溫州街桂巷夜訪舊書肆四首》",
+      "added_net": 88.0,
+      "eliminated_id": "R17",
+      "eliminated_title": "《溫州街桂巷夜訪舊書肆四首》",
+      "eliminated_net": 88.0
+    },
+    {
+      "round": 18,
+      "label": "R18",
+      "avg_net": 94.42,
+      "avg_ai": 1.17,
+      "top1_net": 96.0,
+      "top1_id": "R13",
+      "top1_title": "《永樂布市二樓觀裁四首》",
+      "cutline_net": 93.0,
+      "added_id": "R18",
+      "added_title": "《夏夜登象山望信義燈火四首》",
+      "added_net": 87.0,
+      "eliminated_id": "R18",
+      "eliminated_title": "《夏夜登象山望信義燈火四首》",
+      "eliminated_net": 87.0
+    },
+    {
+      "round": 19,
+      "label": "R19",
+      "avg_net": 95.0,
+      "avg_ai": 1.17,
+      "top1_net": 96.5,
+      "top1_id": "R19",
+      "top1_title": "《萬華青草巷尋藥問疾四首》",
+      "cutline_net": 93.5,
+      "added_id": "R19",
+      "added_title": "《萬華青草巷尋藥問疾四首》",
+      "added_net": 96.5,
+      "eliminated_id": "R9",
+      "eliminated_title": "《基隆河堤夜跑觀機四首》",
+      "eliminated_net": 93.0
+    },
+    {
+      "round": 20,
+      "label": "R20",
+      "avg_net": 95.0,
+      "avg_ai": 1.17,
+      "top1_net": 96.5,
+      "top1_id": "R19",
+      "top1_title": "《萬華青草巷尋藥問疾四首》",
+      "cutline_net": 93.5,
+      "added_id": "R20",
+      "added_title": "《關渡宮前冬日觀鳥候潮四首》",
+      "added_net": 89.0,
+      "eliminated_id": "R20",
+      "eliminated_title": "《關渡宮前冬日觀鳥候潮四首》",
+      "eliminated_net": 89.0
+    }
+  ],
+  "eliminations": [
+    {
+      "round": 1,
+      "round_code": "R1",
+      "added_id": "R1",
+      "added_title": "《公館頂加夏夜四首》",
+      "added_type": 7,
+      "added_net": 86.5,
+      "eliminated_id": "原#6",
+      "eliminated_title": "《北投四詠》",
+      "eliminated_type": 7,
+      "eliminated_origin": "初始六組",
+      "eliminated_base": 59.0,
+      "eliminated_ai": 12.0,
+      "eliminated_net": 47.0,
+      "reason": "格律全面崩壞（六連仄、仄韻出韻）、四首全押十一尤且重字重韻嚴重、跨組整句撞句，模板型 AI 味全場最重（扣 12 分）。"
+    },
+    {
+      "round": 2,
+      "round_code": "R2",
+      "added_id": "R2",
+      "added_title": "《城東早泳四首》",
+      "added_type": 5,
+      "added_net": 90.5,
+      "eliminated_id": "原#3",
+      "eliminated_title": "《城南四記》",
+      "eliminated_type": 7,
+      "eliminated_origin": "初始六組",
+      "eliminated_base": 64.0,
+      "eliminated_ai": 10.0,
+      "eliminated_net": 54.0,
+      "reason": "其三混押八庚、九青、十蒸嚴重出韻，四首多處出律失粘、「認三更」時間矛盾，且反覆套用「最是／唯有」模板，AI 味扣 10 分。"
+    },
+    {
+      "round": 3,
+      "round_code": "R3",
+      "added_id": "R3",
+      "added_title": "《大稻埕修鐘老鋪四首》",
+      "added_type": 7,
+      "added_net": 85.5,
+      "eliminated_id": "原#4",
+      "eliminated_title": "《臺北歲暮四記》",
+      "eliminated_type": 7,
+      "eliminated_origin": "初始六組",
+      "eliminated_base": 72.0,
+      "eliminated_ai": 5.0,
+      "eliminated_net": 67.0,
+      "reason": "雖具在地畫面感，但四首皆有致命格律硬傷（奇數句收平、孤平、重字與湊韻），且尾聯殘留「唯有／最是」模板。"
+    },
+    {
+      "round": 4,
+      "round_code": "R4",
+      "added_id": "R4",
+      "added_title": "《颱風夜守家四首》",
+      "added_type": 5,
+      "added_net": 90.0,
+      "eliminated_id": "原#5",
+      "eliminated_title": "《臺北小記四首》",
+      "eliminated_type": 5,
+      "eliminated_origin": "初始六組",
+      "eliminated_base": 73.0,
+      "eliminated_ai": 4.0,
+      "eliminated_net": 69.0,
+      "reason": "生活氣息親切，但格律硬傷明顯（「黃狗」仄韻出韻、四連仄、孤平與重字）且有白話直譯感。"
+    },
+    {
+      "round": 5,
+      "round_code": "R5",
+      "added_id": "R5",
+      "added_title": "《市立醫院急診夜班四首》",
+      "added_type": 7,
+      "added_net": 87.0,
+      "eliminated_id": "原#1",
+      "eliminated_title": "《臺北冬城四記》",
+      "eliminated_type": 7,
+      "eliminated_origin": "初始六組",
+      "eliminated_base": 85.0,
+      "eliminated_ai": 9.0,
+      "eliminated_net": 76.0,
+      "reason": "格律雖嚴謹合律，但屬典型「高階文藝 AI 味」：高頻憂鬱安全牌堆疊且四首皆為標準抒情昇華結尾，遭 AI 味重扣 9 分後出局。"
+    },
+    {
+      "round": 6,
+      "round_code": "R6",
+      "added_id": "R6",
+      "added_title": "《淡水線舊軌尋蹤四首》",
+      "added_type": 7,
+      "added_net": 88.5,
+      "eliminated_id": "R3",
+      "eliminated_title": "《大稻埕修鐘老鋪四首》",
+      "eliminated_type": 7,
+      "eliminated_origin": "第一階段 (R1-R10)",
+      "eliminated_base": 89.0,
+      "eliminated_ai": 3.5,
+      "eliminated_net": 85.5,
+      "reason": "雖格律無誤且「父遺舊錶」動人，但「老職人無後繼承」落入經典懷舊母題，AI 味扣 3.5 分後於第 6 輪出局。"
+    },
+    {
+      "round": 7,
+      "round_code": "R7",
+      "added_id": "R7",
+      "added_title": "《木柵茶山清明掃墓四首》",
+      "added_type": 5,
+      "added_net": 93.5,
+      "eliminated_id": "原#2",
+      "eliminated_title": "《城隅四詠》",
+      "eliminated_type": 5,
+      "eliminated_origin": "初始六組",
+      "eliminated_base": 89.0,
+      "eliminated_ai": 3.0,
+      "eliminated_net": 86.0,
+      "reason": "原六組中撐到第 7 輪的最後倖存者；雖五律凝練，但尾聯結構過於對稱且實存個人體感不及後期新作。"
+    },
+    {
+      "round": 8,
+      "round_code": "R8",
+      "added_id": "R8",
+      "added_title": "《南機場老宅改建前夕四首》",
+      "added_type": 7,
+      "added_net": 94.0,
+      "eliminated_id": "R1",
+      "eliminated_title": "《公館頂加夏夜四首》",
+      "eliminated_type": 7,
+      "eliminated_origin": "第一階段 (R1-R10)",
+      "eliminated_base": 89.0,
+      "eliminated_ai": 2.5,
+      "eliminated_net": 86.5,
+      "reason": "租屋細節真實機趣（「半壁黴紋替我留」），但格局偏向日常瑣記且偏實多於虛，在精英池中不敵格局更深的新作。"
+    },
+    {
+      "round": 9,
+      "round_code": "R9",
+      "added_id": "R9",
+      "added_title": "《基隆河堤夜跑觀機四首》",
+      "added_type": 5,
+      "added_net": 93.0,
+      "eliminated_id": "R5",
+      "eliminated_title": "《市立醫院急診夜班四首》",
+      "eliminated_type": 7,
+      "eliminated_origin": "第一階段 (R1-R10)",
+      "eliminated_base": 89.5,
+      "eliminated_ai": 2.5,
+      "eliminated_net": 87.0,
+      "reason": "現場張力強，但「數字螢屏」偏直譯且具職人四部曲設計感，於第 9 輪精英互咬中微幅落敗。"
+    },
+    {
+      "round": 10,
+      "round_code": "R10",
+      "added_id": "R10",
+      "added_title": "《華山舊酒廠冬雨看展四首》",
+      "added_type": 7,
+      "added_net": 95.5,
+      "eliminated_id": "R6",
+      "eliminated_title": "《淡水線舊軌尋蹤四首》",
+      "eliminated_type": 7,
+      "eliminated_origin": "第一階段 (R1-R10)",
+      "eliminated_base": 91.0,
+      "eliminated_ai": 2.5,
+      "eliminated_net": 88.5,
+      "reason": "歷史地景考據精準，但四首反覆「昔／今」排比結構稍顯機械工整，AI 味扣 2.5 分後於第 10 輪止步。"
+    },
+    {
+      "round": 11,
+      "round_code": "R11",
+      "added_id": "R11",
+      "added_title": "《建國高架橋下週末花市四首》",
+      "added_type": 7,
+      "added_net": 91.0,
+      "eliminated_id": "R4",
+      "eliminated_title": "《颱風夜守家四首》",
+      "eliminated_type": 5,
+      "eliminated_origin": "第一階段 (R1-R10)",
+      "eliminated_base": 92.0,
+      "eliminated_ai": 2.0,
+      "eliminated_net": 90.0,
+      "reason": "雖真切親切，但「玻戶」生造縮寫被視為雅俗瑕疵，進入第 11 輪精英池後率先遭汰換。"
+    },
+    {
+      "round": 12,
+      "round_code": "R12",
+      "added_id": "R12",
+      "added_title": "《臺大醫院舊館紅磚長廊陪病四首》",
+      "added_type": 5,
+      "added_net": 94.5,
+      "eliminated_id": "R2",
+      "eliminated_title": "《城東早泳四首》",
+      "eliminated_type": 5,
+      "eliminated_origin": "第一階段 (R1-R10)",
+      "eliminated_base": 92.0,
+      "eliminated_ai": 1.5,
+      "eliminated_net": 90.5,
+      "reason": "題材清巧新鮮、五律凝練，但格局偏小品，在第二世代高強度競爭中讓位給更具生命重量的新作。"
+    },
+    {
+      "round": 13,
+      "round_code": "R13",
+      "added_id": "R13",
+      "added_title": "《永樂布市二樓觀裁四首》",
+      "added_type": 7,
+      "added_net": 96.0,
+      "eliminated_id": "R11",
+      "eliminated_title": "《建國高架橋下週末花市四首》",
+      "eliminated_type": 7,
+      "eliminated_origin": "第二階段 (R11-R20)",
+      "eliminated_base": 93.0,
+      "eliminated_ai": 2.0,
+      "eliminated_net": 91.0,
+      "reason": "未能進入領先群（淨分 91.0，未達前段班 93.0 以上門檻）：整體偏向「時間線＋人物素描」的紀實導覽寫法，雖有鮮活在地細節與佳句，但後段收束偏柔順安全，缺乏貫穿全組的歷史縱深或深層生命張力，較難與頂尖組詩抗衡。"
+    },
+    {
+      "round": 14,
+      "round_code": "R14",
+      "added_id": "R14",
+      "added_title": "《景美溪晨霧觀拳聽鳥四首》",
+      "added_type": 5,
+      "added_net": 85.0,
+      "eliminated_id": "R14",
+      "eliminated_title": "《景美溪晨霧觀拳聽鳥四首》",
+      "eliminated_type": 5,
+      "eliminated_origin": "第二階段 (R11-R20)",
+      "eliminated_base": 89.5,
+      "eliminated_ai": 4.5,
+      "eliminated_net": 85.0,
+      "reason": "明確淘汰（淨分 85.0，本批最低）：AI 二元對立結構套板過重（四首反覆演繹「都市急躁 vs 老人慢閒」同一公式），且在地肌理稀薄，移除標題與小序後幾乎無法辨識為景美溪與臺北。"
+    },
+    {
+      "round": 15,
+      "round_code": "R15",
+      "added_id": "R15",
+      "added_title": "《西門町老戲院雨夜散場四首》",
+      "added_type": 7,
+      "added_net": 91.5,
+      "eliminated_id": "R15",
+      "eliminated_title": "《西門町老戲院雨夜散場四首》",
+      "eliminated_type": 7,
+      "eliminated_origin": "第二階段 (R11-R20)",
+      "eliminated_base": 93.5,
+      "eliminated_ai": 2.0,
+      "eliminated_net": 91.5,
+      "reason": "邊緣淘汰（淨分 91.5，勝於原池末段 R2/R4，但未能突破 93.0 領先門檻）：前三首具備 94 分以上實力，惜其四明顯鬆懈湊篇、流於散場文藝餘韻套路，且跨首意象詞複疊拉低整體完成度。"
+    },
+    {
+      "round": 16,
+      "round_code": "R16",
+      "added_id": "R16",
+      "added_title": "《士林夜市凌晨洗街四首》",
+      "added_type": 5,
+      "added_net": 90.5,
+      "eliminated_id": "R16",
+      "eliminated_title": "《士林夜市凌晨洗街四首》",
+      "eliminated_type": 5,
+      "eliminated_origin": "第二階段 (R11-R20)",
+      "eliminated_base": 93.0,
+      "eliminated_ai": 2.5,
+      "eliminated_net": 90.5,
+      "reason": "邊緣淘汰（淨分 90.5，與原第 5 名 R2 持平，尚不足以擠進前段決選）：切入視角極佳且前二首生猛，但後二首漸轉說教式城市頌歌（「見城心」「喚市蘇」），收束清淺且跨首重字偏多。"
+    },
+    {
+      "round": 17,
+      "round_code": "R17",
+      "added_id": "R17",
+      "added_title": "《溫州街桂巷夜訪舊書肆四首》",
+      "added_type": 7,
+      "added_net": 88.0,
+      "eliminated_id": "R17",
+      "eliminated_title": "《溫州街桂巷夜訪舊書肆四首》",
+      "eliminated_type": 7,
+      "eliminated_origin": "第二階段 (R11-R20)",
+      "eliminated_base": 92.0,
+      "eliminated_ai": 4.0,
+      "eliminated_net": 88.0,
+      "reason": "明確淘汰（淨分 88.0）：雖有數聯極具光彩之警句，但四首機械重複「豪宅高樓冷酷 vs 矮屋古書溫暖」的單一對比模板，其三明顯湊篇說理，AI 結構對稱與高頻詞重複痕跡過重。"
+    },
+    {
+      "round": 18,
+      "round_code": "R18",
+      "added_id": "R18",
+      "added_title": "《夏夜登象山望信義燈火四首》",
+      "added_type": 5,
+      "added_net": 87.0,
+      "eliminated_id": "R18",
+      "eliminated_title": "《夏夜登象山望信義燈火四首》",
+      "eliminated_type": 5,
+      "eliminated_origin": "第二階段 (R11-R20)",
+      "eliminated_base": 90.5,
+      "eliminated_ai": 3.5,
+      "eliminated_net": 87.0,
+      "reason": "明確淘汰（淨分 87.0）：組詩水準起伏過大，除其三具當代銳度外，其餘三首漸入山林清高說理與一般登高夜景套語，其四尤見平庸，整體 AI 慣性收尾痕跡明顯。"
+    },
+    {
+      "round": 19,
+      "round_code": "R19",
+      "added_id": "R19",
+      "added_title": "《萬華青草巷尋藥問疾四首》",
+      "added_type": 7,
+      "added_net": 96.5,
+      "eliminated_id": "R9",
+      "eliminated_title": "《基隆河堤夜跑觀機四首》",
+      "eliminated_type": 5,
+      "eliminated_origin": "第一階段 (R1-R10)",
+      "eliminated_base": 94.0,
+      "eliminated_ai": 1.0,
+      "eliminated_net": 93.0,
+      "reason": "雖格律精良且跨首零高頻字，但格局偏個人日常紓壓，在第 19 輪遭遇《萬華青草巷》（96.5）強襲後以 93.0 分惜敗出局。"
+    },
+    {
+      "round": 20,
+      "round_code": "R20",
+      "added_id": "R20",
+      "added_title": "《關渡宮前冬日觀鳥候潮四首》",
+      "added_type": 5,
+      "added_net": 89.0,
+      "eliminated_id": "R20",
+      "eliminated_title": "《關渡宮前冬日觀鳥候潮四首》",
+      "eliminated_type": 5,
+      "eliminated_origin": "第二階段 (R11-R20)",
+      "eliminated_base": 91.5,
+      "eliminated_ai": 2.5,
+      "eliminated_net": 89.0,
+      "reason": "淘汰（淨分 89.0）：工整清雅但偏向生態風景寫生手冊，其三近乎純古典山水漁舟套景，缺乏令人動容的生命體感、人情溫度或當代思辨張力，難以在決審脫穎而出。"
+    }
+  ],
+  "top6": [
+    {
+      "id": "R19",
+      "title": "《萬華青草巷尋藥問疾四首》",
+      "type": 7,
+      "origin": "第二階段 (R11-R20)",
+      "preface": "盆地多濕，連旬倦怠，遂轉西昌街側青草巷尋方。見竹篩曝草、苦釜騰煙，老肆問疾如常，感而賦此四律。",
+      "poems": [
+        {
+          "subtitle": "其一",
+          "rhyme": "下平七陽",
+          "lines": [
+            "積濕侵肌眠未穩",
+            "曲穿窄巷滿襟香",
+            "竹篩曝午翻青艾",
+            "麻索懸陰束野桑",
+            "帶土根鬚猶認嶺",
+            "度簷煙篆半依牆",
+            "迎風一嗅胸先豁",
+            "早識群峰即藥方"
+          ]
+        },
+        {
+          "subtitle": "其二",
+          "rhyme": "上平十一真",
+          "lines": [
+            "銅鍋晝沸騰濃霧",
+            "一盞烏漿入口辛",
+            "市販停肩揩熱額",
+            "工徒仰首潤焦唇",
+            "甘腴易助心頭火",
+            "苦澀翻生舌底津",
+            "飲罷單衫初透汗",
+            "由來草木不諛人"
+          ]
+        },
+        {
+          "subtitle": "其三",
+          "rhyme": "下平八庚",
+          "lines": [
+            "瘴雨曾迷三邑渡",
+            "靈籤分劑活民生",
+            "藥櫥密格題鄉語",
+            "舊秤銀星辨重輕",
+            "診簿難名筋骨倦",
+            "巷翁細問起居平",
+            "朱繩繫緊丁寧簡",
+            "慢火徐煎趁暖傾"
+          ]
+        },
+        {
+          "subtitle": "其四",
+          "rhyme": "上平一東",
+          "lines": [
+            "攜囊步出西昌暮",
+            "歸路車流捲北風",
+            "皺葉入湯還故態",
+            "荒山隨氣滿居中",
+            "豈期寸草沉疴去",
+            "但得微溫百脈通",
+            "瓷碗啜殘簷雨細",
+            "餘芬著枕夜初空"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 25.0,
+        "reality": 24.5,
+        "structure": 19.5,
+        "diction": 14.0,
+        "resonance": 14.5,
+        "base": 97.5,
+        "ai_penalty": 1.0,
+        "net": 96.5
+      },
+      "strengths": "七律格律精嚴零硬傷，章法自「入巷聞香—街邊飲茶—問疾溯史—歸家煎藥」一氣流轉，毫無機械對稱。在地歷史與庶民肌理深厚入骨：「瘴雨曾迷三邑渡，靈籤分劑活民生」直溯艋舺三邑開墾求藥籤史脈；「市販停肩揩熱額，工徒仰首潤焦唇」「藥櫥密格題鄉語，舊秤銀星辨重輕」活現西昌街日常；「診簿難名筋骨倦，巷翁細問起居平」精準寫出當代慢性疲勞與庶民溫情。警句迭出，「由來草木不諛人」風骨奇崛，「皺葉入湯還故態，荒山隨氣滿居中」化實為虛、奇思絕妙，尾聯節制溫厚，真人名家手筆。",
+      "weaknesses": "近乎無瑕，唯其四「荒山隨氣滿居中」之「居中」一詞略覺小拗以就一東韻，稍不如全組其餘句法渾然天成；「簷」「巷」各二見，屬極微瑕疵。",
+      "elimination_reason": "強烈建議晉級並暫居新科榜首（淨分 96.5，超越原第 1 名 R10 95.5）：全組四首無一弱章，兼融歷史縱深、庶民現場、當代亞健康身體感與東坡式奇思警句，去盡對仗套板與 AI 昇華腔，格律零瑕。",
+      "status": "surviving",
+      "rank": 1,
+      "eliminated_round": null
+    },
+    {
+      "id": "R13",
+      "title": "《永樂布市二樓觀裁四首》",
+      "type": 7,
+      "origin": "第二階段 (R11-R20)",
+      "preface": "迪化永樂樓二層，布肆鱗次。老裁縫據案運剪，自戲袍嫁衣以至時裝新製，寸尺間見一城經緯遞嬗，賦此四章。",
+      "poems": [
+        {
+          "subtitle": "其一・登樓布陣",
+          "rhyme": "下平七陽",
+          "lines": [
+            "拾級乍辭魚市沸",
+            "推門萬軸暗生涼",
+            "靛棉素葛堆成壑",
+            "碎樣朱籤綴滿廊",
+            "渡口百年通賈舶",
+            "樓中一尺定衣裳",
+            "摩肩各抱新綢去",
+            "轉角初聞鐵剪忙"
+          ]
+        },
+        {
+          "subtitle": "其二・畫粉運剪",
+          "rhyme": "上平十一真",
+          "lines": [
+            "攤綾畫粉勾腰勢",
+            "老剪徐游斷縷勻",
+            "指繭久磨烏鐵暖",
+            "熨煙時拂鬢絲銀",
+            "白痕原待成衣拭",
+            "直幅翻從減寸親",
+            "大肆千衫同一式",
+            "此間偏恤不齊身"
+          ]
+        },
+        {
+          "subtitle": "其三・戲袍新製",
+          "rhyme": "下平一先",
+          "lines": [
+            "戲壁盤龍金未褪",
+            "案頭幻稿色爭鮮",
+            "梨園水袖鑲花錦",
+            "劇社玄披襯革肩",
+            "老眼不諳奇俠號",
+            "寸心只問領襟圓",
+            "試裝對鏡翻身笑",
+            "滿架雲袍影亦翩"
+          ]
+        },
+        {
+          "subtitle": "其四・旗袍嫁衣",
+          "rhyme": "下平八庚",
+          "lines": [
+            "嫁袍已減繁金繡",
+            "只揀冰綃素色清",
+            "略放高襟容笑語",
+            "微寬裙幅展輕盈",
+            "黃箋舊錄慈親度",
+            "彩線新牽愛女盟",
+            "懷抱暖縑辭布肆",
+            "城隍廟外暮燈明"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 25.0,
+        "reality": 24.5,
+        "structure": 19.0,
+        "diction": 14.5,
+        "resonance": 14.0,
+        "base": 97.0,
+        "ai_penalty": 1.0,
+        "net": 96.0
+      },
+      "strengths": "格律零瑕，七律對仗流轉自然。臺北大稻埕在地肌理無可替代：其一「拾級乍辭魚市沸，推門萬軸暗生涼」寫活永樂市場一樓魚市、二樓布市的真實切換；其二「白痕原待成衣拭，直幅翻從減寸親」煉意精微，結聯「大肆千衫同一式，此間偏恤不齊身」以標準化工業成衣反襯老裁縫體恤身體差異的溫情，堪稱年度警句；其三將傳統戲袍與當代 Cosplay 訂製並置（「老眼不諳奇俠號，寸心只問領襟圓」），現代事物轉譯極其雅馴；其四以母女尺寸舊箋呼應霞海城隍廟暮燈，首尾呼應渾成。",
+      "weaknesses": "其一頸聯「渡口百年通賈舶，樓中一尺定衣裳」稍近大稻埕歷史書寫之常見語路；其四寫新娘輕旗袍雖溫馨妥貼，但收束氣勢與思辨張力較其二、其三略顯柔緩圓滿。",
+      "elimination_reason": "強烈建議晉級榜首群（淨分 96.0，微幅超越原第 1 名 R10 95.5）：當代轉譯巧思、在地精準度與人道關懷兼具，僅於整體蒼茫縱深與奇警老辣度略遜 R19 半分。",
+      "status": "surviving",
+      "rank": 2,
+      "eliminated_round": null
+    },
+    {
+      "id": "R10",
+      "title": "《華山舊酒廠冬雨看展四首》",
+      "type": 7,
+      "origin": "第一階段 (R1-R10)",
+      "preface": "華山昔為臺北酒廠，百年磚壁猶存，今闢為文創園地，冬雨遊人如織。步覽其間，念麴香與商氣之遞嬗，成七律四首。",
+      "poems": [
+        {
+          "subtitle": "其一・紅磚入口",
+          "rhyme": "上平十三元",
+          "lines": [
+            "百載紅磚鎖舊門",
+            "冬霖細洗堞牆痕",
+            "當年釀甕餘糟絕",
+            "此日懸幡逐雨翻",
+            "老樹盤根穿破牖",
+            "遊人撐傘競聲喧",
+            "高囪久息濃煙氣",
+            "冷看摩肩聚晚昏"
+          ]
+        },
+        {
+          "subtitle": "其二・廠內展間",
+          "rhyme": "下平十二侵",
+          "lines": [
+            "拱樑挑宇暗幽深",
+            "白壁垂縑照客心",
+            "昔苦勞工蒸麴汗",
+            "今憑雅士擲兼金",
+            "銀機競攝留浮影",
+            "解說輕吟隔世音",
+            "欲覓槽頭醇冽味",
+            "空餘焙豆襲羅襟"
+          ]
+        },
+        {
+          "subtitle": "其三・文創市集",
+          "rhyme": "下平四豪",
+          "lines": [
+            "簷廊避雨聚兒曹",
+            "木架陳編價漸高",
+            "舊鐵重熔稱復古",
+            "新瓷仿缺擬風騷",
+            "當塗粉飾消殘史",
+            "一紙雕箋贖歲勞",
+            "莫笑浮華聊自慰",
+            "紅塵隔院暫離牢"
+          ]
+        },
+        {
+          "subtitle": "其四・暮出草坪",
+          "rhyme": "上平八齊",
+          "lines": [
+            "出館天陰濕霧低",
+            "廣場草軟印殘泥",
+            "高橋晚騎連朱練",
+            "古驛荒垣隱日西",
+            "麴韻消磨歸冊籍",
+            "商潮翻湧換招題",
+            "收箋踏潦循街去",
+            "百歲磚紅雨色齊"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 25.0,
+        "reality": 24.0,
+        "structure": 19.0,
+        "diction": 14.5,
+        "resonance": 14.5,
+        "base": 97.0,
+        "ai_penalty": 1.5,
+        "net": 95.5
+      },
+      "strengths": "貫通百年工業史與當代文創消費，兼得比興反諷與溫厚轉折，格律零瑕。",
+      "weaknesses": "四首略帶今昔對照結構感；其二末句用「空餘」略近熟語。",
+      "elimination_reason": "第一階段（前 10 輪）總冠軍，至第 20 輪仍穩守前三名。",
+      "status": "surviving",
+      "rank": 3,
+      "eliminated_round": null
+    },
+    {
+      "id": "R12",
+      "title": "《臺大醫院舊館紅磚長廊陪病四首》",
+      "type": 5,
+      "origin": "第二階段 (R11-R20)",
+      "preface": "臺大醫院西址舊館，赤磚拱廊逾百年矣。歲冬陪親疾宿此，夜臥摺榻，嗅藥氣而聽更聲，曉見日影穿磚，因成五律四首。",
+      "poems": [
+        {
+          "subtitle": "其一・赤磚拱廊",
+          "rhyme": "下平八庚",
+          "lines": [
+            "百載紅磚厚",
+            "迴廊列拱橫",
+            "雨痕侵冷砌",
+            "輪響繞深更",
+            "生死歸同宇",
+            "榮枯閱一城",
+            "此來非訪古",
+            "燈下脈難平"
+          ]
+        },
+        {
+          "subtitle": "其二・深夜摺榻",
+          "rhyme": "下平十一尤",
+          "lines": [
+            "夜闌支摺榻",
+            "蜷臥近床頭",
+            "藥液懸瓶落",
+            "廊光貼壁浮",
+            "耳牽微喘動",
+            "身警淺眠休",
+            "默數殘宵緩",
+            "無驚即所求"
+          ]
+        },
+        {
+          "subtitle": "其三・藥氣夜步",
+          "rhyme": "上平一東",
+          "lines": [
+            "藥氣沾衣冷",
+            "長廊四鼓空",
+            "院榕含露濕",
+            "磚柱映燈紅",
+            "苦味循階聚",
+            "清風度拱通",
+            "一牆分病健",
+            "危脆此身同"
+          ]
+        },
+        {
+          "subtitle": "其四・晨窗日影",
+          "rhyme": "下平二蕭",
+          "lines": [
+            "曉光穿木牖",
+            "寒色向晨消",
+            "雀語喧庭樹",
+            "車聲湧市潮",
+            "飲湯微汗出",
+            "梳鬢白絲飄",
+            "日影移朱拱",
+            "人間又一朝"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 24.5,
+        "reality": 24.0,
+        "structure": 19.0,
+        "diction": 13.5,
+        "resonance": 14.5,
+        "base": 95.5,
+        "ai_penalty": 1.0,
+        "net": 94.5
+      },
+      "strengths": "五律格律零硬傷，換韻（八庚、十一尤、一東、二蕭）精準。全組毫無矯飾與文藝腔，生命痛感直擊人心：其一「此來非訪古，燈下脈難平」一筆翻轉百年紅磚古蹟的審美距離；其二「耳牽微喘動，身警淺眠休」「無驚即所求」寫陪病者神經緊繃的真實體感，字字血肉；其三「一牆分病健，危脆此身同」實中有虛；其四「飲湯微汗出，梳鬢白絲飄」細節動人，末句「日影移朱拱，人間又一朝」以景結情，蒼茫溫厚。",
+      "weaknesses": "五律篇幅內跨首核心意象字重複略頻（「廊」見於前三首，「拱」見於其一、三、四，「磚」「燈」「藥」各二見），字面變化略受侷限；其三中二聯「院榕含露濕，磚柱映燈紅。苦味循階聚，清風度拱通」較其二略顯工整寫景。",
+      "elimination_reason": "建議晉級前段班（淨分 94.5，超越原池五律基準 R7 93.5 與 R8 94.0）：情感真摯沉痛、近乎零 AI 腔，惟因跨首實字略複且社會歷史廣度不及七律大題，微遜於 R19 與 R13。",
+      "status": "surviving",
+      "rank": 4,
+      "eliminated_round": null
+    },
+    {
+      "id": "R8",
+      "title": "《南機場老宅改建前夕四首》",
+      "type": 7,
+      "origin": "第一階段 (R1-R10)",
+      "preface": "南機場整宅建於民國五十年代，今議都更未決，巷內猶有義工送餐、老鄰守望。秋暮過此，感而作四律。",
+      "poems": [
+        {
+          "subtitle": "其一・整宅迴廊",
+          "rhyme": "上平十灰",
+          "lines": [
+            "六秩灰樓窄戶開",
+            "螺梯曲折步聲來",
+            "中庭曝被懸竿密",
+            "暗井滋陰滿砌苔",
+            "壁上紅箋傳改築",
+            "門前白首數輪回",
+            "猶聞隔院烹蔬語",
+            "不管移居限日催"
+          ]
+        },
+        {
+          "subtitle": "其二・義工送餐",
+          "rhyme": "下平七陽",
+          "lines": [
+            "午灶煙升巷裡忙",
+            "分餐逐戶遞溫香",
+            "銀翁啟鎖寒暄熟",
+            "里佐登階笑語詳",
+            "一菜雖微存守望",
+            "鄰情未許任炎涼",
+            "將遷最慮誰相顧",
+            "記取門牌歲月長"
+          ]
+        },
+        {
+          "subtitle": "其三・夜攤餘味",
+          "rhyme": "上平四支",
+          "lines": [
+            "牌樓燈啟晚風吹",
+            "十步蒸籠裊細絲",
+            "巧手揉團翻熱餅",
+            "清湯沸鼎溢鮮滋",
+            "銅錢不漲留貧客",
+            "鐵勺頻添恤暮遲",
+            "縱使明朝新廈起",
+            "人間溫飽莫輕移"
+          ]
+        },
+        {
+          "subtitle": "其四・估價與留念",
+          "rhyme": "下平八庚",
+          "lines": [
+            "白紙藍圖幾度評",
+            "寸坪換算動全城",
+            "權衡利害親朋議",
+            "割捨棲遲歲序驚",
+            "屋小偏容三代影",
+            "樓高難繫四鄰情",
+            "秋陽淡抹灰牆色",
+            "且記呼名隔巷聲"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 25.0,
+        "reality": 24.0,
+        "structure": 18.0,
+        "diction": 14.0,
+        "resonance": 14.0,
+        "base": 95.0,
+        "ai_penalty": 1.0,
+        "net": 94.0
+      },
+      "strengths": "以螺梯、天井曝被、義工送餐與容積藍圖寫活老社區都更人情，「屋小偏容三代影，樓高難繫四鄰情」為全場警句。",
+      "weaknesses": "其二、三偏向溫暖白描，虛境轉折可再更峻峭。",
+      "elimination_reason": "人情與當代社會關懷兼備，截至第 20 輪仍穩居前五。",
+      "status": "surviving",
+      "rank": 5,
+      "eliminated_round": null
+    },
+    {
+      "id": "R7",
+      "title": "《木柵茶山清明掃墓四首》",
+      "type": 5,
+      "origin": "第一階段 (R1-R10)",
+      "preface": "清明隨父上貓空祖塋，山霧未開，茶壟接雲，下望城中樓群如蟻。念祖輩墾山之艱，賦五律四首。",
+      "poems": [
+        {
+          "subtitle": "其一・上山",
+          "rhyme": "上平一東",
+          "lines": [
+            "清明循窄徑",
+            "山霧尚冥濛",
+            "嫩筍穿泥出",
+            "茶煙繞翠叢",
+            "霜親扶杖緩",
+            "古塚隔林通",
+            "轉壑聞溪咽",
+            "雲開辨嶺東"
+          ]
+        },
+        {
+          "subtitle": "其二・芟草祭掃",
+          "rhyme": "下平六麻",
+          "lines": [
+            "揮鐮除宿莽",
+            "碑字露橫斜",
+            "石壓黃箋穩",
+            "杯斟焙熟茶",
+            "灰飛隨澗氣",
+            "香細繞山家",
+            "莫問移根苦",
+            "青坡自放花"
+          ]
+        },
+        {
+          "subtitle": "其三・下望盆地",
+          "rhyme": "上平十一真",
+          "lines": [
+            "佇嶺臨盆郭",
+            "千樓湧霧塵",
+            "雲尖標巨塔",
+            "帶水辨雙津",
+            "昔世披荊處",
+            "今朝換瓦新",
+            "山農猶焙葉",
+            "半塢隔囂鄰"
+          ]
+        },
+        {
+          "subtitle": "其四・下山飲茶",
+          "rhyme": "下平二蕭",
+          "lines": [
+            "歸途輕霧散",
+            "纜影過峰遙",
+            "竹肆添薪沸",
+            "瓷甌浸葉嬌",
+            "三巡喉韻潤",
+            "百慮齒芬消",
+            "暮靄催車下",
+            "猶聞晚雀調"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 25.0,
+        "reality": 23.0,
+        "structure": 19.0,
+        "diction": 14.0,
+        "resonance": 14.0,
+        "base": 95.0,
+        "ai_penalty": 1.5,
+        "net": 93.5
+      },
+      "strengths": "私密家族祭掃結合臺北茶山盆地視角，五律精實無虛詞，以景結情溫厚。",
+      "weaknesses": "整體氣韻平和溫潤，少幾分驚警奇句與當代鋒芒。",
+      "elimination_reason": "語調溫潤精實，截至第 20 輪仍穩居前六席次。",
+      "status": "surviving",
+      "rank": 6,
+      "eliminated_round": null
+    }
+  ],
+  "all_sets": [
+    {
+      "id": "原#1",
+      "title": "《臺北冬城四記》",
+      "type": 7,
+      "origin": "初始六組",
+      "preface": "原始基準組之一（七言律詩組詩）。",
+      "poems": [
+        {
+          "subtitle": "其一・盆地冬陰",
+          "rhyme": "下平十二侵",
+          "lines": [
+            "連旬海氣壓城陰",
+            "四面山昏霧欲沉",
+            "濕壁滋苔衣未燥",
+            "寒街積潦夜逾深",
+            "蝸居久慣霉痕長",
+            "短褐難防冷雨侵",
+            "歲晏猶無三日霽",
+            "低簷點滴入人心"
+          ]
+        },
+        {
+          "subtitle": "其二・舊巷拆屋",
+          "rhyme": "上平十三元",
+          "lines": [
+            "鐵柵圍來掩舊門",
+            "殘牆尚帶灶煙痕",
+            "空梯半截人何在",
+            "碎瓦千堆語不存",
+            "地價年高鄰里散",
+            "新樓日逼夕陽昏",
+            "他時過客誰能認",
+            "獨有青榕抱石根"
+          ]
+        },
+        {
+          "subtitle": "其三・艋舺夜過",
+          "rhyme": "上平四支",
+          "lines": [
+            "燈昏艋舺夜風吹",
+            "古廟殘香裊細絲",
+            "老叟蜷衣依柱冷",
+            "行商卸擔數錢遲",
+            "帆檣舊跡隨潮盡",
+            "市井餘煙帶露垂",
+            "世路難憑籤紙卜",
+            "慈顏靜坐默相知"
+          ]
+        },
+        {
+          "subtitle": "其四・淡水河口看潮",
+          "rhyme": "下平七陽",
+          "lines": [
+            "一水奔流赴大荒",
+            "觀音暮色接天蒼",
+            "泥塗半沒青林瘦",
+            "海峽初迴濁浪長",
+            "舊壘空餘殘砲鏽",
+            "寒津尚覺客衣涼",
+            "城中百萬塵囂事",
+            "盡逐潮聲入渺茫"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 22.0,
+        "reality": 20.0,
+        "structure": 16.0,
+        "diction": 13.0,
+        "resonance": 14.0,
+        "base": 85.0,
+        "ai_penalty": 9.0,
+        "net": 76.0
+      },
+      "strengths": "四首結構完整，平仄與入聲合律，空間由盆地推展至河口。",
+      "weaknesses": "跨首高頻憂鬱詞（殘、舊、昏、寒、衣）密集，四首皆走標準抒情昇華收尾，其三「衣依」同音相連。",
+      "elimination_reason": "格律雖嚴謹合律，但屬典型「高階文藝 AI 味」：高頻憂鬱安全牌堆疊且四首皆為標準抒情昇華結尾，遭 AI 味重扣 9 分後出局。",
+      "status": "eliminated",
+      "rank": null,
+      "eliminated_round": 5
+    },
+    {
+      "id": "原#2",
+      "title": "《城隅四詠》",
+      "type": 5,
+      "origin": "初始六組",
+      "preface": "原始基準組之一（五言律詩組詩）。",
+      "poems": [
+        {
+          "subtitle": "其一・北門",
+          "rhyme": "上平十四寒",
+          "lines": [
+            "故壘圍車馬",
+            "高墉百歲殘",
+            "橋除天忽豁",
+            "石老雨猶寒",
+            "額刻前朝字",
+            "磚留劫後丹",
+            "清風穿甕洞",
+            "過客有誰看"
+          ]
+        },
+        {
+          "subtitle": "其二・尋瑠公圳遺址",
+          "rhyme": "上平十一真",
+          "lines": [
+            "清渠今不見",
+            "舊道沒車塵",
+            "稻穗泥中歇",
+            "泉流地下淪",
+            "殘碑苔漸蝕",
+            "市肆日翻新",
+            "暗水猶嗚咽",
+            "何方覓古津"
+          ]
+        },
+        {
+          "subtitle": "其三・晚歸過高架橋下",
+          "rhyme": "下平一先",
+          "lines": [
+            "下直歸來晚",
+            "行經複道邊",
+            "輪聲頭上震",
+            "電火柱間懸",
+            "世味銷疲骨",
+            "寒風壓瘦肩",
+            "深宵燈尚白",
+            "幾戶未成眠"
+          ]
+        },
+        {
+          "subtitle": "其四・牯嶺街舊書攤",
+          "rhyme": "下平八庚",
+          "lines": [
+            "殘編堆窄巷",
+            "紙背字微明",
+            "蠹蝕黃箋老",
+            "風翻斷頁輕",
+            "朱批猶在目",
+            "故主已無聲",
+            "此日攜歸後",
+            "他年復易名"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 24.0,
+        "reality": 21.0,
+        "structure": 17.0,
+        "diction": 14.0,
+        "resonance": 13.0,
+        "base": 89.0,
+        "ai_penalty": 3.0,
+        "net": 86.0
+      },
+      "strengths": "五律凝練零出律，北門、瑠公圳、高架橋與牯嶺街書攤具時間縱深。",
+      "weaknesses": "四首尾聯皆採「靜觀留白／微問」高度對稱設計，跨首「殘」字三見。",
+      "elimination_reason": "原六組中撐到第 7 輪的最後倖存者；雖五律凝練，但尾聯結構過於對稱且實存個人體感不及後期新作。",
+      "status": "eliminated",
+      "rank": null,
+      "eliminated_round": 7
+    },
+    {
+      "id": "原#3",
+      "title": "《城南四記》",
+      "type": 7,
+      "origin": "初始六組",
+      "preface": "原始基準組之一（早午暮夜市場四首）。",
+      "poems": [
+        {
+          "subtitle": "其一・早市",
+          "rhyme": "下平八庚",
+          "lines": [
+            "曉色未分人已行",
+            "濕棚燈火照微明",
+            "菜擔壓肩霜氣重",
+            "魚盆濺水市聲生",
+            "秤頭錙銖爭一語",
+            "袋底青紅認三更",
+            "最是收攤風起處",
+            "紙箱堆裡日初晴"
+          ]
+        },
+        {
+          "subtitle": "其二・午市",
+          "rhyme": "下平八庚",
+          "lines": [
+            "日高三丈市聲平",
+            "攤位參差半已傾",
+            "剩菜堆筐猶帶露",
+            "空箱疊角漸成城",
+            "秤砣閒掛牆邊影",
+            "塑袋飄飛巷口輕",
+            "唯有老翁猶坐守",
+            "一籃青菜對人行"
+          ]
+        },
+        {
+          "subtitle": "其三・暮市",
+          "rhyme": "下平八庚(混青蒸)",
+          "lines": [
+            "暮色初合燈復明",
+            "收攤人語漸零星",
+            "推車轆轆穿街去",
+            "掃帚沙沙掠地聲",
+            "紙屑隨風堆角落",
+            "油污映水泛微腥",
+            "一天買賣歸何處",
+            "都入昏黃巷口燈"
+          ]
+        },
+        {
+          "subtitle": "其四・夜市",
+          "rhyme": "下平八庚",
+          "lines": [
+            "夜燈如晝照街明",
+            "攤位重開另一城",
+            "烤串煙濃迷客眼",
+            "冰飲杯冷沁人清",
+            "叫賣聲高爭遠近",
+            "找零手快辨輸贏",
+            "最是深宵人散後",
+            "滿街燈火自相迎"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 7.0,
+        "reality": 17.0,
+        "structure": 15.0,
+        "diction": 12.0,
+        "resonance": 13.0,
+        "base": 64.0,
+        "ai_penalty": 10.0,
+        "net": 54.0
+      },
+      "strengths": "以早午暮夜串聯市場一日，結構立意清楚。",
+      "weaknesses": "其三混押八庚、九青、十蒸嚴重出韻；多處出律失粘；四首全押八庚且反覆套用「最是／唯有」尾聯模板。",
+      "elimination_reason": "其三混押八庚、九青、十蒸嚴重出韻，四首多處出律失粘、「認三更」時間矛盾，且反覆套用「最是／唯有」模板，AI 味扣 10 分。",
+      "status": "eliminated",
+      "rank": null,
+      "eliminated_round": 2
+    },
+    {
+      "id": "原#4",
+      "title": "《臺北歲暮四記》",
+      "type": 7,
+      "origin": "初始六組",
+      "preface": "原始基準組之一（大屯、萬華、河堤、書店四首）。",
+      "poems": [
+        {
+          "subtitle": "其一・大屯山麓暮雨",
+          "rhyme": "上平十三元",
+          "lines": [
+            "海氣東來壓石根",
+            "大屯山色入黃昏",
+            "竹叢滴瀝寒侵徑",
+            "硫氣氤氳濕到門",
+            "磺水暗流穿谷去",
+            "荒煙低合與雲屯",
+            "歲暮行人歸較晚",
+            "一燈茅店認山村"
+          ]
+        },
+        {
+          "subtitle": "其二・萬華老街",
+          "rhyme": "下平七陽",
+          "lines": [
+            "騎樓深處日無光",
+            "老店門楣字半荒",
+            "藥櫃抽屜留舊氣",
+            "布莊匹帛積微黃",
+            "秤砣不動塵生架",
+            "算盤無聲鼠過樑",
+            "唯有騎樓穿巷風",
+            "年年吹過賣花郎"
+          ]
+        },
+        {
+          "subtitle": "其三・河堤夜色",
+          "rhyme": "下平十一尤",
+          "lines": [
+            "堤上風來野水秋",
+            "燈光斷續照沙洲",
+            "釣竿斜插人猶坐",
+            "鐵馬橫陳夜未收",
+            "對岸高樓明似畫",
+            "此間衰草暗如愁",
+            "一城燈火分兩岸",
+            "流到關渡始合流"
+          ]
+        },
+        {
+          "subtitle": "其四・冬夜書店",
+          "rhyme": "下平八庚",
+          "lines": [
+            "玻璃門內一燈明",
+            "架上書脊列縱橫",
+            "翻頁聲輕人俯首",
+            "呵手氣白客無聲",
+            "舊版本中藏歲月",
+            "新標價上見昇平",
+            "最是深宵將閉戶",
+            "門鈴一響又回睛"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 8.0,
+        "reality": 21.0,
+        "structure": 16.0,
+        "diction": 13.0,
+        "resonance": 14.0,
+        "base": 72.0,
+        "ai_penalty": 5.0,
+        "net": 67.0
+      },
+      "strengths": "大屯硫氣、萬華中藥櫃布莊、關渡河堤與冬夜書店具生活畫面感。",
+      "weaknesses": "四首皆有嚴重格律硬傷（奇數句收平「穿巷風」、孤平「流到關渡始合流」、多處出律重字、「回睛」湊韻），尾聯殘留模板。",
+      "elimination_reason": "雖具在地畫面感，但四首皆有致命格律硬傷（奇數句收平、孤平、重字與湊韻），且尾聯殘留「唯有／最是」模板。",
+      "status": "eliminated",
+      "rank": null,
+      "eliminated_round": 3
+    },
+    {
+      "id": "原#5",
+      "title": "《臺北小記四首》",
+      "type": 5,
+      "origin": "初始六組",
+      "preface": "原始基準組之一（五言律詩日常四景）。",
+      "poems": [
+        {
+          "subtitle": "其一・清晨豆漿店",
+          "rhyme": "下平七陽",
+          "lines": [
+            "鐵鍋初沸白",
+            "蒸氣上門框",
+            "豆汁傾瓢急",
+            "油條出鼎香",
+            "板凳猶帶露",
+            "燈火未全黃",
+            "早客推門入",
+            "先呼一碗漿"
+          ]
+        },
+        {
+          "subtitle": "其二・午後公園",
+          "rhyme": "下平十一尤(狗出韻)",
+          "lines": [
+            "樹影移磚徑",
+            "蟬聲滿小樓",
+            "棋枰圍白髮",
+            "搖椅臥黃狗",
+            "販賣機光冷",
+            "垃圾桶味稠",
+            "日長人散去",
+            "落葉自悠悠"
+          ]
+        },
+        {
+          "subtitle": "其三・傍晚騎樓",
+          "rhyme": "下平八庚",
+          "lines": [
+            "騎樓長且暗",
+            "燈火次第明",
+            "傘骨收殘雨",
+            "鞋跟踏濕聲",
+            "麵攤煙未散",
+            "藥局字猶清",
+            "歸客低頭過",
+            "不知誰姓名"
+          ]
+        },
+        {
+          "subtitle": "其四・深夜巷口",
+          "rhyme": "下平十二侵",
+          "lines": [
+            "巷口燈如豆",
+            "夜深人未禁",
+            "貓蹲牆角暗",
+            "車過鐵門深",
+            "樓上猶開戶",
+            "窗中半透襟",
+            "一城將睡去",
+            "獨有此時心"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 10.0,
+        "reality": 20.0,
+        "structure": 16.0,
+        "diction": 13.0,
+        "resonance": 14.0,
+        "base": 73.0,
+        "ai_penalty": 4.0,
+        "net": 69.0
+      },
+      "strengths": "豆漿店與傍晚騎樓生活感親切真誠。",
+      "weaknesses": "其二「黃狗」押上聲仄韻出韻、「垃圾桶味稠」四連仄出律且偏口語直譯；其三孤平、其四「深」重字與「半透襟」湊韻。",
+      "elimination_reason": "生活氣息親切，但格律硬傷明顯（「黃狗」仄韻出韻、四連仄、孤平與重字）且有白話直譯感。",
+      "status": "eliminated",
+      "rank": null,
+      "eliminated_round": 4
+    },
+    {
+      "id": "原#6",
+      "title": "《北投四詠》",
+      "type": 7,
+      "origin": "初始六組",
+      "preface": "原始基準組之一（北投溫泉四首）。",
+      "poems": [
+        {
+          "subtitle": "其一・老巷",
+          "rhyme": "下平十一尤",
+          "lines": [
+            "石階斜上入幽巷",
+            "硫氣穿簾濕到樓",
+            "老婦提籃賣雞蛋",
+            "小兒赤腳踏溪流",
+            "溫泉管子沿牆走",
+            "廢棄旅社鎖鐵鉤",
+            "最是黃昏人散後",
+            "蒸煙一縷出山頭"
+          ]
+        },
+        {
+          "subtitle": "其二・溫泉旅社",
+          "rhyme": "下平十一尤",
+          "lines": [
+            "木門半掩舊門樓",
+            "櫃上灰塵積幾秋",
+            "熱水仍從牆內出",
+            "客人已向夢中遊",
+            "榻榻米上霉痕長",
+            "紙拉門邊雨跡留",
+            "唯有櫃檯老鐘在",
+            "指針停處不知愁"
+          ]
+        },
+        {
+          "subtitle": "其三・硫磺谷",
+          "rhyme": "下平十一尤(鏽出韻)",
+          "lines": [
+            "谷口風來硫氣稠",
+            "白煙不斷出山頭",
+            "石縫噴泉聲似沸",
+            "草根結垢色如鏽",
+            "行人掩鼻匆匆過",
+            "野鳥驚飛點點愁",
+            "最是雨後雲低處",
+            "一谷蒸騰接遠樓"
+          ]
+        },
+        {
+          "subtitle": "其四・溫泉街夜",
+          "rhyme": "下平十一尤",
+          "lines": [
+            "街燈次第上簷頭",
+            "蒸氣迷濛夜色柔",
+            "小吃攤前人影動",
+            "溫泉館外水聲流",
+            "計程車過燈光閃",
+            "散步人歸笑語稠",
+            "最是深宵人散後",
+            "一街蒸氣自悠悠"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 5.0,
+        "reality": 16.0,
+        "structure": 14.0,
+        "diction": 12.0,
+        "resonance": 12.0,
+        "base": 59.0,
+        "ai_penalty": 12.0,
+        "net": 47.0
+      },
+      "strengths": "北投老巷、廢棄溫泉旅社與硫磺谷具在地煙火氣。",
+      "weaknesses": "其一「廢棄旅社鎖鐵鉤」六連仄、其三「鏽」仄韻出韻、四首死磕十一尤且跨首重韻重字嚴重、「最是深宵人散後」跨組撞句。",
+      "elimination_reason": "格律全面崩壞（六連仄、仄韻出韻）、四首全押十一尤且重字重韻嚴重、跨組整句撞句，模板型 AI 味全場最重（扣 12 分）。",
+      "status": "eliminated",
+      "rank": null,
+      "eliminated_round": 1
+    },
+    {
+      "id": "R1",
+      "title": "《公館頂加夏夜四首》",
+      "type": 7,
+      "origin": "第一階段 (R1-R10)",
+      "preface": "寓公館頂樓加蓋三載，盛夏白日如甑，入夜猶烘，電表疾轉，書卷生潮。偶記暑夜瑣事四章。",
+      "poems": [
+        {
+          "subtitle": "其一・悶暑",
+          "rhyme": "上平一東",
+          "lines": [
+            "鐵皮曝日晚仍烘",
+            "窄戶無廊不度風",
+            "壁扇搖頭徒攪暑",
+            "紗窗鎖夜氣難通",
+            "鄰機滴水敲簷響",
+            "電表飛輪耗俸空",
+            "莫怪宵深猶袒坐",
+            "微涼每候曙雲東"
+          ]
+        },
+        {
+          "subtitle": "其二・夜洗衣",
+          "rhyme": "下平八庚",
+          "lines": [
+            "巷口寒燈照徹明",
+            "銅錢墜匣動機聲",
+            "衣衫攪沫塵痕褪",
+            "炙櫃騰溫燥氣盈",
+            "偶倚廊欄看夜騎",
+            "閒翻舊誌算歸程",
+            "提籃趁暖循階上",
+            "一領新烘隔宿輕"
+          ]
+        },
+        {
+          "subtitle": "其三・夜半暴雨",
+          "rhyme": "上平十一真",
+          "lines": [
+            "忽聞驟點破囂塵",
+            "急瀉簷槽響動鄰",
+            "滲隙移盆承暗滴",
+            "書檯撤卷避濡津",
+            "雷聲碾過紅牆校",
+            "電尾穿雲照旅身",
+            "卻喜蒸炎隨雨散",
+            "推窗臥受枕涼新"
+          ]
+        },
+        {
+          "subtitle": "其四・曙色將遷",
+          "rhyme": "下平十一尤",
+          "lines": [
+            "雨歇天藍掛遠樓",
+            "南郊嵐氣繞溪頭",
+            "書箱束帶辭蝸舍",
+            "鐵鑰還翁結帳收",
+            "幾度熬宵燈伴讀",
+            "他時過巷樹逢秋",
+            "莫言陋室無堪戀",
+            "半壁黴紋替我留"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 24.0,
+        "reality": 22.0,
+        "structure": 17.0,
+        "diction": 13.0,
+        "resonance": 13.0,
+        "base": 89.0,
+        "ai_penalty": 2.5,
+        "net": 86.5
+      },
+      "strengths": "冷氣滴水、電表飛輪、24小時自助洗衣與壁癌黴紋極有真實租屋體感。",
+      "weaknesses": "整體偏實多於虛，其二尾聯略帶文藝工整感。",
+      "elimination_reason": "租屋細節真實機趣（「半壁黴紋替我留」），但格局偏向日常瑣記且偏實多於虛，在精英池中不敵格局更深的新作。",
+      "status": "eliminated",
+      "rank": null,
+      "eliminated_round": 8
+    },
+    {
+      "id": "R2",
+      "title": "《城東早泳四首》",
+      "type": 5,
+      "origin": "第一階段 (R1-R10)",
+      "preface": "晨五時半赴市民泳池，池中多白髮老翁與急行上班族，水氣未散，各自計圈。作五律四首。",
+      "poems": [
+        {
+          "subtitle": "其一・啟門",
+          "rhyme": "上平四支",
+          "lines": [
+            "巷靜晨光薄",
+            "推門赴碧池",
+            "霜翁舒倦臂",
+            "稚侶競蛙姿",
+            "水冷初驚骨",
+            "身輕不計時",
+            "波間誰語笑",
+            "未必互相知"
+          ]
+        },
+        {
+          "subtitle": "其二・計圈",
+          "rhyme": "下平一先",
+          "lines": [
+            "白線沉池底",
+            "浮標兩畔懸",
+            "低頭吞碎沫",
+            "側臉吐珠圓",
+            "十返消塵累",
+            "千尋續氣連",
+            "壁端雙足蹬",
+            "不肯讓人前"
+          ]
+        },
+        {
+          "subtitle": "其三・蒸室",
+          "rhyme": "上平十三元",
+          "lines": [
+            "起水披巾坐",
+            "蒸房霧氣溫",
+            "藥香浮柏木",
+            "汗滴隱疤痕",
+            "老輩談筋骨",
+            "青年避市喧",
+            "相逢無爵秩",
+            "赤膊忘晨昏"
+          ]
+        },
+        {
+          "subtitle": "其四・出館赴工",
+          "rhyme": "下平七陽",
+          "lines": [
+            "整領烘濡髮",
+            "開門沐曙光",
+            "街攤騰豆氣",
+            "捷運喚人忙",
+            "昨夜箋猶積",
+            "今朝袂尚涼",
+            "紅燈停步處",
+            "鬢畔有餘香"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 25.0,
+        "reality": 22.0,
+        "structure": 18.0,
+        "diction": 14.0,
+        "resonance": 13.0,
+        "base": 92.0,
+        "ai_penalty": 1.5,
+        "net": 90.5
+      },
+      "strengths": "水道白線、觸壁蹬牆與蒸氣室細節極新鮮，五律凝練清爽。",
+      "weaknesses": "其四略偏白描，整體時代與歷史厚度較輕。",
+      "elimination_reason": "題材清巧新鮮、五律凝練，但格局偏小品，在第二世代高強度競爭中讓位給更具生命重量的新作。",
+      "status": "eliminated",
+      "rank": null,
+      "eliminated_round": 12
+    },
+    {
+      "id": "R3",
+      "title": "《大稻埕修鐘老鋪四首》",
+      "type": 7,
+      "origin": "第一階段 (R1-R10)",
+      "preface": "迪化街側有老修錶鋪，店主逾古稀，獨坐櫃前，以目鏡挑齒輪，四十年如一日。感而賦此。",
+      "poems": [
+        {
+          "subtitle": "其一・老肆",
+          "rhyme": "上平十灰",
+          "lines": [
+            "窄肆臨街半扇開",
+            "懸牆百擺遞聲來",
+            "銅輪嵌齒絲毫準",
+            "目鏡凝神拭暗埃",
+            "幾輩婚辰曾寄託",
+            "多年停刻賴旋回",
+            "低頭伏案渾無語",
+            "任爾門前歲月催"
+          ]
+        },
+        {
+          "subtitle": "其二・拆機",
+          "rhyme": "下平二蕭",
+          "lines": [
+            "小鑷輕掀背蓋雕",
+            "百環錯落靜相調",
+            "游絲吐息隨機動",
+            "老軸塗油滯垢消",
+            "指穩何曾驚暑雨",
+            "燈孤偏自守寒宵",
+            "世人慣看螢屏數",
+            "未識銅心捲細條"
+          ]
+        },
+        {
+          "subtitle": "其三・送客",
+          "rhyme": "上平十二文",
+          "lines": [
+            "老客攜函特訪君",
+            "父遺舊器失毫分",
+            "當年置辦憑薪苦",
+            "此日摩挲認指紋",
+            "莫怪銀絲添鬢角",
+            "欣看碎步走猶勤",
+            "叮嚀上鍊須晨暮",
+            "一腕餘溫隔世聞"
+          ]
+        },
+        {
+          "subtitle": "其四・息燈",
+          "rhyme": "下平十二侵",
+          "lines": [
+            "巷暮收牌鐵閘沉",
+            "滿堂滴瀝報宵深",
+            "兒曹遠業嫌塵陋",
+            "後輩無人繼匠心",
+            "整盒殘簧留待補",
+            "微燈瘦影伴挑針",
+            "明朝若遇街鐘靜",
+            "尚記城西舊律音"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 24.0,
+        "reality": 21.0,
+        "structure": 17.0,
+        "diction": 13.0,
+        "resonance": 14.0,
+        "base": 89.0,
+        "ai_penalty": 3.5,
+        "net": 85.5
+      },
+      "strengths": "游絲、上鍊與父遺舊錶細節動人，格律嚴整。",
+      "weaknesses": "「老職人／後輩無人繼匠心」落入懷舊凋零常見母題，AI 味扣分較高。",
+      "elimination_reason": "雖格律無誤且「父遺舊錶」動人，但「老職人無後繼承」落入經典懷舊母題，AI 味扣 3.5 分後於第 6 輪出局。",
+      "status": "eliminated",
+      "rank": null,
+      "eliminated_round": 6
+    },
+    {
+      "id": "R4",
+      "title": "《颱風夜守家四首》",
+      "type": 5,
+      "origin": "第一階段 (R1-R10)",
+      "preface": "秋颱襲北，市停班課。與家人剪膠帶貼窗，夜半斷電，翌晨落木塞巷，紀以五律四首。",
+      "poems": [
+        {
+          "subtitle": "其一・備颱",
+          "rhyme": "上平七虞",
+          "lines": [
+            "鉛雲低壓嶺",
+            "街樹亂風呼",
+            "剪帶封窗密",
+            "提蔬趁晚儲",
+            "水缸盈汲滿",
+            "燭匣檢存無",
+            "閉戶聞鄰喚",
+            "收盆莫滯塗"
+          ]
+        },
+        {
+          "subtitle": "其二・夜狂",
+          "rhyme": "下平六麻",
+          "lines": [
+            "入夜狂飆怒",
+            "橫飛雨箭斜",
+            "鐵棚掀欲裂",
+            "玻戶震鳴笳",
+            "遠嶺傳溪漲",
+            "高樓晃客家",
+            "不眠聽漏鼓",
+            "燈顫結寒花"
+          ]
+        },
+        {
+          "subtitle": "其三・斷電",
+          "rhyme": "上平五微",
+          "lines": [
+            "轟雷驚暗室",
+            "忽失滿城輝",
+            "手電移牆影",
+            "螢屏報訊微",
+            "稚兒依膝問",
+            "老父抱衾圍",
+            "百器俱沉寂",
+            "家談慰久違"
+          ]
+        },
+        {
+          "subtitle": "其四・曉霽清巷",
+          "rhyme": "下平八庚",
+          "lines": [
+            "開簾驚蔚碧",
+            "洗盡滿街晴",
+            "折幹當途礙",
+            "飛牌臥潦橫",
+            "鄰翁揮帚掃",
+            "壯漢曳枝行",
+            "緩揭窗膠紙",
+            "重聞過鳥聲"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 25.0,
+        "reality": 23.0,
+        "structure": 18.0,
+        "diction": 12.0,
+        "resonance": 14.0,
+        "base": 92.0,
+        "ai_penalty": 2.0,
+        "net": 90.0
+      },
+      "strengths": "臺北共同的颱風假記憶極真切，停電反得家常話溫厚動人。",
+      "weaknesses": "其二「玻戶」屬生造簡稱，其四收尾稍顯平穩。",
+      "elimination_reason": "雖真切親切，但「玻戶」生造縮寫被視為雅俗瑕疵，進入第 11 輪精英池後率先遭汰換。",
+      "status": "eliminated",
+      "rank": null,
+      "eliminated_round": 11
+    },
+    {
+      "id": "R5",
+      "title": "《市立醫院急診夜班四首》",
+      "type": 7,
+      "origin": "第一階段 (R1-R10)",
+      "preface": "值市立醫院急診夜班，燈明不夜，救護鳴笛相續，悲歡只隔一簾。偶得四律。",
+      "poems": [
+        {
+          "subtitle": "其一・入班",
+          "rhyme": "下平七陽",
+          "lines": [
+            "白幕通宵映慘光",
+            "推車轆轆語聲忙",
+            "銀瓶掛液隨針緩",
+            "窄室垂帷隔病床",
+            "數字螢屏牽喜懼",
+            "家人簾外怯廊涼",
+            "匆匆倚壁吞乾餅",
+            "笛韻門前又引長"
+          ]
+        },
+        {
+          "subtitle": "其二・急救",
+          "rhyme": "上平十三元",
+          "lines": [
+            "紅燈閃破巷頭喧",
+            "搶榻齊呼喚逝魂",
+            "按肋頻施爭寸息",
+            "通喉導氣續餘溫",
+            "衣濡背汗渾忘倦",
+            "腕勒膠環尚印痕",
+            "待見波紋重起伏",
+            "門前泣拜淚雙奔"
+          ]
+        },
+        {
+          "subtitle": "其三・獨病老翁",
+          "rhyme": "上平四支",
+          "lines": [
+            "牆隅病叟鬢如絲",
+            "獨檢膠囊語甚遲",
+            "子女飄零音問杳",
+            "鄰人代送託良醫",
+            "微溫粥碗雙拳捧",
+            "舊紙抄方數摺持",
+            "欲慰偏催鐘促步",
+            "回眸猶見望門姿"
+          ]
+        },
+        {
+          "subtitle": "其四・交班見曉",
+          "rhyme": "下平一先",
+          "lines": [
+            "換簿交班漸曙天",
+            "脫袍始覺倦侵肩",
+            "街頭早肆蒸籠起",
+            "院樹濃陰雀影翩",
+            "昨夜悲歡隨卷闔",
+            "今朝歸路盼安眠",
+            "公車靠座雙眸閉",
+            "夢裡鳴鐘似枕前"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 24.0,
+        "reality": 22.0,
+        "structure": 17.5,
+        "diction": 12.0,
+        "resonance": 14.0,
+        "base": 89.5,
+        "ai_penalty": 2.5,
+        "net": 87.0
+      },
+      "strengths": "急救按肋與獨病老翁摺藥單具強烈現場戲劇張力。",
+      "weaknesses": "「數字螢屏」現代詞偏直譯，跨首「門／前／雙」略高頻且帶職人四部曲設計感。",
+      "elimination_reason": "現場張力強，但「數字螢屏」偏直譯且具職人四部曲設計感，於第 9 輪精英互咬中微幅落敗。",
+      "status": "eliminated",
+      "rank": null,
+      "eliminated_round": 9
+    },
+    {
+      "id": "R6",
+      "title": "《淡水線舊軌尋蹤四首》",
+      "type": 7,
+      "origin": "第一階段 (R1-R10)",
+      "preface": "昔臺鐵淡水線貫城北而行，今皆改為捷運與綠廊。冬日沿圓山至北投舊跡步尋，汽笛已絕，惟遺月臺殘石與老榕。賦四律紀之。",
+      "poems": [
+        {
+          "subtitle": "其一・圓山舊橋",
+          "rhyme": "上平十四寒",
+          "lines": [
+            "鐵枕銷沉歲序殘",
+            "劍潭水闊晚風寒",
+            "當年汽笛穿煙去",
+            "此日銀廂掠樹看",
+            "斷礎猶擎荒草碧",
+            "行人偶倚鏽銅欄",
+            "誰家老嫗談煤屑",
+            "欲覓遺蹤辨認難"
+          ]
+        },
+        {
+          "subtitle": "其二・雙連綠廊",
+          "rhyme": "下平五歌",
+          "lines": [
+            "舊軌填平綠蔭多",
+            "雙連巷尾任經過",
+            "青榕覆徑遮炎日",
+            "早肆臨廊沸釜鍋",
+            "昔震窗櫺輪滾鐵",
+            "今聞婦孺唱晨歌",
+            "深渠地底奔雷暗",
+            "草際猶餘數寸坡"
+          ]
+        },
+        {
+          "subtitle": "其三・新北投支線",
+          "rhyme": "上平七虞",
+          "lines": [
+            "曲徑盤山接舊途",
+            "木雕站舍歷榮枯",
+            "遷離廿載梁猶健",
+            "復返硫鄉瓦不蕪",
+            "白首摩挲銅票剪",
+            "青襟笑問鐵牌無",
+            "空臺尚泊藍廂影",
+            "但少鳴鈴促步趨"
+          ]
+        },
+        {
+          "subtitle": "其四・淡水終點",
+          "rhyme": "下平十蒸",
+          "lines": [
+            "軌盡河干暮靄凝",
+            "百年舊棧換新燈",
+            "江潮暗拍紅磚岸",
+            "海霧輕籠綠樹層",
+            "昔載烏龍通遠舶",
+            "今迎倦客賞波澄",
+            "路窮莫歎歸程斷",
+            "另有飛輪接晚乘"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 24.0,
+        "reality": 23.0,
+        "structure": 18.0,
+        "diction": 13.0,
+        "resonance": 13.0,
+        "base": 91.0,
+        "ai_penalty": 2.5,
+        "net": 88.5
+      },
+      "strengths": "圓山舊橋煤屑、新北投木造車站遷返與殼牌倉庫運茶等史料極精準。",
+      "weaknesses": "四首反覆使用「當年／此日」「昔／今」排比對照，略顯工整套路感。",
+      "elimination_reason": "歷史地景考據精準，但四首反覆「昔／今」排比結構稍顯機械工整，AI 味扣 2.5 分後於第 10 輪止步。",
+      "status": "eliminated",
+      "rank": null,
+      "eliminated_round": 10
+    },
+    {
+      "id": "R7",
+      "title": "《木柵茶山清明掃墓四首》",
+      "type": 5,
+      "origin": "第一階段 (R1-R10)",
+      "preface": "清明隨父上貓空祖塋，山霧未開，茶壟接雲，下望城中樓群如蟻。念祖輩墾山之艱，賦五律四首。",
+      "poems": [
+        {
+          "subtitle": "其一・上山",
+          "rhyme": "上平一東",
+          "lines": [
+            "清明循窄徑",
+            "山霧尚冥濛",
+            "嫩筍穿泥出",
+            "茶煙繞翠叢",
+            "霜親扶杖緩",
+            "古塚隔林通",
+            "轉壑聞溪咽",
+            "雲開辨嶺東"
+          ]
+        },
+        {
+          "subtitle": "其二・芟草祭掃",
+          "rhyme": "下平六麻",
+          "lines": [
+            "揮鐮除宿莽",
+            "碑字露橫斜",
+            "石壓黃箋穩",
+            "杯斟焙熟茶",
+            "灰飛隨澗氣",
+            "香細繞山家",
+            "莫問移根苦",
+            "青坡自放花"
+          ]
+        },
+        {
+          "subtitle": "其三・下望盆地",
+          "rhyme": "上平十一真",
+          "lines": [
+            "佇嶺臨盆郭",
+            "千樓湧霧塵",
+            "雲尖標巨塔",
+            "帶水辨雙津",
+            "昔世披荊處",
+            "今朝換瓦新",
+            "山農猶焙葉",
+            "半塢隔囂鄰"
+          ]
+        },
+        {
+          "subtitle": "其四・下山飲茶",
+          "rhyme": "下平二蕭",
+          "lines": [
+            "歸途輕霧散",
+            "纜影過峰遙",
+            "竹肆添薪沸",
+            "瓷甌浸葉嬌",
+            "三巡喉韻潤",
+            "百慮齒芬消",
+            "暮靄催車下",
+            "猶聞晚雀調"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 25.0,
+        "reality": 23.0,
+        "structure": 19.0,
+        "diction": 14.0,
+        "resonance": 14.0,
+        "base": 95.0,
+        "ai_penalty": 1.5,
+        "net": 93.5
+      },
+      "strengths": "私密家族祭掃結合臺北茶山盆地視角，五律精實無虛詞，以景結情溫厚。",
+      "weaknesses": "整體氣韻平和溫潤，少幾分驚警奇句與當代鋒芒。",
+      "elimination_reason": "語調溫潤精實，截至第 20 輪仍穩居前六席次。",
+      "status": "surviving",
+      "rank": 6,
+      "eliminated_round": null
+    },
+    {
+      "id": "R8",
+      "title": "《南機場老宅改建前夕四首》",
+      "type": 7,
+      "origin": "第一階段 (R1-R10)",
+      "preface": "南機場整宅建於民國五十年代，今議都更未決，巷內猶有義工送餐、老鄰守望。秋暮過此，感而作四律。",
+      "poems": [
+        {
+          "subtitle": "其一・整宅迴廊",
+          "rhyme": "上平十灰",
+          "lines": [
+            "六秩灰樓窄戶開",
+            "螺梯曲折步聲來",
+            "中庭曝被懸竿密",
+            "暗井滋陰滿砌苔",
+            "壁上紅箋傳改築",
+            "門前白首數輪回",
+            "猶聞隔院烹蔬語",
+            "不管移居限日催"
+          ]
+        },
+        {
+          "subtitle": "其二・義工送餐",
+          "rhyme": "下平七陽",
+          "lines": [
+            "午灶煙升巷裡忙",
+            "分餐逐戶遞溫香",
+            "銀翁啟鎖寒暄熟",
+            "里佐登階笑語詳",
+            "一菜雖微存守望",
+            "鄰情未許任炎涼",
+            "將遷最慮誰相顧",
+            "記取門牌歲月長"
+          ]
+        },
+        {
+          "subtitle": "其三・夜攤餘味",
+          "rhyme": "上平四支",
+          "lines": [
+            "牌樓燈啟晚風吹",
+            "十步蒸籠裊細絲",
+            "巧手揉團翻熱餅",
+            "清湯沸鼎溢鮮滋",
+            "銅錢不漲留貧客",
+            "鐵勺頻添恤暮遲",
+            "縱使明朝新廈起",
+            "人間溫飽莫輕移"
+          ]
+        },
+        {
+          "subtitle": "其四・估價與留念",
+          "rhyme": "下平八庚",
+          "lines": [
+            "白紙藍圖幾度評",
+            "寸坪換算動全城",
+            "權衡利害親朋議",
+            "割捨棲遲歲序驚",
+            "屋小偏容三代影",
+            "樓高難繫四鄰情",
+            "秋陽淡抹灰牆色",
+            "且記呼名隔巷聲"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 25.0,
+        "reality": 24.0,
+        "structure": 18.0,
+        "diction": 14.0,
+        "resonance": 14.0,
+        "base": 95.0,
+        "ai_penalty": 1.0,
+        "net": 94.0
+      },
+      "strengths": "以螺梯、天井曝被、義工送餐與容積藍圖寫活老社區都更人情，「屋小偏容三代影，樓高難繫四鄰情」為全場警句。",
+      "weaknesses": "其二、三偏向溫暖白描，虛境轉折可再更峻峭。",
+      "elimination_reason": "人情與當代社會關懷兼備，截至第 20 輪仍穩居前五。",
+      "status": "surviving",
+      "rank": 5,
+      "eliminated_round": null
+    },
+    {
+      "id": "R9",
+      "title": "《基隆河堤夜跑觀機四首》",
+      "type": 5,
+      "origin": "第一階段 (R1-R10)",
+      "preface": "夜跑大佳河濱，正當松山航道之下。銀翼低掠，轟聲震水，與跑者喘息相和。思身世去留，得五律四首。",
+      "poems": [
+        {
+          "subtitle": "其一・起跑",
+          "rhyme": "上平十二文",
+          "lines": [
+            "換履登堤晚",
+            "斜暉水際分",
+            "長橋懸落日",
+            "低岸捲歸雲",
+            "喘息隨風定",
+            "鞋音逐步聞",
+            "白天紛擾事",
+            "暫隔市囂群"
+          ]
+        },
+        {
+          "subtitle": "其二・航道掠頂",
+          "rhyme": "下平十一尤",
+          "lines": [
+            "遠炬穿雲降",
+            "雙輪迫樹頭",
+            "轟雷翻濁浪",
+            "熾焰劃清秋",
+            "翼下奔軀小",
+            "舷間過客浮",
+            "抬眉看漸杳",
+            "誰去復誰留"
+          ]
+        },
+        {
+          "subtitle": "其三・折返喘息",
+          "rhyme": "上平五微",
+          "lines": [
+            "十里彎堤盡",
+            "停軀喘漸微",
+            "水燈搖碎玉",
+            "江露濕單衣",
+            "膝倦知年進",
+            "心澄覺念稀",
+            "隔溪樓影靜",
+            "各待遠人歸"
+          ]
+        },
+        {
+          "subtitle": "其四・越門入市",
+          "rhyme": "下平一先",
+          "lines": [
+            "越閘還塵肆",
+            "紅霓湧目前",
+            "機車爭窄道",
+            "小店沸宵煙",
+            "袖帶河風爽",
+            "肩輕勝往年",
+            "明朝仍案牘",
+            "今夜穩安眠"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 25.0,
+        "reality": 23.0,
+        "structure": 18.0,
+        "diction": 14.0,
+        "resonance": 14.0,
+        "base": 94.0,
+        "ai_penalty": 1.0,
+        "net": 93.0
+      },
+      "strengths": "現代身體感與航道掠機張力鮮明，跨首零高頻重字，AI 味極低。",
+      "weaknesses": "格局偏個人日常紓壓，歷史與社會縱深不及冠軍級作品。",
+      "elimination_reason": "雖格律精良且跨首零高頻字，但格局偏個人日常紓壓，在第 19 輪遭遇《萬華青草巷》（96.5）強襲後以 93.0 分惜敗出局。",
+      "status": "eliminated",
+      "rank": null,
+      "eliminated_round": 19
+    },
+    {
+      "id": "R10",
+      "title": "《華山舊酒廠冬雨看展四首》",
+      "type": 7,
+      "origin": "第一階段 (R1-R10)",
+      "preface": "華山昔為臺北酒廠，百年磚壁猶存，今闢為文創園地，冬雨遊人如織。步覽其間，念麴香與商氣之遞嬗，成七律四首。",
+      "poems": [
+        {
+          "subtitle": "其一・紅磚入口",
+          "rhyme": "上平十三元",
+          "lines": [
+            "百載紅磚鎖舊門",
+            "冬霖細洗堞牆痕",
+            "當年釀甕餘糟絕",
+            "此日懸幡逐雨翻",
+            "老樹盤根穿破牖",
+            "遊人撐傘競聲喧",
+            "高囪久息濃煙氣",
+            "冷看摩肩聚晚昏"
+          ]
+        },
+        {
+          "subtitle": "其二・廠內展間",
+          "rhyme": "下平十二侵",
+          "lines": [
+            "拱樑挑宇暗幽深",
+            "白壁垂縑照客心",
+            "昔苦勞工蒸麴汗",
+            "今憑雅士擲兼金",
+            "銀機競攝留浮影",
+            "解說輕吟隔世音",
+            "欲覓槽頭醇冽味",
+            "空餘焙豆襲羅襟"
+          ]
+        },
+        {
+          "subtitle": "其三・文創市集",
+          "rhyme": "下平四豪",
+          "lines": [
+            "簷廊避雨聚兒曹",
+            "木架陳編價漸高",
+            "舊鐵重熔稱復古",
+            "新瓷仿缺擬風騷",
+            "當塗粉飾消殘史",
+            "一紙雕箋贖歲勞",
+            "莫笑浮華聊自慰",
+            "紅塵隔院暫離牢"
+          ]
+        },
+        {
+          "subtitle": "其四・暮出草坪",
+          "rhyme": "上平八齊",
+          "lines": [
+            "出館天陰濕霧低",
+            "廣場草軟印殘泥",
+            "高橋晚騎連朱練",
+            "古驛荒垣隱日西",
+            "麴韻消磨歸冊籍",
+            "商潮翻湧換招題",
+            "收箋踏潦循街去",
+            "百歲磚紅雨色齊"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 25.0,
+        "reality": 24.0,
+        "structure": 19.0,
+        "diction": 14.5,
+        "resonance": 14.5,
+        "base": 97.0,
+        "ai_penalty": 1.5,
+        "net": 95.5
+      },
+      "strengths": "貫通百年工業史與當代文創消費，兼得比興反諷與溫厚轉折，格律零瑕。",
+      "weaknesses": "四首略帶今昔對照結構感；其二末句用「空餘」略近熟語。",
+      "elimination_reason": "第一階段（前 10 輪）總冠軍，至第 20 輪仍穩守前三名。",
+      "status": "surviving",
+      "rank": 3,
+      "eliminated_round": null
+    },
+    {
+      "id": "R11",
+      "title": "《建國高架橋下週末花市四首》",
+      "type": 7,
+      "origin": "第二階段 (R11-R20)",
+      "preface": "城東高架長橋，平日車聲轟耳，逢休沐則闢橋陰為花市。農客載芳北至，市民負綠南歸。飛梁壓頂而群芳成市，因賦四章。",
+      "poems": [
+        {
+          "subtitle": "其一・橋陰開市",
+          "rhyme": "下平七陽",
+          "lines": [
+            "飛梁壓市輪聲沸",
+            "石柱分陰草木香",
+            "巨構遮天晴亦晦",
+            "繁燈照葉晝偏涼",
+            "田家宿露隨車至",
+            "百壑幽芳就肆張",
+            "咫尺危途催急轍",
+            "一棚花氣別成鄉"
+          ]
+        },
+        {
+          "subtitle": "其二・花農",
+          "rhyme": "上平十一真",
+          "lines": [
+            "星夜載花離濁水",
+            "開棚早趁北城晨",
+            "分苔護本知晴雨",
+            "計日催苞準臘春",
+            "客請澆培言不倦",
+            "價爭高下笑仍親",
+            "深諳窄檻難留翠",
+            "坐待來旬再問津"
+          ]
+        },
+        {
+          "subtitle": "其三・挑蘭",
+          "rhyme": "下平一先",
+          "lines": [
+            "摩肩駐足群蘭架",
+            "側首端詳細較錢",
+            "撥蘚先評根脈健",
+            "托盆猶數萼枝全",
+            "蝸廬絕少林泉趣",
+            "瓦缽聊收嶺外天",
+            "輕抱一叢歸曲巷",
+            "清芬初度鐵欄邊"
+          ]
+        },
+        {
+          "subtitle": "其四・散市",
+          "rhyme": "上平四支",
+          "lines": [
+            "日落聲稀燈漸滅",
+            "歸車轉軸復南馳",
+            "殘紅委水循溝去",
+            "斷葉黏泥待帚移",
+            "上道奔雷猶未息",
+            "下坪停轂又如期",
+            "宵風繞柱含微濕",
+            "一縷蘭香拂袂隨"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 24.5,
+        "reality": 23.5,
+        "structure": 18.0,
+        "diction": 13.5,
+        "resonance": 13.5,
+        "base": 93.0,
+        "ai_penalty": 2.0,
+        "net": 91.0
+      },
+      "strengths": "格律精嚴零硬傷，四首換韻（七陽、十一真、一先、四支）流暢。在地肌理極鮮明，「飛梁壓市輪聲沸」「上道奔雷猶未息，下坪停轂又如期」精準寫活高架橋上下雙層結構；其二「星夜載花離濁水」切中彰化花農夜半北運實景，結聯「深諳窄檻難留翠，坐待來旬再問津」道破都會窄居與園藝消費循環，世故幽默而見詩心。",
+      "weaknesses": "四首依「開市—花農—挑蘭—散市」排布，雖井然有序但略顯標準分鏡感；中二聯多採工整白描，其四結聯「宵風繞柱含微濕，一縷蘭香拂袂隨」偏清麗安全牌，微帶工整收束的習氣，整體情感厚度與比興餘韻略遜於頂尖思辨之作。",
+      "elimination_reason": "未能進入領先群（淨分 91.0，未達前段班 93.0 以上門檻）：整體偏向「時間線＋人物素描」的紀實導覽寫法，雖有鮮活在地細節與佳句，但後段收束偏柔順安全，缺乏貫穿全組的歷史縱深或深層生命張力，較難與頂尖組詩抗衡。",
+      "status": "eliminated",
+      "rank": null,
+      "eliminated_round": 13
+    },
+    {
+      "id": "R12",
+      "title": "《臺大醫院舊館紅磚長廊陪病四首》",
+      "type": 5,
+      "origin": "第二階段 (R11-R20)",
+      "preface": "臺大醫院西址舊館，赤磚拱廊逾百年矣。歲冬陪親疾宿此，夜臥摺榻，嗅藥氣而聽更聲，曉見日影穿磚，因成五律四首。",
+      "poems": [
+        {
+          "subtitle": "其一・赤磚拱廊",
+          "rhyme": "下平八庚",
+          "lines": [
+            "百載紅磚厚",
+            "迴廊列拱橫",
+            "雨痕侵冷砌",
+            "輪響繞深更",
+            "生死歸同宇",
+            "榮枯閱一城",
+            "此來非訪古",
+            "燈下脈難平"
+          ]
+        },
+        {
+          "subtitle": "其二・深夜摺榻",
+          "rhyme": "下平十一尤",
+          "lines": [
+            "夜闌支摺榻",
+            "蜷臥近床頭",
+            "藥液懸瓶落",
+            "廊光貼壁浮",
+            "耳牽微喘動",
+            "身警淺眠休",
+            "默數殘宵緩",
+            "無驚即所求"
+          ]
+        },
+        {
+          "subtitle": "其三・藥氣夜步",
+          "rhyme": "上平一東",
+          "lines": [
+            "藥氣沾衣冷",
+            "長廊四鼓空",
+            "院榕含露濕",
+            "磚柱映燈紅",
+            "苦味循階聚",
+            "清風度拱通",
+            "一牆分病健",
+            "危脆此身同"
+          ]
+        },
+        {
+          "subtitle": "其四・晨窗日影",
+          "rhyme": "下平二蕭",
+          "lines": [
+            "曉光穿木牖",
+            "寒色向晨消",
+            "雀語喧庭樹",
+            "車聲湧市潮",
+            "飲湯微汗出",
+            "梳鬢白絲飄",
+            "日影移朱拱",
+            "人間又一朝"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 24.5,
+        "reality": 24.0,
+        "structure": 19.0,
+        "diction": 13.5,
+        "resonance": 14.5,
+        "base": 95.5,
+        "ai_penalty": 1.0,
+        "net": 94.5
+      },
+      "strengths": "五律格律零硬傷，換韻（八庚、十一尤、一東、二蕭）精準。全組毫無矯飾與文藝腔，生命痛感直擊人心：其一「此來非訪古，燈下脈難平」一筆翻轉百年紅磚古蹟的審美距離；其二「耳牽微喘動，身警淺眠休」「無驚即所求」寫陪病者神經緊繃的真實體感，字字血肉；其三「一牆分病健，危脆此身同」實中有虛；其四「飲湯微汗出，梳鬢白絲飄」細節動人，末句「日影移朱拱，人間又一朝」以景結情，蒼茫溫厚。",
+      "weaknesses": "五律篇幅內跨首核心意象字重複略頻（「廊」見於前三首，「拱」見於其一、三、四，「磚」「燈」「藥」各二見），字面變化略受侷限；其三中二聯「院榕含露濕，磚柱映燈紅。苦味循階聚，清風度拱通」較其二略顯工整寫景。",
+      "elimination_reason": "建議晉級前段班（淨分 94.5，超越原池五律基準 R7 93.5 與 R8 94.0）：情感真摯沉痛、近乎零 AI 腔，惟因跨首實字略複且社會歷史廣度不及七律大題，微遜於 R19 與 R13。",
+      "status": "surviving",
+      "rank": 4,
+      "eliminated_round": null
+    },
+    {
+      "id": "R13",
+      "title": "《永樂布市二樓觀裁四首》",
+      "type": 7,
+      "origin": "第二階段 (R11-R20)",
+      "preface": "迪化永樂樓二層，布肆鱗次。老裁縫據案運剪，自戲袍嫁衣以至時裝新製，寸尺間見一城經緯遞嬗，賦此四章。",
+      "poems": [
+        {
+          "subtitle": "其一・登樓布陣",
+          "rhyme": "下平七陽",
+          "lines": [
+            "拾級乍辭魚市沸",
+            "推門萬軸暗生涼",
+            "靛棉素葛堆成壑",
+            "碎樣朱籤綴滿廊",
+            "渡口百年通賈舶",
+            "樓中一尺定衣裳",
+            "摩肩各抱新綢去",
+            "轉角初聞鐵剪忙"
+          ]
+        },
+        {
+          "subtitle": "其二・畫粉運剪",
+          "rhyme": "上平十一真",
+          "lines": [
+            "攤綾畫粉勾腰勢",
+            "老剪徐游斷縷勻",
+            "指繭久磨烏鐵暖",
+            "熨煙時拂鬢絲銀",
+            "白痕原待成衣拭",
+            "直幅翻從減寸親",
+            "大肆千衫同一式",
+            "此間偏恤不齊身"
+          ]
+        },
+        {
+          "subtitle": "其三・戲袍新製",
+          "rhyme": "下平一先",
+          "lines": [
+            "戲壁盤龍金未褪",
+            "案頭幻稿色爭鮮",
+            "梨園水袖鑲花錦",
+            "劇社玄披襯革肩",
+            "老眼不諳奇俠號",
+            "寸心只問領襟圓",
+            "試裝對鏡翻身笑",
+            "滿架雲袍影亦翩"
+          ]
+        },
+        {
+          "subtitle": "其四・旗袍嫁衣",
+          "rhyme": "下平八庚",
+          "lines": [
+            "嫁袍已減繁金繡",
+            "只揀冰綃素色清",
+            "略放高襟容笑語",
+            "微寬裙幅展輕盈",
+            "黃箋舊錄慈親度",
+            "彩線新牽愛女盟",
+            "懷抱暖縑辭布肆",
+            "城隍廟外暮燈明"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 25.0,
+        "reality": 24.5,
+        "structure": 19.0,
+        "diction": 14.5,
+        "resonance": 14.0,
+        "base": 97.0,
+        "ai_penalty": 1.0,
+        "net": 96.0
+      },
+      "strengths": "格律零瑕，七律對仗流轉自然。臺北大稻埕在地肌理無可替代：其一「拾級乍辭魚市沸，推門萬軸暗生涼」寫活永樂市場一樓魚市、二樓布市的真實切換；其二「白痕原待成衣拭，直幅翻從減寸親」煉意精微，結聯「大肆千衫同一式，此間偏恤不齊身」以標準化工業成衣反襯老裁縫體恤身體差異的溫情，堪稱年度警句；其三將傳統戲袍與當代 Cosplay 訂製並置（「老眼不諳奇俠號，寸心只問領襟圓」），現代事物轉譯極其雅馴；其四以母女尺寸舊箋呼應霞海城隍廟暮燈，首尾呼應渾成。",
+      "weaknesses": "其一頸聯「渡口百年通賈舶，樓中一尺定衣裳」稍近大稻埕歷史書寫之常見語路；其四寫新娘輕旗袍雖溫馨妥貼，但收束氣勢與思辨張力較其二、其三略顯柔緩圓滿。",
+      "elimination_reason": "強烈建議晉級榜首群（淨分 96.0，微幅超越原第 1 名 R10 95.5）：當代轉譯巧思、在地精準度與人道關懷兼具，僅於整體蒼茫縱深與奇警老辣度略遜 R19 半分。",
+      "status": "surviving",
+      "rank": 2,
+      "eliminated_round": null
+    },
+    {
+      "id": "R14",
+      "title": "《景美溪晨霧觀拳聽鳥四首》",
+      "type": 5,
+      "origin": "第二階段 (R11-R20)",
+      "preface": "景美溪介文山新店間，冬曉常漫白霧。堤畔諸翁推手遛禽，橋上通勤車輪疾馳，動靜相激，因賦四章。",
+      "poems": [
+        {
+          "subtitle": "其一・溪霧初起",
+          "rhyme": "上平一東",
+          "lines": [
+            "濕霧吞樓角",
+            "溪天一氣融",
+            "蘆梢凝露白",
+            "橋火隔煙紅",
+            "暫拭危城跡",
+            "徐還古渡風",
+            "忽驚清囀裂",
+            "雙袖動林中"
+          ]
+        },
+        {
+          "subtitle": "其二・霧中推手",
+          "rhyme": "上平四支",
+          "lines": [
+            "沉肩交腕定",
+            "嵐氣逐拳移",
+            "化力千鈞轉",
+            "粘雲一線隨",
+            "世途方競疾",
+            "筋骨卻安遲",
+            "收勢俱含笑",
+            "微暄上兩眉"
+          ]
+        },
+        {
+          "subtitle": "其三・竹籠畫眉",
+          "rhyme": "下平十二侵",
+          "lines": [
+            "布罩初掀處",
+            "山聲破曉陰",
+            "隔枝爭巧囀",
+            "昂首試清音",
+            "篾檻猶藏壑",
+            "高樓轉鎖心",
+            "提壺翁閉目",
+            "神已入林深"
+          ]
+        },
+        {
+          "subtitle": "其四・橋車動靜",
+          "rhyme": "上平十灰",
+          "lines": [
+            "長橋懸半霧",
+            "車轂震輕雷",
+            "急響催朝市",
+            "閒拳定水隈",
+            "初陽穿薄靄",
+            "銀浪拍危臺",
+            "緩步攜籠去",
+            "街聲撲面來"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 25.0,
+        "reality": 20.5,
+        "structure": 17.0,
+        "diction": 14.0,
+        "resonance": 13.0,
+        "base": 89.5,
+        "ai_penalty": 4.5,
+        "net": 85.0
+      },
+      "strengths": "五律格律純熟零硬傷，對仗工穩清秀，其二「世途方競疾，筋骨卻安遲」與其三「篾檻猶藏壑，高樓轉鎖心」能見小巧對照理趣，音節流暢。",
+      "weaknesses": "結構與立意高度重複：其一「暫拭危城跡」、其二「世途方競疾」、其三「高樓轉鎖心」、其四「急響催朝市」全數落入同一套「現代喧囂 vs 古雅慢活」的說理公式，AI 套板感明顯；寫景浮泛缺乏景美溪專屬細節，且「銀浪拍危臺」於冬晨景美溪實景顯得失實誇飾。",
+      "elimination_reason": "明確淘汰（淨分 85.0，本批最低）：AI 二元對立結構套板過重（四首反覆演繹「都市急躁 vs 老人慢閒」同一公式），且在地肌理稀薄，移除標題與小序後幾乎無法辨識為景美溪與臺北。",
+      "status": "eliminated",
+      "rank": null,
+      "eliminated_round": 14
+    },
+    {
+      "id": "R15",
+      "title": "《西門町老戲院雨夜散場四首》",
+      "type": 7,
+      "origin": "第二階段 (R11-R20)",
+      "preface": "冬夜細雨，獨至西門舊戲院觀晚場。暗廳寥落，惟銀幕微光與雨聲相應。既散，步出街廊，霓虹碎於潦水，因賦四章。",
+      "poems": [
+        {
+          "subtitle": "其一・暗廳獨影",
+          "rhyme": "下平八庚",
+          "lines": [
+            "舊座微潮寒透袂",
+            "浮埃暗湧一光橫",
+            "眉端笑淚懸銀幕",
+            "耳畔雷霆隔雨聲",
+            "數客同宵誰識面",
+            "百年幻境暫偷生",
+            "殘音繞柱燈徐啟",
+            "卻恐推門世已更"
+          ]
+        },
+        {
+          "subtitle": "其二・霓虹積潦",
+          "rhyme": "下平七陽",
+          "lines": [
+            "重扉緩闢簷珠急",
+            "十丈霓虹浸市廊",
+            "淺潦浮天搖紫焰",
+            "歸靴蹴影碎紅妝",
+            "街隅沸鼎騰溫氣",
+            "傘底孤肩怯驟涼",
+            "步遠波平還自合",
+            "新開幻鏡照宵長"
+          ]
+        },
+        {
+          "subtitle": "其三・武昌舊陌",
+          "rhyme": "上平十一真",
+          "lines": [
+            "舊陌連簷留鐵架",
+            "丹青幾度閱遊人",
+            "圓窗遞券痕猶在",
+            "粉壁懸燈榜屢新",
+            "萬戶垂頭窺寸鏡",
+            "一街仰首拾餘春",
+            "紅樓濕瓦凝煙霧",
+            "未冷銀光暖客身"
+          ]
+        },
+        {
+          "subtitle": "其四・雨巷歸途",
+          "rhyme": "下平一先",
+          "lines": [
+            "尋歸緩步喧聲歇",
+            "滿郭殘霖散作煙",
+            "掌裡餘箋猶記座",
+            "耳邊斷曲尚牽緣",
+            "流輪劃水穿城去",
+            "巷肆收篷枕雨眠",
+            "傘外雲層涵淺絳",
+            "翻疑幕落未停弦"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 24.5,
+        "reality": 23.5,
+        "structure": 18.0,
+        "diction": 13.5,
+        "resonance": 14.0,
+        "base": 93.5,
+        "ai_penalty": 2.0,
+        "net": 91.5
+      },
+      "strengths": "格律無誤，深具西門町武昌電影街氛圍與現代銀幕美學。其一「浮埃暗湧一光橫」「數客同宵誰識面，百年幻境暫偷生」「卻恐推門世已更」寫獨看晚場散場時的虛實抽離，極有深度；其二「步遠波平還自合，新開幻鏡照宵長」從積水倒影再造幻境，實中有虛；其三「萬戶垂頭窺寸鏡，一街仰首拾餘春」以手機小屏對照影院大銀幕，當代鋒芒畢露。",
+      "weaknesses": "其四明顯轉弱，「掌裡餘箋猶記座，耳邊斷曲尚牽緣」「翻疑幕落未停弦」流於鬆散的文藝抒情收尾，有湊足四首之感；其三「未冷銀光暖客身」亦稍嫌柔滑；跨首高頻意象重複偏多（「幻境／幻鏡／寸鏡」「銀幕／銀光／幕落」「耳畔／耳邊」「傘」「宵」）。",
+      "elimination_reason": "邊緣淘汰（淨分 91.5，勝於原池末段 R2/R4，但未能突破 93.0 領先門檻）：前三首具備 94 分以上實力，惜其四明顯鬆懈湊篇、流於散場文藝餘韻套路，且跨首意象詞複疊拉低整體完成度。",
+      "status": "eliminated",
+      "rank": null,
+      "eliminated_round": 15
+    },
+    {
+      "id": "R16",
+      "title": "《士林夜市凌晨洗街四首》",
+      "type": 5,
+      "origin": "第二階段 (R11-R20)",
+      "preface": "夜半過士林舊市，百攤既撤，鐵閘齊降。工徒曳管沖滌油垢，俄而載蔬曉車入巷，殘燈漸微，因得五律四首。",
+      "poems": [
+        {
+          "subtitle": "其一・落閘收喧",
+          "rhyme": "上平四支",
+          "lines": [
+            "百鑊煙初息",
+            "連街鐵閘垂",
+            "繁燈收炫影",
+            "冷砌膩餘脂",
+            "炙氣沉幽巷",
+            "雕甍出古祠",
+            "空坊徐卸粉",
+            "靜候滌腥時"
+          ]
+        },
+        {
+          "subtitle": "其二・飛溜滌垢",
+          "rhyme": "上平一東",
+          "lines": [
+            "長蛇盤冷陌",
+            "飛練挾雷沖",
+            "白沫掀油垢",
+            "陰溝瀉濁洪",
+            "雙靴支滑石",
+            "兩臂掣寒虹",
+            "滿肆膏粱跡",
+            "都歸一水空"
+          ]
+        },
+        {
+          "subtitle": "其三・曉車載蔬",
+          "rhyme": "下平十二侵",
+          "lines": [
+            "雙炬穿殘夜",
+            "晨車軋霧深",
+            "青蔬翻曉露",
+            "野馥襲寒襟",
+            "點貨聞鄉語",
+            "移筐動市音",
+            "新陳交一瞬",
+            "此際見城心"
+          ]
+        },
+        {
+          "subtitle": "其四・空巷殘燈",
+          "rhyme": "上平七虞",
+          "lines": [
+            "殘燈懸靜巷",
+            "餘潤映長衢",
+            "濕砌涵疏影",
+            "危簷墜細珠",
+            "輕嵐浮劍嶺",
+            "早鳥掠街隅",
+            "滓盡還真色",
+            "天光喚市蘇"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 24.0,
+        "reality": 23.5,
+        "structure": 18.0,
+        "diction": 13.5,
+        "resonance": 14.0,
+        "base": 93.0,
+        "ai_penalty": 2.5,
+        "net": 90.5
+      },
+      "strengths": "格律合度，反寫士林夜市「凌晨洗街」至早市卸菜的接軌時刻，選材大膽獨到。其一「雕甍出古祠」精準捕捉慈諴宮於鐵閘落後始顯的空間層次，「空坊徐卸粉，靜候滌腥時」譬喻貼切；其二「雙靴支滑石，兩臂掣寒虹。滿肆膏粱跡，都歸一水空」動態強勁且具佛理空寂餘味，其四點出「劍嶺」（劍潭山）亦見在地。",
+      "weaknesses": "其三末句「此際見城心」與其四末句「天光喚市蘇」流於直白正向的城市主題昇華，AI 總結腔明顯；其四中二聯偏向一般晨景寫生，氣力驟降；五律篇幅內「街」「市」「砌」「冷」「殘」「影」跨首複出偏多，影響凝練度。",
+      "elimination_reason": "邊緣淘汰（淨分 90.5，與原第 5 名 R2 持平，尚不足以擠進前段決選）：切入視角極佳且前二首生猛，但後二首漸轉說教式城市頌歌（「見城心」「喚市蘇」），收束清淺且跨首重字偏多。",
+      "status": "eliminated",
+      "rank": null,
+      "eliminated_round": 16
+    },
+    {
+      "id": "R17",
+      "title": "《溫州街桂巷夜訪舊書肆四首》",
+      "type": 7,
+      "origin": "第二階段 (R11-R20)",
+      "preface": "溫州街存舊木屋數椽，紅牆植桂，巷中藏二手書肆。比歲鄰陌起危樓，簷影益仄。秋夜訪書，因賦四律。",
+      "poems": [
+        {
+          "subtitle": "其一・桂巷矮牆",
+          "rhyme": "下平七陽",
+          "lines": [
+            "烏瓦舊垣斜出桂",
+            "暗飄秋屑滿衣香",
+            "濕苔靜蝕紅磚角",
+            "新廈高裁窄巷光",
+            "燈暈木櫺寒漸褪",
+            "紙薰陳架夜偏長",
+            "鄰街競築青雲第",
+            "難遏幽芬越矮牆"
+          ]
+        },
+        {
+          "subtitle": "其二・蠹紙眉批",
+          "rhyme": "上平十一真",
+          "lines": [
+            "抽編偶落枯花片",
+            "一室微浮故紙塵",
+            "朱筆細批前客意",
+            "素箋猶署少年春",
+            "零錢竟易千秋眼",
+            "狹架偏容百代人",
+            "門外萬金爭寸土",
+            "古書翻比市樓新"
+          ]
+        },
+        {
+          "subtitle": "其三・夜讀夾縫",
+          "rhyme": "下平八庚",
+          "lines": [
+            "臨案夜披蟲語細",
+            "隔垣高宇冷光明",
+            "層窗矗霧星河窄",
+            "矮屋含陰竹影清",
+            "危閣鎖冰人跡絕",
+            "古編開卷墨華生",
+            "休言隙地容身仄",
+            "讀徹方知萬境平"
+          ]
+        },
+        {
+          "subtitle": "其四・攜書歸巷",
+          "rhyme": "下平一先",
+          "lines": [
+            "攜書緩出幽扉外",
+            "冷蕊微沾故帙邊",
+            "街底暗渠流舊脈",
+            "樹頭危廈沒寒煙",
+            "孤燈斂影紅磚畔",
+            "數冊生溫客袖前",
+            "難卜此坊存幾歲",
+            "桂香潛入未翻篇"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 24.5,
+        "reality": 22.5,
+        "structure": 17.0,
+        "diction": 14.0,
+        "resonance": 14.0,
+        "base": 92.0,
+        "ai_penalty": 4.0,
+        "net": 88.0
+      },
+      "strengths": "格律零硬傷，對仗工雅，不乏極佳煉字與名句：其一「濕苔靜蝕紅磚角，新廈高裁窄巷光」一「裁」字極見功力；其二「門外萬金爭寸土，古書翻比市樓新」切中溫州街地價與舊書肆反差；其四「街底暗渠流舊脈」暗合當地舊水圳記憶，末句「難卜此坊存幾歲，桂香潛入未翻篇」餘韻婉轉。",
+      "weaknesses": "四首無一例外都在反覆操作「新廈／危閣壓迫 vs 矮屋／古書清雅」同一組對立（新廈、市樓、高宇、危閣、危廈連番出現），結構嚴重套板；其三尤為空泛湊數，「危閣鎖冰人跡絕」生硬誇張，結句「讀徹方知萬境平」落入心靈雞湯式說教；跨首詞彙高度重複（「矮」「危」「廈」「紅磚」「桂香」「古／故」「幽」「窄」）。",
+      "elimination_reason": "明確淘汰（淨分 88.0）：雖有數聯極具光彩之警句，但四首機械重複「豪宅高樓冷酷 vs 矮屋古書溫暖」的單一對比模板，其三明顯湊篇說理，AI 結構對稱與高頻詞重複痕跡過重。",
+      "status": "eliminated",
+      "rank": null,
+      "eliminated_round": 17
+    },
+    {
+      "id": "R18",
+      "title": "《夏夜登象山望信義燈火四首》",
+      "type": 5,
+      "origin": "第二階段 (R11-R20)",
+      "preface": "臺北盛夏如甑，夜猶蒸鬱。余常拾級登象山納涼，岩風拂汗，螢火窺林，而咫尺信義高塔冷光燭雲，因成五律四首。",
+      "poems": [
+        {
+          "subtitle": "其一・石階揮汗",
+          "rhyme": "上平一東",
+          "lines": [
+            "酷暑煎盆地",
+            "登岑赴晚風",
+            "汗垂階尚炙",
+            "蟬老樹猶烘",
+            "轉徑千梢豁",
+            "披襟百脈通",
+            "立岩衣漸爽",
+            "城火沸煙中"
+          ]
+        },
+        {
+          "subtitle": "其二・林風流螢",
+          "rhyme": "上平四支",
+          "lines": [
+            "避喧依野石",
+            "山氣冷人肌",
+            "密蕨翻風軟",
+            "流螢出草遲",
+            "不爭千市焰",
+            "偏戀一林枝",
+            "坐久衣添露",
+            "微光忽拂眉"
+          ]
+        },
+        {
+          "subtitle": "其三・巨塔冷暖",
+          "rhyme": "下平九青",
+          "lines": [
+            "佇立危崖畔",
+            "琉璃插夜冥",
+            "故陂翻火海",
+            "孤塔奪天星",
+            "室冷煎城暑",
+            "燈繁蝕岫青",
+            "谷飆無價取",
+            "涼意滿山亭"
+          ]
+        },
+        {
+          "subtitle": "其四・雲影歸懷",
+          "rhyme": "上平十二文",
+          "lines": [
+            "夜深喧漸散",
+            "高塔隱浮雲",
+            "遠市車聲寂",
+            "幽篁露氣芬",
+            "一襟收嶺霧",
+            "雙履返人群",
+            "回首青巒暗",
+            "林濤隔巷聞"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 24.5,
+        "reality": 22.0,
+        "structure": 17.5,
+        "diction": 13.5,
+        "resonance": 13.0,
+        "base": 90.5,
+        "ai_penalty": 3.5,
+        "net": 87.0
+      },
+      "strengths": "五律格律工穩。其三為全組亮點，「故陂翻火海，孤塔奪天星。室冷煎城暑，燈繁蝕岫青」將信義計畫區前身三張犁舊陂歷史、冷氣排熱加劇熱島效應與光害蝕山濃縮於二十字中，當代批判鋒芒極佳；其一「酷暑煎盆地」「汗垂階尚炙，蟬老樹猶烘」體感真切。",
+      "weaknesses": "水準嚴重不均：其二「不爭千市焰，偏戀一林枝」與其三結句「谷飆無價取，涼意滿山亭」滑回傳統避世說理套路；其四全首流於安全清淡的古典遊記語彙（「遠市車聲寂，幽篁露氣芬」「一襟收嶺霧，雙履返人群」），與其三銳度嚴重脫節；「琉璃插夜冥」略嫌湊韻。",
+      "elimination_reason": "明確淘汰（淨分 87.0）：組詩水準起伏過大，除其三具當代銳度外，其餘三首漸入山林清高說理與一般登高夜景套語，其四尤見平庸，整體 AI 慣性收尾痕跡明顯。",
+      "status": "eliminated",
+      "rank": null,
+      "eliminated_round": 18
+    },
+    {
+      "id": "R19",
+      "title": "《萬華青草巷尋藥問疾四首》",
+      "type": 7,
+      "origin": "第二階段 (R11-R20)",
+      "preface": "盆地多濕，連旬倦怠，遂轉西昌街側青草巷尋方。見竹篩曝草、苦釜騰煙，老肆問疾如常，感而賦此四律。",
+      "poems": [
+        {
+          "subtitle": "其一",
+          "rhyme": "下平七陽",
+          "lines": [
+            "積濕侵肌眠未穩",
+            "曲穿窄巷滿襟香",
+            "竹篩曝午翻青艾",
+            "麻索懸陰束野桑",
+            "帶土根鬚猶認嶺",
+            "度簷煙篆半依牆",
+            "迎風一嗅胸先豁",
+            "早識群峰即藥方"
+          ]
+        },
+        {
+          "subtitle": "其二",
+          "rhyme": "上平十一真",
+          "lines": [
+            "銅鍋晝沸騰濃霧",
+            "一盞烏漿入口辛",
+            "市販停肩揩熱額",
+            "工徒仰首潤焦唇",
+            "甘腴易助心頭火",
+            "苦澀翻生舌底津",
+            "飲罷單衫初透汗",
+            "由來草木不諛人"
+          ]
+        },
+        {
+          "subtitle": "其三",
+          "rhyme": "下平八庚",
+          "lines": [
+            "瘴雨曾迷三邑渡",
+            "靈籤分劑活民生",
+            "藥櫥密格題鄉語",
+            "舊秤銀星辨重輕",
+            "診簿難名筋骨倦",
+            "巷翁細問起居平",
+            "朱繩繫緊丁寧簡",
+            "慢火徐煎趁暖傾"
+          ]
+        },
+        {
+          "subtitle": "其四",
+          "rhyme": "上平一東",
+          "lines": [
+            "攜囊步出西昌暮",
+            "歸路車流捲北風",
+            "皺葉入湯還故態",
+            "荒山隨氣滿居中",
+            "豈期寸草沉疴去",
+            "但得微溫百脈通",
+            "瓷碗啜殘簷雨細",
+            "餘芬著枕夜初空"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 25.0,
+        "reality": 24.5,
+        "structure": 19.5,
+        "diction": 14.0,
+        "resonance": 14.5,
+        "base": 97.5,
+        "ai_penalty": 1.0,
+        "net": 96.5
+      },
+      "strengths": "七律格律精嚴零硬傷，章法自「入巷聞香—街邊飲茶—問疾溯史—歸家煎藥」一氣流轉，毫無機械對稱。在地歷史與庶民肌理深厚入骨：「瘴雨曾迷三邑渡，靈籤分劑活民生」直溯艋舺三邑開墾求藥籤史脈；「市販停肩揩熱額，工徒仰首潤焦唇」「藥櫥密格題鄉語，舊秤銀星辨重輕」活現西昌街日常；「診簿難名筋骨倦，巷翁細問起居平」精準寫出當代慢性疲勞與庶民溫情。警句迭出，「由來草木不諛人」風骨奇崛，「皺葉入湯還故態，荒山隨氣滿居中」化實為虛、奇思絕妙，尾聯節制溫厚，真人名家手筆。",
+      "weaknesses": "近乎無瑕，唯其四「荒山隨氣滿居中」之「居中」一詞略覺小拗以就一東韻，稍不如全組其餘句法渾然天成；「簷」「巷」各二見，屬極微瑕疵。",
+      "elimination_reason": "強烈建議晉級並暫居新科榜首（淨分 96.5，超越原第 1 名 R10 95.5）：全組四首無一弱章，兼融歷史縱深、庶民現場、當代亞健康身體感與東坡式奇思警句，去盡對仗套板與 AI 昇華腔，格律零瑕。",
+      "status": "surviving",
+      "rank": 1,
+      "eliminated_round": null
+    },
+    {
+      "id": "R20",
+      "title": "《關渡宮前冬日觀鳥候潮四首》",
+      "type": 5,
+      "origin": "第二階段 (R11-R20)",
+      "preface": "冬晴詣關渡宮前，瞰淡水河口潮汐吞吐。紅樹護岸，群鷺點沙，遠鏡與漁舟錯落冬陽間，成五律四章。",
+      "poems": [
+        {
+          "subtitle": "其一",
+          "rhyme": "下平九青",
+          "lines": [
+            "冬海吞江口",
+            "寒潮齧淺汀",
+            "露根爭抱淖",
+            "凍葉竟含青",
+            "古殿爐煙淡",
+            "長灘水氣腥",
+            "忽驚沙影動",
+            "萬點下霜翎"
+          ]
+        },
+        {
+          "subtitle": "其二",
+          "rhyme": "上平四支",
+          "lines": [
+            "河堤支遠鏡",
+            "白鷺立清漪",
+            "理羽絲堪數",
+            "窺魚趾不移",
+            "群眸圍尺管",
+            "孤客借荒湄",
+            "陡起衝風去",
+            "餘波滿眼馳"
+          ]
+        },
+        {
+          "subtitle": "其三",
+          "rhyme": "下平十一尤",
+          "lines": [
+            "霽日開雙岫",
+            "金鱗湧濁流",
+            "短篷烘濕網",
+            "舊纜繫漁舟",
+            "岸闊飛橋跨",
+            "洲平候雁留",
+            "竹篙撐碎浪",
+            "身與野鷗浮"
+          ]
+        },
+        {
+          "subtitle": "其四",
+          "rhyme": "上平十三元",
+          "lines": [
+            "夕陽沉遠浦",
+            "暗汐入關門",
+            "歸鳥投林密",
+            "宮燈隔霧昏",
+            "層樓明市火",
+            "冷渚息人喧",
+            "宿翼知南北",
+            "新潮沒舊痕"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 25.0,
+        "reality": 21.5,
+        "structure": 18.0,
+        "diction": 14.0,
+        "resonance": 13.0,
+        "base": 91.5,
+        "ai_penalty": 2.5,
+        "net": 89.0
+      },
+      "strengths": "五律格律零瑕，聲韻清朗，關渡口生態與地景觀察極為準確：其一「露根爭抱淖，凍葉竟含青」寫水筆仔紅樹林極肖；其二「群眸圍尺管，孤客借荒湄」捕捉現代望遠鏡賞鳥與白鷺孤棲之趣；其四「宿翼知南北，新潮沒舊痕」收束開闊有餘韻。",
+      "weaknesses": "全組偏重客觀寫景與旅遊紀勝，情感深度與人文厚度偏輕；其三「短篷烘濕網，舊纜繫漁舟」「竹篙撐碎浪，身與野鷗浮」近乎純古典漁父山水套寫，欠缺不可替代的當代臺北生命感；其四「層樓明市火，冷渚息人喧」亦微帶城野對比慣性。",
+      "elimination_reason": "淘汰（淨分 89.0）：工整清雅但偏向生態風景寫生手冊，其三近乎純古典山水漁舟套景，缺乏令人動容的生命體感、人情溫度或當代思辨張力，難以在決審脫穎而出。",
+      "status": "eliminated",
+      "rank": null,
+      "eliminated_round": 20
+    }
+  ]
+};

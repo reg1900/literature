@@ -1,0 +1,947 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>臺北文學獎・古典律詩組詩 20 輪演化檔案</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@500;600;700;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f6f2ea;
+      --paper: #fffdf8;
+      --paper-alt: #f1ebe0;
+      --ink: #1e1b18;
+      --ink-soft: #5c5449;
+      --ink-mute: #8c8274;
+      --line: #e2d8c8;
+      --seal: #9e2a2b;
+      --seal-soft: rgba(158, 42, 43, 0.09);
+      --gold: #a67c37;
+      --gold-soft: rgba(166, 124, 55, 0.12);
+      --jade: #2d6a5a;
+      --jade-soft: rgba(45, 106, 90, 0.11);
+      --shadow: 0 6px 24px rgba(30, 27, 24, 0.06);
+      --radius: 14px;
+    }
+
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Noto Sans TC", -apple-system, BlinkMacSystemFont, "Microsoft JhengHei", sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .serif { font-family: "Noto Serif TC", "PMingLiU", "Songti TC", Georgia, serif; }
+
+    /* Subtle paper texture */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      background-image: radial-gradient(rgba(166, 124, 55, 0.06) 1px, transparent 0);
+      background-size: 28px 28px;
+      z-index: 0;
+    }
+
+    .wrap {
+      position: relative;
+      z-index: 1;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 28px 20px 80px;
+    }
+
+    /* Header / Hero */
+    .hero {
+      background: linear-gradient(135deg, #fffdf9 0%, #f3ece0 100%);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 32px 32px 26px;
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::after {
+      content: "律詩演化";
+      font-family: "Noto Serif TC", serif;
+      position: absolute;
+      right: 28px;
+      top: 18px;
+      font-size: 56px;
+      font-weight: 900;
+      letter-spacing: 8px;
+      color: rgba(158, 42, 43, 0.06);
+      pointer-events: none;
+      user-select: none;
+    }
+    .hero-top {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+    .seal-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--seal);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 1px;
+      padding: 3px 10px;
+      border-radius: 4px;
+    }
+    .meta-pill {
+      font-size: 12px;
+      color: var(--ink-soft);
+      background: rgba(255,255,255,0.75);
+      border: 1px solid var(--line);
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+    .hero h1 {
+      margin: 0 0 8px;
+      font-size: clamp(24px, 3.2vw, 34px);
+      font-weight: 900;
+      letter-spacing: 1.5px;
+      color: var(--ink);
+    }
+    .hero p.sub {
+      margin: 0 0 22px;
+      color: var(--ink-soft);
+      font-size: 14.5px;
+      max-width: 780px;
+    }
+
+    /* KPI Grid */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
+      gap: 12px;
+    }
+    .kpi {
+      background: rgba(255, 253, 248, 0.9);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+    .kpi-label { font-size: 12px; color: var(--ink-mute); margin-bottom: 4px; }
+    .kpi-val { font-size: 23px; font-weight: 800; color: var(--ink); line-height: 1.25; }
+    .kpi-val.accent { color: var(--seal); }
+    .kpi-val.jade { color: var(--jade); }
+    .kpi-sub { font-size: 12px; color: var(--ink-soft); margin-top: 3px; }
+
+    /* Notice Banner */
+    .notice {
+      margin-top: 14px;
+      background: var(--seal-soft);
+      border-left: 3px solid var(--seal);
+      border-radius: 0 8px 8px 0;
+      padding: 10px 14px;
+      font-size: 12.8px;
+      color: #5c1f20;
+    }
+
+    /* Chart Card */
+    .section-card {
+      margin-top: 22px;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 22px 24px;
+      box-shadow: var(--shadow);
+    }
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .section-head h2 {
+      margin: 0;
+      font-size: 19px;
+      font-weight: 800;
+      letter-spacing: 0.8px;
+    }
+    .legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      font-size: 12.5px;
+      color: var(--ink-soft);
+    }
+    .legend span { display: inline-flex; align-items: center; gap: 6px; }
+    .dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+
+    .chart-box {
+      position: relative;
+      width: 100%;
+      overflow-x: auto;
+    }
+    .chart-tooltip {
+      position: absolute;
+      pointer-events: none;
+      background: rgba(30, 27, 24, 0.94);
+      color: #faf7f2;
+      padding: 10px 13px;
+      border-radius: 10px;
+      font-size: 12.5px;
+      line-height: 1.55;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.22);
+      opacity: 0;
+      transition: opacity 0.14s ease;
+      max-width: 280px;
+      z-index: 10;
+    }
+
+    /* Tabs */
+    .tabs {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 24px;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 10px;
+    }
+    .tab-btn {
+      border: 1px solid var(--line);
+      background: var(--paper);
+      color: var(--ink-soft);
+      padding: 9px 16px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.16s ease;
+      font-family: inherit;
+    }
+    .tab-btn:hover { border-color: var(--gold); color: var(--ink); }
+    .tab-btn.active {
+      background: var(--ink);
+      color: #fffdf8;
+      border-color: var(--ink);
+    }
+
+    .panel { display: none; margin-top: 18px; }
+    .panel.active { display: block; }
+
+    /* Top 6 Grid */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+      gap: 16px;
+    }
+    .poem-card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      cursor: pointer;
+      transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+    }
+    .poem-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--gold);
+      box-shadow: 0 10px 28px rgba(30, 27, 24, 0.1);
+    }
+    .poem-card.rank-1 {
+      border-color: rgba(158, 42, 43, 0.45);
+      background: linear-gradient(180deg, #fffdf9 0%, #fcf7ee 100%);
+    }
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+    }
+    .badge-row { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+    .rank-badge {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 2px 9px;
+      border-radius: 6px;
+      background: var(--gold-soft);
+      color: #7c591e;
+    }
+    .rank-badge.r1 { background: var(--seal); color: #fff; }
+    .rank-badge.elim { background: #ece6dc; color: var(--ink-soft); }
+    .type-badge {
+      font-size: 11.5px;
+      padding: 2px 8px;
+      border-radius: 6px;
+      border: 1px solid var(--line);
+      color: var(--ink-soft);
+    }
+    .score-pill {
+      text-align: right;
+      flex-shrink: 0;
+    }
+    .score-num {
+      font-size: 24px;
+      font-weight: 800;
+      color: var(--seal);
+      line-height: 1.1;
+    }
+    .score-sub {
+      font-size: 11.5px;
+      color: var(--ink-mute);
+    }
+    .card-title {
+      margin: 0;
+      font-size: 18.5px;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+    }
+    .card-preface {
+      margin: 0;
+      font-size: 13px;
+      color: var(--ink-soft);
+      background: var(--paper-alt);
+      padding: 8px 11px;
+      border-radius: 8px;
+    }
+    .preview-couplet {
+      font-size: 15px;
+      color: var(--ink);
+      letter-spacing: 1px;
+      line-height: 1.8;
+      border-left: 2px solid var(--gold);
+      padding-left: 10px;
+      margin: 0;
+    }
+    .bars { display: flex; flex-direction: column; gap: 5px; }
+    .bar-row {
+      display: grid;
+      grid-template-columns: 58px 1fr 38px;
+      align-items: center;
+      gap: 8px;
+      font-size: 11.5px;
+      color: var(--ink-soft);
+    }
+    .bar-track {
+      height: 6px;
+      background: #ece5d8;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .bar-fill { height: 100%; background: var(--jade); border-radius: 999px; }
+    .bar-fill.ai { background: var(--seal); }
+    .card-foot {
+      margin-top: auto;
+      padding-top: 8px;
+      border-top: 1px dashed var(--line);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12.5px;
+      color: var(--gold);
+      font-weight: 600;
+    }
+
+    /* Filter Toolbar */
+    .toolbar {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      align-items: center;
+      margin-bottom: 14px;
+    }
+    .search-input {
+      flex: 1;
+      min-width: 220px;
+      padding: 9px 14px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: var(--paper);
+      font-size: 14px;
+      font-family: inherit;
+      color: var(--ink);
+    }
+    .search-input:focus { outline: none; border-color: var(--gold); }
+    .chip {
+      border: 1px solid var(--line);
+      background: var(--paper);
+      color: var(--ink-soft);
+      padding: 7px 12px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .chip.active { background: var(--seal); color: #fff; border-color: var(--seal); }
+
+    /* Table */
+    .table-wrap {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow-x: auto;
+      box-shadow: var(--shadow);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+      min-width: 820px;
+    }
+    th {
+      background: var(--paper-alt);
+      color: var(--ink-soft);
+      font-weight: 700;
+      text-align: left;
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--line);
+      white-space: nowrap;
+    }
+    td {
+      padding: 12px 14px;
+      border-bottom: 1px solid #efe8dc;
+      vertical-align: top;
+    }
+    tbody tr { cursor: pointer; transition: background 0.12s; }
+    tbody tr:hover { background: #fbf6ec; }
+    .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .ai-tag {
+      display: inline-block;
+      padding: 1px 7px;
+      border-radius: 5px;
+      background: var(--seal-soft);
+      color: var(--seal);
+      font-weight: 700;
+      font-size: 12px;
+    }
+    .reason-cell { color: var(--ink-soft); max-width: 390px; font-size: 13px; }
+
+    /* Rubric grid */
+    .rubric-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 14px;
+    }
+    .rubric-box {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      box-shadow: var(--shadow);
+    }
+    .rubric-box h3 { margin: 0 0 8px; font-size: 16px; color: var(--seal); }
+    .rubric-box p, .rubric-box li { font-size: 13.5px; color: var(--ink-soft); }
+    .rubric-box ul { margin: 0; padding-left: 18px; }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(24, 21, 18, 0.56);
+      backdrop-filter: blur(3px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      z-index: 100;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      max-width: 820px;
+      width: 100%;
+      max-height: 88vh;
+      overflow-y: auto;
+      padding: 28px 30px;
+      box-shadow: 0 24px 60px rgba(0,0,0,0.28);
+      position: relative;
+    }
+    .modal-close {
+      position: sticky;
+      top: 0;
+      float: right;
+      background: var(--paper-alt);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      width: 34px;
+      height: 34px;
+      font-size: 18px;
+      cursor: pointer;
+      color: var(--ink);
+    }
+    .modal h2 { margin: 0 0 8px; font-size: 24px; }
+    .poem-block {
+      background: #faf6ee;
+      border: 1px solid #e7decb;
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin-bottom: 12px;
+    }
+    .poem-block-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+      gap: 8px;
+    }
+    .poem-block-head strong { font-size: 15.5px; color: var(--ink); }
+    .rhyme-tag {
+      font-size: 12px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--gold-soft);
+      color: #7c591e;
+      font-weight: 600;
+    }
+    .poem-lines {
+      font-size: 17px;
+      line-height: 2;
+      letter-spacing: 2px;
+      color: var(--ink);
+      margin: 0;
+    }
+    .critique-box {
+      margin-top: 14px;
+      padding: 14px 16px;
+      border-radius: 12px;
+      background: var(--paper-alt);
+      font-size: 13.5px;
+    }
+    .critique-box p { margin: 6px 0; }
+
+    @media (max-width: 640px) {
+      .hero { padding: 22px 18px; }
+      .hero::after { display: none; }
+      .modal { padding: 20px 18px; }
+      .poem-lines { font-size: 15.5px; letter-spacing: 1px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div class="hero-top">
+        <span class="seal-tag">臺北文學獎・古典詩演化實驗</span>
+        <span class="meta-pill" id="meta-updated"></span>
+        <span class="meta-pill">第 29 屆體例：律詩組詩（4 首一組）</span>
+      </div>
+      <h1 class="serif" id="hero-title">臺北文學獎・古典律詩組詩演化檔案</h1>
+      <p class="sub" id="hero-sub"></p>
+
+      <div class="kpi-grid" id="kpi-grid"></div>
+
+      <div class="notice">
+        <strong>實驗與合規聲明：</strong>本網頁呈現之多輪自寫自評、AI 味扣分與末位淘汰成果，係依臺北市政府文化局第 25–28 屆官方《決審會議紀錄》評審標準所作之創作演化研究與教學觀摩範例。依第 29 屆臺北文學獎簡章規定，嚴禁使用 AI 生成或輔助創作實際投稿參賽。
+      </div>
+    </header>
+
+    <section class="section-card">
+      <div class="section-head">
+        <div>
+          <h2 class="serif">演化趨勢圖（初始 → 第 20 輪）</h2>
+          <div style="font-size:12.5px;color:var(--ink-mute);margin-top:2px;">滑鼠移至各輪節點可檢視該輪新增與淘汰作品詳情</div>
+        </div>
+        <div class="legend">
+          <span><i class="dot" style="background:#9e2a2b"></i>第 1 名最高分</span>
+          <span><i class="dot" style="background:#2d6a5a"></i>六組池平均淨分</span>
+          <span><i class="dot" style="background:#a67c37"></i>第 6 名進榜門檻</span>
+          <span><i class="dot" style="background:#6c757d"></i>平均 AI 味扣分（右軸）</span>
+        </div>
+      </div>
+      <div class="chart-box" id="chart-box">
+        <div class="chart-tooltip" id="chart-tooltip"></div>
+      </div>
+    </section>
+
+    <nav class="tabs" role="tablist">
+      <button class="tab-btn active" data-tab="top6">🏆 存活前六強 (6)</button>
+      <button class="tab-btn" data-tab="elims">📉 20 輪淘汰全紀錄 (20)</button>
+      <button class="tab-btn" data-tab="archive">📚 全 26 組詩集檔案庫 (104 首)</button>
+      <button class="tab-btn" data-tab="rubric">📜 官方評審標準與扣分尺規</button>
+    </nav>
+
+    <section class="panel active" id="panel-top6">
+      <div class="cards-grid" id="top6-grid"></div>
+    </section>
+
+    <section class="panel" id="panel-elims">
+      <div class="toolbar">
+        <input class="search-input" id="elim-search" placeholder="搜尋篇名、編號或淘汰理由（如：出韻、AI 味、六連仄、懷舊）..." />
+        <button class="chip active" data-efilter="all">全部 (20)</button>
+        <button class="chip" data-efilter="orig">初始六組淘汰 (6)</button>
+        <button class="chip" data-efilter="gen">自寫精英淘汰 (14)</button>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>輪次</th>
+              <th>本輪新增作品（淨分）</th>
+              <th>本輪淘汰作品（第 7 名）</th>
+              <th class="num">基礎分</th>
+              <th class="num">AI 扣分</th>
+              <th class="num">最終淨分</th>
+              <th>被淘汰的主要理由</th>
+            </tr>
+          </thead>
+          <tbody id="elim-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-archive">
+      <div class="toolbar">
+        <input class="search-input" id="arch-search" placeholder="全文檢索 104 首詩句、篇名、韻部或關鍵字（如：青草、北門、酒廠、颱風）..." />
+        <button class="chip active" data-afilter="all">全部 (26)</button>
+        <button class="chip" data-afilter="surviving">存活前六 (6)</button>
+        <button class="chip" data-afilter="eliminated">已淘汰 (20)</button>
+        <button class="chip" data-afilter="7">七言律詩</button>
+        <button class="chip" data-afilter="5">五言律詩</button>
+      </div>
+      <div class="cards-grid" id="archive-grid"></div>
+    </section>
+
+    <section class="panel" id="panel-rubric">
+      <div class="rubric-grid">
+        <div class="rubric-box">
+          <h3 class="serif">1. 格律與聲韻（25 分）</h3>
+          <p>嚴守《平水韻》與近體律詩法度：四首全換韻、精確檢核入聲字、絕不容許出韻、押仄韻、三平尾、奇數句收平、孤平、四連仄或單首重字。</p>
+        </div>
+        <div class="rubric-box">
+          <h3 class="serif">2. 實虛相生與在地性（25 分）</h3>
+          <p>對標顏崑陽教授「實中有虛、虛中有實」原則：須具備具體真實的臺北生活座標與當代感，避免純寫景如旅遊手冊，亦避免空泛不著地的想像臺北。</p>
+        </div>
+        <div class="rubric-box">
+          <h3 class="serif">3. 組詩布陣與章法（20 分）</h3>
+          <p>對標普義南教授「律詩重視布陣嚴密，嚴整之中見流動」：四首須有時間、空間或情感的必然推進，不可各自孤立，亦不可為湊四首而重複鋪衍。</p>
+        </div>
+        <div class="rubric-box">
+          <h3 class="serif">4. 煉字對仗與雅俗（15 分）</h3>
+          <p>頷頸聯對仗自然工整；現代都市名詞須典雅轉譯，避開打油俗氣（如「垃圾桶味稠」）與過度濃縮生造詞（王偉勇點名禁忌）。</p>
+        </div>
+        <div class="rubric-box">
+          <h3 class="serif">5. 詩境餘韻與深度（15 分）</h3>
+          <p>對標李建崑六字訣與王文進比興傳統：重視真摯生命體感、歷史縱深、以景結情與言外餘味，而非直白吶喊滄桑。</p>
+        </div>
+        <div class="rubric-box">
+          <h3 class="serif">⚠️ AI 味扣分（0 ～ -15 分）</h3>
+          <ul>
+            <li><strong>模板複製型（-8 ~ -15）</strong>：反覆「最是／唯有」尾聯、跨首撞句、單韻死磕。</li>
+            <li><strong>高階文藝型（-4 ~ -9）</strong>：高頻憂鬱詞簇（殘舊昏寒渺茫）、四首標準昇華結尾、空腔寫景。</li>
+            <li><strong>輕度結構工整（-1 ~ -3.5）</strong>：四首過於對稱的今昔排比或微問作結。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Poem Reading Modal -->
+  <div class="modal-backdrop" id="modal-backdrop">
+    <div class="modal" id="modal-content"></div>
+  </div>
+
+  <script src="data.js"></script>
+  <script>
+    const D = window.POETRY_DATA;
+    const setById = Object.fromEntries(D.all_sets.map(s => [s.id, s]));
+
+    // Header & KPIs
+    document.getElementById("hero-title").textContent = D.meta.title;
+    document.getElementById("hero-sub").textContent = D.meta.subtitle;
+    document.getElementById("meta-updated").textContent = `資料更新：${D.meta.updated_at}（第 20 輪完成版）`;
+
+    const t0 = D.timeline[0];
+    const tLast = D.timeline[D.timeline.length - 1];
+    const champ = D.top6[0];
+    document.getElementById("kpi-grid").innerHTML = `
+      <div class="kpi">
+        <div class="kpi-label">累計演化輪數</div>
+        <div class="kpi-val">${D.meta.completed_rounds} 輪</div>
+        <div class="kpi-sub">參評 ${D.meta.total_sets} 組／共 ${D.meta.total_poems} 首律詩</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">六組池平均淨分</div>
+        <div class="kpi-val jade">${t0.avg_net.toFixed(1)} → ${tLast.avg_net.toFixed(2)}</div>
+        <div class="kpi-sub">累計提升 +${(tLast.avg_net - t0.avg_net).toFixed(2)} 分</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">平均 AI 味扣分</div>
+        <div class="kpi-val accent">-${t0.avg_ai.toFixed(2)} → -${tLast.avg_ai.toFixed(2)}</div>
+        <div class="kpi-sub">AI 味顯著降幅 ${Math.round((1 - tLast.avg_ai / t0.avg_ai) * 100)}%</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">目前進榜門檻（第 6 名）</div>
+        <div class="kpi-val">${tLast.cutline_net.toFixed(1)} 分</div>
+        <div class="kpi-sub">初始第 6 名僅 ${t0.cutline_net.toFixed(1)} 分</div>
+      </div>
+      <div class="kpi" style="cursor:pointer" onclick="openModal('${champ.id}')">
+        <div class="kpi-label">第 20 輪總冠軍（點看全文）</div>
+        <div class="kpi-val accent serif" style="font-size:17px">${champ.id} ${champ.title}</div>
+        <div class="kpi-sub">淨分 ${champ.scores.net.toFixed(1)}（基礎 ${champ.scores.base.toFixed(1)} / AI -${champ.scores.ai_penalty.toFixed(1)}）</div>
+      </div>
+    `;
+
+    // Interactive SVG Evolution Chart
+    function renderChart() {
+      const box = document.getElementById("chart-box");
+      const tooltip = document.getElementById("chart-tooltip");
+      const W = 1040, H = 310;
+      const pad = { l: 48, r: 48, t: 22, b: 36 };
+      const plotW = W - pad.l - pad.r;
+      const plotH = H - pad.t - pad.b;
+      const pts = D.timeline;
+      const minY = 40, maxY = 100;
+      const maxAI = 10;
+
+      const xOf = i => pad.l + (i / (pts.length - 1)) * plotW;
+      const yScore = v => pad.t + (1 - (v - minY) / (maxY - minY)) * plotH;
+      const yAI = v => pad.t + (1 - v / maxAI) * plotH;
+
+      const pathOf = (fn) => pts.map((p, i) => `${i === 0 ? "M" : "L"}${xOf(i).toFixed(1)},${fn(p).toFixed(1)}`).join(" ");
+
+      let grid = "";
+      for (let v = 40; v <= 100; v += 10) {
+        const y = yScore(v);
+        grid += `<line x1="${pad.l}" y1="${y}" x2="${W - pad.r}" y2="${y}" stroke="#ece4d6" stroke-dasharray="${v===40?'':'4 4'}" />`;
+        grid += `<text x="${pad.l - 8}" y="${y + 4}" text-anchor="end" font-size="11" fill="#8c8274">${v}</text>`;
+      }
+      for (let a = 0; a <= 10; a += 2) {
+        const y = yAI(a);
+        grid += `<text x="${W - pad.r + 8}" y="${y + 4}" text-anchor="start" font-size="11" fill="#8c8274">-${a}</text>`;
+      }
+      let xLabels = "";
+      pts.forEach((p, i) => {
+        if (i % 2 === 0 || i === pts.length - 1) {
+          xLabels += `<text x="${xOf(i)}" y="${H - 12}" text-anchor="middle" font-size="11" fill="#6b6257">${p.label}</text>`;
+        }
+      });
+
+      let hitCircles = "";
+      pts.forEach((p, i) => {
+        const cx = xOf(i);
+        hitCircles += `
+          <circle cx="${cx}" cy="${yScore(p.top1_net)}" r="4" fill="#9e2a2b" />
+          <circle cx="${cx}" cy="${yScore(p.avg_net)}" r="4" fill="#2d6a5a" />
+          <circle cx="${cx}" cy="${yScore(p.cutline_net)}" r="3.5" fill="#a67c37" />
+          <circle cx="${cx}" cy="${yAI(p.avg_ai)}" r="3.5" fill="#6c757d" />
+          <rect x="${cx - 18}" y="${pad.t}" width="36" height="${plotH}" fill="transparent" data-idx="${i}" class="chart-hit" style="cursor:pointer" />
+        `;
+      });
+
+      const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+      svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+      svg.style.width = "100%";
+      svg.style.minWidth = "680px";
+      svg.style.height = "auto";
+      svg.innerHTML = `
+        ${grid}
+        ${xLabels}
+        <path d="${pathOf(p => yAI(p.avg_ai))}" fill="none" stroke="#6c757d" stroke-width="2" stroke-dasharray="5 4" />
+        <path d="${pathOf(p => yScore(p.cutline_net))}" fill="none" stroke="#a67c37" stroke-width="2.2" />
+        <path d="${pathOf(p => yScore(p.avg_net))}" fill="none" stroke="#2d6a5a" stroke-width="2.8" />
+        <path d="${pathOf(p => yScore(p.top1_net))}" fill="none" stroke="#9e2a2b" stroke-width="2.8" />
+        ${hitCircles}
+      `;
+      box.insertBefore(svg, tooltip);
+
+      svg.querySelectorAll(".chart-hit").forEach(el => {
+        el.addEventListener("mouseenter", e => {
+          const p = pts[Number(el.dataset.idx)];
+          tooltip.innerHTML = `
+            <div style="font-weight:700;margin-bottom:4px;color:#f3d79b">${p.round === 0 ? "初始基準（原六組）" : `第 ${p.round} 輪 (${p.label})`}</div>
+            <div>第 1 名：<strong>${p.top1_id}</strong> (${p.top1_net.toFixed(1)})</div>
+            <div>池中均分：<strong>${p.avg_net.toFixed(2)}</strong> ｜ 門檻：<strong>${p.cutline_net.toFixed(1)}</strong></div>
+            <div>平均 AI 扣分：<strong>-${p.avg_ai.toFixed(2)}</strong></div>
+            ${p.added_id ? `<div style="margin-top:4px;border-top:1px solid rgba(255,255,255,0.18);padding-top:4px;">新增：${p.added_id} ${p.added_title} (${p.added_net.toFixed(1)})<br/>淘汰：${p.eliminated_id} ${p.eliminated_title} (${p.eliminated_net.toFixed(1)})</div>` : ""}
+          `;
+          tooltip.style.opacity = "1";
+        });
+        el.addEventListener("mousemove", e => {
+          const rect = box.getBoundingClientRect();
+          let left = e.clientX - rect.left + 14;
+          if (left + 280 > rect.width) left = e.clientX - rect.left - 290;
+          tooltip.style.left = Math.max(8, left) + "px";
+          tooltip.style.top = Math.max(8, e.clientY - rect.top - 10) + "px";
+        });
+        el.addEventListener("mouseleave", () => { tooltip.style.opacity = "0"; });
+      });
+    }
+    renderChart();
+
+    // Card Builder
+    function makeCard(s) {
+      const sc = s.scores;
+      const isTop = s.status === "surviving";
+      const rankBadge = isTop
+        ? `<span class="rank-badge ${s.rank === 1 ? "r1" : ""}">第 ${s.rank} 名</span>`
+        : `<span class="rank-badge elim">第 ${s.eliminated_round} 輪淘汰</span>`;
+      const p0 = s.poems[0];
+      const preview = `${p0.lines[0]}，${p0.lines[1]}。<br/>${p0.lines[2]}，${p0.lines[3]}。`;
+      return `
+        <article class="poem-card ${s.rank === 1 ? "rank-1" : ""}" onclick="openModal('${s.id}')">
+          <div class="card-top">
+            <div>
+              <div class="badge-row">
+                ${rankBadge}
+                <span class="type-badge">${s.id}</span>
+                <span class="type-badge">${s.type}言律詩</span>
+              </div>
+              <h3 class="card-title serif" style="margin-top:8px">${s.title}</h3>
+            </div>
+            <div class="score-pill">
+              <div class="score-num">${sc.net.toFixed(1)}</div>
+              <div class="score-sub">基礎 ${sc.base.toFixed(1)}｜AI -${sc.ai_penalty.toFixed(1)}</div>
+            </div>
+          </div>
+          <p class="card-preface">${s.preface || s.strengths}</p>
+          <p class="preview-couplet serif">${preview}</p>
+          <div class="bars">
+            <div class="bar-row"><span>格律聲韻</span><div class="bar-track"><div class="bar-fill" style="width:${(sc.meter/25)*100}%"></div></div><span>${sc.meter}/25</span></div>
+            <div class="bar-row"><span>實虛在地</span><div class="bar-track"><div class="bar-fill" style="width:${(sc.reality/25)*100}%"></div></div><span>${sc.reality}/25</span></div>
+            <div class="bar-row"><span>組詩布陣</span><div class="bar-track"><div class="bar-fill" style="width:${(sc.structure/20)*100}%"></div></div><span>${sc.structure}/20</span></div>
+            <div class="bar-row"><span>AI 味扣分</span><div class="bar-track"><div class="bar-fill ai" style="width:${(sc.ai_penalty/15)*100}%"></div></div><span>-${sc.ai_penalty}</span></div>
+          </div>
+          <div class="card-foot">
+            <span>${s.origin}</span>
+            <span>閱讀四首全文與完整評語 →</span>
+          </div>
+        </article>
+      `;
+    }
+
+    // Top 6 render
+    document.getElementById("top6-grid").innerHTML = D.top6.map(makeCard).join("");
+
+    // Eliminations table
+    let eFilter = "all";
+    function renderElims() {
+      const q = document.getElementById("elim-search").value.trim().toLowerCase();
+      const rows = D.eliminations.filter(e => {
+        if (eFilter === "orig" && !e.eliminated_id.startsWith("原#")) return false;
+        if (eFilter === "gen" && e.eliminated_id.startsWith("原#")) return false;
+        if (!q) return true;
+        return `${e.round_code} ${e.added_id} ${e.added_title} ${e.eliminated_id} ${e.eliminated_title} ${e.reason}`.toLowerCase().includes(q);
+      });
+      document.getElementById("elim-tbody").innerHTML = rows.map(e => `
+        <tr onclick="openModal('${e.eliminated_id}')">
+          <td><strong>${e.round_code}</strong></td>
+          <td>${e.added_id} ${e.added_title} <span style="color:var(--jade);font-weight:700">(${e.added_net.toFixed(1)})</span></td>
+          <td><strong>${e.eliminated_id} ${e.eliminated_title}</strong> <span class="type-badge">${e.eliminated_type}律</span></td>
+          <td class="num">${e.eliminated_base.toFixed(1)}</td>
+          <td class="num"><span class="ai-tag">-${e.eliminated_ai.toFixed(1)}</span></td>
+          <td class="num"><strong>${e.eliminated_net.toFixed(1)}</strong></td>
+          <td class="reason-cell">${e.reason}</td>
+        </tr>
+      `).join("");
+    }
+    renderElims();
+    document.getElementById("elim-search").addEventListener("input", renderElims);
+    document.querySelectorAll("[data-efilter]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("[data-efilter]").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        eFilter = btn.dataset.efilter;
+        renderElims();
+      });
+    });
+
+    // Archive Gallery
+    let aFilter = "all";
+    function renderArchive() {
+      const q = document.getElementById("arch-search").value.trim().toLowerCase();
+      const list = [...D.all_sets].sort((a, b) => b.scores.net - a.scores.net).filter(s => {
+        if (aFilter === "surviving" && s.status !== "surviving") return false;
+        if (aFilter === "eliminated" && s.status !== "eliminated") return false;
+        if ((aFilter === "5" || aFilter === "7") && String(s.type) !== aFilter) return false;
+        if (!q) return true;
+        const poemText = s.poems.map(p => p.subtitle + p.rhyme + p.lines.join("")).join(" ");
+        return `${s.id} ${s.title} ${s.preface} ${s.strengths} ${s.weaknesses} ${poemText}`.toLowerCase().includes(q);
+      });
+      document.getElementById("archive-grid").innerHTML = list.length
+        ? list.map(makeCard).join("")
+        : `<div style="padding:36px;text-align:center;color:var(--ink-mute);grid-column:1/-1;">查無符合「${q}」的作品。</div>`;
+    }
+    renderArchive();
+    document.getElementById("arch-search").addEventListener("input", renderArchive);
+    document.querySelectorAll("[data-afilter]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("[data-afilter]").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        aFilter = btn.dataset.afilter;
+        renderArchive();
+      });
+    });
+
+    // Tabs
+    document.querySelectorAll(".tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+        document.querySelectorAll(".panel").forEach(p => p.classList.remove("active"));
+        btn.classList.add("active");
+        document.getElementById("panel-" + btn.dataset.tab).classList.add("active");
+      });
+    });
+
+    // Modal
+    const backdrop = document.getElementById("modal-backdrop");
+    const modalContent = document.getElementById("modal-content");
+    window.openModal = function(id) {
+      const s = setById[id];
+      if (!s) return;
+      const sc = s.scores;
+      const statusTxt = s.status === "surviving" ? `🏆 存活前六・第 ${s.rank} 名` : `📉 第 ${s.eliminated_round} 輪淘汰`;
+      modalContent.innerHTML = `
+        <button class="modal-close" onclick="closeModal()" aria-label="關閉">×</button>
+        <div class="badge-row" style="margin-bottom:8px">
+          <span class="rank-badge ${s.rank===1?'r1':(s.status==='eliminated'?'elim':'')}">${statusTxt}</span>
+          <span class="type-badge">${s.id}</span>
+          <span class="type-badge">${s.type}言律詩</span>
+          <span class="type-badge">${s.origin}</span>
+        </div>
+        <h2 class="serif">${s.title}</h2>
+        <div style="font-size:14px;color:var(--seal);font-weight:700;margin-bottom:12px;">
+          最終淨分：${sc.net.toFixed(1)} 分（基礎 ${sc.base.toFixed(1)} ＝ 格律 ${sc.meter}＋實虛 ${sc.reality}＋布陣 ${sc.structure}＋煉字 ${sc.diction}＋餘韻 ${sc.resonance}｜AI 味扣 -${sc.ai_penalty}）
+        </div>
+        ${s.preface ? `<p class="card-preface" style="margin-bottom:16px"><strong>小序：</strong>${s.preface}</p>` : ""}
+        ${s.poems.map(p => `
+          <div class="poem-block">
+            <div class="poem-block-head">
+              <strong class="serif">${p.subtitle}</strong>
+              <span class="rhyme-tag">${p.rhyme}</span>
+            </div>
+            <p class="poem-lines serif">
+              ${p.lines[0]}，${p.lines[1]}。<br/>
+              ${p.lines[2]}，${p.lines[3]}。<br/>
+              ${p.lines[4]}，${p.lines[5]}。<br/>
+              ${p.lines[6]}，${p.lines[7]}。
+            </p>
+          </div>
+        `).join("")}
+        <div class="critique-box">
+          <p><strong>評審優點：</strong>${s.strengths}</p>
+          <p><strong>評審微瑕：</strong>${s.weaknesses}</p>
+          <p><strong>${s.status === "eliminated" ? "淘汰主因" : "現況評註"}：</strong>${s.elimination_reason}</p>
+        </div>
+      `;
+      backdrop.classList.add("open");
+    };
+    window.closeModal = function() { backdrop.classList.remove("open"); };
+    backdrop.addEventListener("click", e => { if (e.target === backdrop) closeModal(); });
+    document.addEventListener("keydown", e => { if (e.key === "Escape") closeModal(); });
+  </script>
+</body>
+</html>

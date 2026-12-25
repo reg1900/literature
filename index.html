@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>古典律詩組詩 20 輪演化檔案</title>
+  <title>古典律詩組詩 26 輪演化檔案</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@500;600;700;900&display=swap" rel="stylesheet" />
@@ -552,7 +552,7 @@
     <section class="section-card">
       <div class="section-head">
         <div>
-          <h2 class="serif">演化趨勢圖（初始 → 第 20 輪）</h2>
+          <h2 class="serif" id="chart-title">演化趨勢圖（初始 → 第 26 輪）</h2>
           <div style="font-size:12.5px;color:var(--ink-mute);margin-top:2px;">滑鼠移至各輪節點可檢視該輪新增與淘汰作品詳情</div>
         </div>
         <div class="legend">
@@ -569,8 +569,8 @@
 
     <nav class="tabs" role="tablist">
       <button class="tab-btn active" data-tab="top6">🏆 存活前六強 (6)</button>
-      <button class="tab-btn" data-tab="elims">📉 20 輪淘汰全紀錄 (20)</button>
-      <button class="tab-btn" data-tab="archive">📚 全 26 組詩集檔案庫 (104 首)</button>
+      <button class="tab-btn" data-tab="elims" id="tab-elims">📉 26 輪淘汰全紀錄 (26)</button>
+      <button class="tab-btn" data-tab="archive" id="tab-archive">📚 全 32 組詩集檔案庫 (128 首)</button>
       <button class="tab-btn" data-tab="rubric">📜 官方評審標準與扣分尺規</button>
     </nav>
 
@@ -581,9 +581,9 @@
     <section class="panel" id="panel-elims">
       <div class="toolbar">
         <input class="search-input" id="elim-search" placeholder="搜尋篇名、編號或淘汰理由（如：出韻、AI 味、六連仄、懷舊）..." />
-        <button class="chip active" data-efilter="all">全部 (20)</button>
+        <button class="chip active" data-efilter="all" id="ef-all">全部 (26)</button>
         <button class="chip" data-efilter="orig">初始六組淘汰 (6)</button>
-        <button class="chip" data-efilter="gen">自寫精英淘汰 (14)</button>
+        <button class="chip" data-efilter="gen" id="ef-gen">自寫精英淘汰 (20)</button>
       </div>
       <div class="table-wrap">
         <table>
@@ -605,10 +605,10 @@
 
     <section class="panel" id="panel-archive">
       <div class="toolbar">
-        <input class="search-input" id="arch-search" placeholder="全文檢索 104 首詩句、篇名、韻部或關鍵字（如：青草、北門、酒廠、颱風）..." />
-        <button class="chip active" data-afilter="all">全部 (26)</button>
+        <input class="search-input" id="arch-search" placeholder="全文檢索 128 首詩句、篇名、韻部或關鍵字（如：海峽、AI、少子、豪邸、青草）..." />
+        <button class="chip active" data-afilter="all">全部 (32)</button>
         <button class="chip" data-afilter="surviving">存活前六 (6)</button>
-        <button class="chip" data-afilter="eliminated">已淘汰 (20)</button>
+        <button class="chip" data-afilter="eliminated">已淘汰 (26)</button>
         <button class="chip" data-afilter="7">七言律詩</button>
         <button class="chip" data-afilter="5">五言律詩</button>
       </div>
@@ -662,7 +662,7 @@
     // Header & KPIs
     document.getElementById("hero-title").textContent = D.meta.title;
     document.getElementById("hero-sub").textContent = D.meta.subtitle;
-    document.getElementById("meta-updated").textContent = `資料更新：${D.meta.updated_at}（第 20 輪完成版）`;
+    document.getElementById("meta-updated").textContent = `資料更新：${D.meta.updated_at}（第 ${D.meta.completed_rounds} 輪完成版）`;
 
     const t0 = D.timeline[0];
     const tLast = D.timeline[D.timeline.length - 1];
@@ -689,7 +689,7 @@
         <div class="kpi-sub">初始第 6 名僅 ${t0.cutline_net.toFixed(1)} 分</div>
       </div>
       <div class="kpi" style="cursor:pointer" onclick="openModal('${champ.id}')">
-        <div class="kpi-label">第 20 輪總冠軍（點看全文）</div>
+        <div class="kpi-label">第 ${D.meta.completed_rounds} 輪總冠軍（點看全文）</div>
         <div class="kpi-val accent serif" style="font-size:17px">${champ.id} ${champ.title}</div>
         <div class="kpi-sub">淨分 ${champ.scores.net.toFixed(1)}（基礎 ${champ.scores.base.toFixed(1)} / AI -${champ.scores.ai_penalty.toFixed(1)}）</div>
       </div>

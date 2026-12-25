@@ -1,15 +1,15 @@
 window.POETRY_DATA = {
   "meta": {
-    "title": "古典詩組詩 63 輪演化與歷屆得獎同台評審檔案（v2.0）",
-    "subtitle": "反通膨・反淺白散文化・反生僻字炫學｜63 輪演化（69 組／276 首）與第 26–28 屆歷屆真實得獎作（12 組／48 首）同尺規盲評總榜",
-    "completed_rounds": 63,
-    "total_sets": 69,
-    "total_poems": 276,
-    "updated_at": "2026-12-25（含歷屆得獎總榜・v2.0 版）",
+    "title": "古典詩組詩 73 輪演化與歷屆得獎同台評審檔案（v2.0）",
+    "subtitle": "反通膨・反淺白散文化・反生僻字炫學｜73 輪演化（79 組／316 首，含最新 10 組全數 90+ 律詩）與第 26–28 屆歷屆得獎作（12 組／48 首）同尺規盲評",
+    "completed_rounds": 73,
+    "total_sets": 79,
+    "total_poems": 316,
     "past_winners_count": 12,
     "past_winners_poems": 48,
-    "grand_total_sets": 81,
-    "grand_total_poems": 324
+    "grand_total_sets": 91,
+    "grand_total_poems": 364,
+    "updated_at": "2026-12-25（第 73 輪・91 組總榜 v2.0 版）"
   },
   "timeline": [
     {
@@ -1095,6 +1095,176 @@ window.POETRY_DATA = {
       "eliminated_id": "R63",
       "eliminated_title": "《歲暮登觀音山望臺北盆地四首》",
       "eliminated_net": 92.0
+    },
+    {
+      "round": 64,
+      "label": "R64",
+      "avg_net": 94.12,
+      "avg_ai": 0.93,
+      "avg_pen": 1.52,
+      "top1_net": 94.5,
+      "top1_id": "R62",
+      "top1_title": "《冬日過空校聽風四首》",
+      "cutline_net": 93.9,
+      "added_id": "R64",
+      "added_title": "《景美夜市雨夜尋舊麵攤四首》",
+      "added_net": 91.6,
+      "eliminated_id": "R64",
+      "eliminated_title": "《景美夜市雨夜尋舊麵攤四首》",
+      "eliminated_net": 91.6
+    },
+    {
+      "round": 65,
+      "label": "R65",
+      "avg_net": 94.2,
+      "avg_ai": 0.98,
+      "avg_pen": 1.32,
+      "top1_net": 94.5,
+      "top1_id": "R62",
+      "top1_title": "《冬日過空校聽風四首》",
+      "cutline_net": 94.0,
+      "added_id": "R65",
+      "added_title": "《公館自來水園區觀舊蓄水池四首》",
+      "added_net": 94.4,
+      "eliminated_id": "R19",
+      "eliminated_title": "《萬華青草巷尋藥問疾四首》",
+      "eliminated_net": 93.9
+    },
+    {
+      "round": 66,
+      "label": "R66",
+      "avg_net": 94.2,
+      "avg_ai": 0.98,
+      "avg_pen": 1.32,
+      "top1_net": 94.5,
+      "top1_id": "R62",
+      "top1_title": "《冬日過空校聽風四首》",
+      "cutline_net": 94.0,
+      "added_id": "R66",
+      "added_title": "《北投圖書館木廊聽雨四首》",
+      "added_net": 92.2,
+      "eliminated_id": "R66",
+      "eliminated_title": "《北投圖書館木廊聽雨四首》",
+      "eliminated_net": 92.2
+    },
+    {
+      "round": 67,
+      "label": "R67",
+      "avg_net": 94.22,
+      "avg_ai": 1.03,
+      "avg_pen": 1.12,
+      "top1_net": 94.5,
+      "top1_id": "R62",
+      "top1_title": "《冬日過空校聽風四首》",
+      "cutline_net": 94.0,
+      "added_id": "R67",
+      "added_title": "《迪化街歲暮買乾貨遇舊鄰四首》",
+      "added_net": 94.1,
+      "eliminated_id": "R13",
+      "eliminated_title": "《永樂布市二樓觀裁四首》",
+      "eliminated_net": 94.0
+    },
+    {
+      "round": 68,
+      "label": "R68",
+      "avg_net": 94.22,
+      "avg_ai": 1.03,
+      "avg_pen": 1.12,
+      "top1_net": 94.5,
+      "top1_id": "R62",
+      "top1_title": "《冬日過空校聽風四首》",
+      "cutline_net": 94.0,
+      "added_id": "R68",
+      "added_title": "《大直橋下清晨觀划舟四首》",
+      "added_net": 92.7,
+      "eliminated_id": "R68",
+      "eliminated_title": "《大直橋下清晨觀划舟四首》",
+      "eliminated_net": 92.7
+    },
+    {
+      "round": 69,
+      "label": "R69",
+      "avg_net": 94.22,
+      "avg_ai": 1.03,
+      "avg_pen": 1.12,
+      "top1_net": 94.5,
+      "top1_id": "R62",
+      "top1_title": "《冬日過空校聽風四首》",
+      "cutline_net": 94.0,
+      "added_id": "R69",
+      "added_title": "《臺大椰林大道秋風過舊院四首》",
+      "added_net": 93.8,
+      "eliminated_id": "R69",
+      "eliminated_title": "《臺大椰林大道秋風過舊院四首》",
+      "eliminated_net": 93.8
+    },
+    {
+      "round": 70,
+      "label": "R70",
+      "avg_net": 94.22,
+      "avg_ai": 1.03,
+      "avg_pen": 1.12,
+      "top1_net": 94.5,
+      "top1_id": "R62",
+      "top1_title": "《冬日過空校聽風四首》",
+      "cutline_net": 94.0,
+      "added_id": "R70",
+      "added_title": "《華江雁鴨公園冬暮觀候鳥四首》",
+      "added_net": 92.9,
+      "eliminated_id": "R70",
+      "eliminated_title": "《華江雁鴨公園冬暮觀候鳥四首》",
+      "eliminated_net": 92.9
+    },
+    {
+      "round": 71,
+      "label": "R71",
+      "avg_net": 94.27,
+      "avg_ai": 1.02,
+      "avg_pen": 1.1,
+      "top1_net": 94.5,
+      "top1_id": "R62",
+      "top1_title": "《冬日過空校聽風四首》",
+      "cutline_net": 94.1,
+      "added_id": "R71",
+      "added_title": "《萬華剝皮寮紅磚長廊冬午四首》",
+      "added_net": 94.3,
+      "eliminated_id": "R61",
+      "eliminated_title": "《艋舺青石巷遇修傘老翁四首》",
+      "eliminated_net": 94.0
+    },
+    {
+      "round": 72,
+      "label": "R72",
+      "avg_net": 94.27,
+      "avg_ai": 1.02,
+      "avg_pen": 1.1,
+      "top1_net": 94.5,
+      "top1_id": "R62",
+      "top1_title": "《冬日過空校聽風四首》",
+      "cutline_net": 94.1,
+      "added_id": "R72",
+      "added_title": "《深夜淡水信義線末班車四首》",
+      "added_net": 93.8,
+      "eliminated_id": "R72",
+      "eliminated_title": "《深夜淡水信義線末班車四首》",
+      "eliminated_net": 93.8
+    },
+    {
+      "round": 73,
+      "label": "R73",
+      "avg_net": 94.27,
+      "avg_ai": 1.02,
+      "avg_pen": 1.1,
+      "top1_net": 94.5,
+      "top1_id": "R62",
+      "top1_title": "《冬日過空校聽風四首》",
+      "cutline_net": 94.1,
+      "added_id": "R73",
+      "added_title": "《關渡宮前冬晴看淡水河入海四首》",
+      "added_net": 92.9,
+      "eliminated_id": "R73",
+      "eliminated_title": "《關渡宮前冬晴看淡水河入海四首》",
+      "eliminated_net": 92.9
     }
   ],
   "eliminations": [
@@ -2231,6 +2401,186 @@ window.POETRY_DATA = {
       "eliminated_ai": 1.5,
       "eliminated_net": 92.0,
       "reason": "氣象宏朗（淨分 92.0），作為壓軸收尾極具餘韻，唯依客觀高門檻（93.9）不破例留榜。"
+    },
+    {
+      "round": 64,
+      "round_code": "R64",
+      "added_id": "R64",
+      "added_title": "《景美夜市雨夜尋舊麵攤四首》",
+      "added_type": 5,
+      "added_net": 91.6,
+      "eliminated_id": "R64",
+      "eliminated_title": "《景美夜市雨夜尋舊麵攤四首》",
+      "eliminated_type": 5,
+      "eliminated_origin": "v2.0 高分嚴選專題（第 64–73 輪）",
+      "eliminated_base": 93.0,
+      "eliminated_prosaic": 0.0,
+      "eliminated_rare": 0.0,
+      "eliminated_ai": 1.4,
+      "eliminated_net": 91.6,
+      "reason": "達 90+ 優質五律水準（淨分 91.6），但在 93.9+ 頂尖六強池中仍依客觀門檻淘汰。"
+    },
+    {
+      "round": 65,
+      "round_code": "R65",
+      "added_id": "R65",
+      "added_title": "《公館自來水園區觀舊蓄水池四首》",
+      "added_type": 7,
+      "added_net": 94.4,
+      "eliminated_id": "R19",
+      "eliminated_title": "《萬華青草巷尋藥問疾四首》",
+      "eliminated_type": 7,
+      "eliminated_origin": "第二階段 (R11-R20)",
+      "eliminated_base": 96.2,
+      "eliminated_prosaic": 0.0,
+      "eliminated_rare": 1.5,
+      "eliminated_ai": 0.8,
+      "eliminated_net": 93.9,
+      "reason": "宋詩理趣深醇（淨分 93.9），連守 45 輪前六後，於第 65 輪遭零僻字新作 R65（94.4）汰換。"
+    },
+    {
+      "round": 66,
+      "round_code": "R66",
+      "added_id": "R66",
+      "added_title": "《北投圖書館木廊聽雨四首》",
+      "added_type": 5,
+      "added_net": 92.2,
+      "eliminated_id": "R66",
+      "eliminated_title": "《北投圖書館木廊聽雨四首》",
+      "eliminated_type": 5,
+      "eliminated_origin": "v2.0 高分嚴選專題（第 64–73 輪）",
+      "eliminated_base": 93.6,
+      "eliminated_prosaic": 0.0,
+      "eliminated_rare": 0.0,
+      "eliminated_ai": 1.4,
+      "eliminated_net": 92.2,
+      "reason": "清淨雅潔的 92+ 佳作（淨分 92.2），因 94+ 前六門檻極高而於當輪淘汰。"
+    },
+    {
+      "round": 67,
+      "round_code": "R67",
+      "added_id": "R67",
+      "added_title": "《迪化街歲暮買乾貨遇舊鄰四首》",
+      "added_type": 7,
+      "added_net": 94.1,
+      "eliminated_id": "R13",
+      "eliminated_title": "《永樂布市二樓觀裁四首》",
+      "eliminated_type": 7,
+      "eliminated_origin": "第二階段 (R11-R20)",
+      "eliminated_base": 96.3,
+      "eliminated_prosaic": 0.0,
+      "eliminated_rare": 1.5,
+      "eliminated_ai": 0.8,
+      "eliminated_net": 94.0,
+      "reason": "基礎分 96.3 仍居演化池第一（淨分 94.0），因三處稍古字扣分，於第 67 輪遭零僻字新作 R67（94.1）汰換。"
+    },
+    {
+      "round": 68,
+      "round_code": "R68",
+      "added_id": "R68",
+      "added_title": "《大直橋下清晨觀划舟四首》",
+      "added_type": 5,
+      "added_net": 92.7,
+      "eliminated_id": "R68",
+      "eliminated_title": "《大直橋下清晨觀划舟四首》",
+      "eliminated_type": 5,
+      "eliminated_origin": "v2.0 高分嚴選專題（第 64–73 輪）",
+      "eliminated_base": 94.0,
+      "eliminated_prosaic": 0.0,
+      "eliminated_rare": 0.0,
+      "eliminated_ai": 1.3,
+      "eliminated_net": 92.7,
+      "reason": "92.7 分高水準五律，現代河岸動靜兼得，唯未能突破 94.0+ 演化六強高牆。"
+    },
+    {
+      "round": 69,
+      "round_code": "R69",
+      "added_id": "R69",
+      "added_title": "《臺大椰林大道秋風過舊院四首》",
+      "added_type": 7,
+      "added_net": 93.8,
+      "eliminated_id": "R69",
+      "eliminated_title": "《臺大椰林大道秋風過舊院四首》",
+      "eliminated_type": 7,
+      "eliminated_origin": "v2.0 高分嚴選專題（第 64–73 輪）",
+      "eliminated_base": 95.0,
+      "eliminated_prosaic": 0.0,
+      "eliminated_rare": 0.0,
+      "eliminated_ai": 1.2,
+      "eliminated_net": 93.8,
+      "reason": "93.8 分高階佳作，思辨與詩質兼具，以 0.2 分微差止步於演化前六門檻外。"
+    },
+    {
+      "round": 70,
+      "round_code": "R70",
+      "added_id": "R70",
+      "added_title": "《華江雁鴨公園冬暮觀候鳥四首》",
+      "added_type": 5,
+      "added_net": 92.9,
+      "eliminated_id": "R70",
+      "eliminated_title": "《華江雁鴨公園冬暮觀候鳥四首》",
+      "eliminated_type": 5,
+      "eliminated_origin": "v2.0 高分嚴選專題（第 64–73 輪）",
+      "eliminated_base": 94.2,
+      "eliminated_prosaic": 0.0,
+      "eliminated_rare": 0.0,
+      "eliminated_ai": 1.3,
+      "eliminated_net": 92.9,
+      "reason": "92.9 分含蓄比興五律，品質穩健，於 94+ 終局池中淘汰。"
+    },
+    {
+      "round": 71,
+      "round_code": "R71",
+      "added_id": "R71",
+      "added_title": "《萬華剝皮寮紅磚長廊冬午四首》",
+      "added_type": 7,
+      "added_net": 94.3,
+      "eliminated_id": "R61",
+      "eliminated_title": "《艋舺青石巷遇修傘老翁四首》",
+      "eliminated_type": 7,
+      "eliminated_origin": "v2.0 高詩質零僻字專題",
+      "eliminated_base": 95.2,
+      "eliminated_prosaic": 0.0,
+      "eliminated_rare": 0.0,
+      "eliminated_ai": 1.2,
+      "eliminated_net": 94.0,
+      "reason": "零僻字匠藝佳作（淨分 94.0），於第 71 輪遭文化洞見新作 R71（94.3）汰換。"
+    },
+    {
+      "round": 72,
+      "round_code": "R72",
+      "added_id": "R72",
+      "added_title": "《深夜淡水信義線末班車四首》",
+      "added_type": 5,
+      "added_net": 93.8,
+      "eliminated_id": "R72",
+      "eliminated_title": "《深夜淡水信義線末班車四首》",
+      "eliminated_type": 5,
+      "eliminated_origin": "v2.0 高分嚴選專題（第 64–73 輪）",
+      "eliminated_base": 94.9,
+      "eliminated_prosaic": 0.0,
+      "eliminated_rare": 0.0,
+      "eliminated_ai": 1.1,
+      "eliminated_net": 93.8,
+      "reason": "93.8 分當代五律代表作，切中深夜通勤孤寂，僅以 0.3 分惜敗於 94.1 終局線。"
+    },
+    {
+      "round": 73,
+      "round_code": "R73",
+      "added_id": "R73",
+      "added_title": "《關渡宮前冬晴看淡水河入海四首》",
+      "added_type": 7,
+      "added_net": 92.9,
+      "eliminated_id": "R73",
+      "eliminated_title": "《關渡宮前冬晴看淡水河入海四首》",
+      "eliminated_type": 7,
+      "eliminated_origin": "v2.0 高分嚴選專題（第 64–73 輪）",
+      "eliminated_base": 94.3,
+      "eliminated_prosaic": 0.0,
+      "eliminated_rare": 0.0,
+      "eliminated_ai": 1.4,
+      "eliminated_net": 92.9,
+      "reason": "92.9 分開闊收束之作，氣度軒昂，依 94.1 客觀門檻不破例入榜。"
     }
   ],
   "top6": [
@@ -2313,7 +2663,7 @@ window.POETRY_DATA = {
       },
       "strengths": "全篇不喊一句「少子／房價」口號，純以五律比興留白寫盡時代靜痛與微光：「白線消泥徑，青苔上短牆」「廊前餘小鏡，照見白頭人」「鐵索垂荒圃，雙繩靜不牽。曾承輕笑起，今共冷雲懸」「忽聞啼一響，清夜覺微溫」，零生僻字、零淺露。",
       "weaknesses": "其二「昔日／今朝」微帶古典對照痕跡（AI 微扣 0.9）。",
-      "elimination_reason": "v2.0 63 輪總冠軍（94.5 分）：零生僻字、零白話氣，以「廊前餘小鏡，照見白頭人」與「忽聞啼一響，清夜覺微溫」立下當代五律含蓄比興標竿。",
+      "elimination_reason": "73 輪演化總冠軍（淨分 94.5，總榜第 3 名）：零生僻字、零白話氣，歷經 73 輪考驗穩坐演化榜首。",
       "status": "surviving",
       "rank": 1,
       "eliminated_round": null,
@@ -2321,6 +2671,182 @@ window.POETRY_DATA = {
       "is_champion": false,
       "form_label": "五言律詩",
       "overall_rank": 3
+    },
+    {
+      "id": "R65",
+      "title": "《公館自來水園區觀舊蓄水池四首》",
+      "type": 7,
+      "form_label": "七言律詩",
+      "is_winner": false,
+      "is_champion": false,
+      "origin": "v2.0 高分嚴選專題（第 64–73 輪）",
+      "preface": "步入公館百年紅磚唧筒室與地下暗蓄水池，仰見高樓林立，感伏流不顯之澤。成七律四首。",
+      "poems": [
+        {
+          "subtitle": "其一・紅磚舊廠",
+          "rhyme": "上平一東",
+          "lines": [
+            "百歲磚樓枕嶺東",
+            "圓廊列柱接清風",
+            "巨輪曾轉千川水",
+            "古館今餘半壁空",
+            "鐵管橫階凝冷露",
+            "銅鐘鎖室映殘紅",
+            "行人但賞雕欄美",
+            "幾憶當年引澗功"
+          ]
+        },
+        {
+          "subtitle": "其二・地下暗池",
+          "rhyme": "下平十二侵",
+          "lines": [
+            "步入幽宮石氣深",
+            "穹門鎖水靜無音",
+            "千尋暗壁分清濁",
+            "萬戶長渠繫古今",
+            "不見星辰浮冷鏡",
+            "猶聞風雨透山陰",
+            "潛流伏地忘喧寂",
+            "百載甘泉本匠心"
+          ]
+        },
+        {
+          "subtitle": "其三・新店溪引水",
+          "rhyme": "下平七陽",
+          "lines": [
+            "水自青峰入市忙",
+            "長堤曲岸接斜陽",
+            "層砂細濾分澄濁",
+            "始化甘泉佐茗嘗",
+            "巨廈爭誇雲外勢",
+            "微渠暗護土中涼",
+            "浮名歷代多喧赫",
+            "厚澤由來在伏藏"
+          ]
+        },
+        {
+          "subtitle": "其四・出園暮望",
+          "rhyme": "下平八庚",
+          "lines": [
+            "出園回望晚煙輕",
+            "古道長街漸次明",
+            "萬盞霓燈浮夜色",
+            "一山松影壓車聲",
+            "寒流暗繞千家夢",
+            "老樹猶存百代情",
+            "莫向高臺誇壯麗",
+            "深藏地脈是真清"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 25.0,
+        "craft": 24.0,
+        "depth": 19.0,
+        "structure": 13.8,
+        "vision": 13.7,
+        "base": 95.5,
+        "prosaic_penalty": 0.0,
+        "rare_penalty": 0.0,
+        "ai_penalty": 1.1,
+        "total_penalty": 1.1,
+        "net": 94.4
+      },
+      "strengths": "將公館百年蓄水池與地下暗渠寫出極深宋詩理趣與比興：「千尋暗壁分清濁，萬戶長渠繫古今」「巨廈爭誇雲外勢，微渠暗護土中涼。浮名歷代多喧赫，厚澤由來在伏藏」，零生僻字、零淺露。",
+      "weaknesses": "其四尾聯略偏說理點題（AI 微扣 1.1）。",
+      "elimination_reason": "73 輪演化亞軍（淨分 94.4，總榜第 4 名）：以地下伏流對照地上高樓，格局沉厚、雅俗共賞。",
+      "status": "surviving",
+      "rank": 2,
+      "eliminated_round": null,
+      "overall_rank": 4
+    },
+    {
+      "id": "R71",
+      "title": "《萬華剝皮寮紅磚長廊冬午四首》",
+      "type": 7,
+      "form_label": "七言律詩",
+      "is_winner": false,
+      "is_champion": false,
+      "origin": "v2.0 高分嚴選專題（第 64–73 輪）",
+      "preface": "冬午行過修整一新之剝皮寮古街，復望對街矮簷茶攤老客，感古蹟空殼與活水煙火之辨。成七律四首。",
+      "poems": [
+        {
+          "subtitle": "其一・修舊磚街",
+          "rhyme": "上平十灰",
+          "lines": [
+            "紅磚整飾舊街開",
+            "木戶長廊淨絕埃",
+            "大字新題添古意",
+            "遊人緩步踏晴來",
+            "亭臺寂靜留空架",
+            "屋室雖全冷灶灰",
+            "莫道前朝猶宛在",
+            "誰知煙火已難回"
+          ]
+        },
+        {
+          "subtitle": "其二・隔街老翁",
+          "rhyme": "下平一先",
+          "lines": [
+            "對面低簷午影妍",
+            "街邊老客話當年",
+            "粗茶半盞談寒暑",
+            "白髮迎風帶暮煙",
+            "那畔雕梁供畫賞",
+            "人間歲月自天然",
+            "莫將故物封櫥裡",
+            "活水原流古巷前"
+          ]
+        },
+        {
+          "subtitle": "其三・牌樓與展館",
+          "rhyme": "下平八庚",
+          "lines": [
+            "牌樓高起照冬晴",
+            "展室幽燈寫舊情",
+            "故影連牆存昔貌",
+            "圖書數架記繁榮",
+            "當年木匠揮斤地",
+            "此日詞人試筆輕",
+            "往事全成空殼賞",
+            "磚紅雖好少真聲"
+          ]
+        },
+        {
+          "subtitle": "其四・暮色歸步",
+          "rhyme": "上平四支",
+          "lines": [
+            "斜陽徐下石階時",
+            "步出長廊晚霧滋",
+            "巷口青煙騰菜氣",
+            "廟前紅燭映霜絲",
+            "古今相接無痕跡",
+            "新舊交融各有姿",
+            "卻愛鄰街喧鬧處",
+            "滿城燈火即真詩"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 25.0,
+        "craft": 24.0,
+        "depth": 18.8,
+        "structure": 13.8,
+        "vision": 13.8,
+        "base": 95.4,
+        "prosaic_penalty": 0.0,
+        "rare_penalty": 0.0,
+        "ai_penalty": 1.1,
+        "total_penalty": 1.1,
+        "net": 94.3
+      },
+      "strengths": "對照整修一新的剝皮寮古街與對街茶攤老客，反諷犀利且完全零僻字：「亭臺寂靜留空架，屋室雖全冷灶灰」「那畔雕梁供畫賞，人間歲月自天然。莫將故物封櫥裡，活水原流古巷前」「往事全成空殼賞，磚紅雖好少真聲」。",
+      "weaknesses": "其一、三皆批判空殼展館，論旨略有呼應（AI 微扣 1.1）。",
+      "elimination_reason": "73 輪演化季軍（淨分 94.3，總榜第 5 名）：兼具 R10 級文化洞見與零生僻字可讀性。",
+      "status": "surviving",
+      "rank": 3,
+      "eliminated_round": null,
+      "overall_rank": 5
     },
     {
       "id": "R12",
@@ -2401,14 +2927,14 @@ window.POETRY_DATA = {
       },
       "strengths": "五律巔峰之作：「生死歸同宇，榮枯閱一城。此來非訪古，燈下脈難平」「一牆分病健，危脆此身同」，沉鬱含蓄、力透紙背。",
       "weaknesses": "僅其四含一處「牖」字（微扣 0.5），其餘全篇清朗典雅、無半點白話散文氣。",
-      "elimination_reason": "63 輪總亞軍（94.2 分）：不靠僻字、不靠煽情，純以五律精魂與生死含蓄餘韻歷經全場考驗屹立不搖。",
+      "elimination_reason": "73 輪演化第 4 名（淨分 94.2，總榜第 6 名）：自第 12 輪以來連守 62 輪不墜的五律不朽經典。",
       "status": "surviving",
-      "rank": 2,
+      "rank": 4,
       "eliminated_round": null,
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 4
+      "overall_rank": 6
     },
     {
       "id": "R57",
@@ -2489,183 +3015,7 @@ window.POETRY_DATA = {
       },
       "strengths": "以含蓄典雅的詩家語重寫冬日寄遠，徹底洗去 R50 的白話直白：「電訊爭馳音反促，輕箋細摺意猶溫」「苦語臨封終未落，聊書簷外菊初黃」「手鬆一紙沉幽腹，念逐千山赴遠舟」，零生僻字、零淺露。",
       "weaknesses": "四首情緒整體偏溫厚懷遠（AI 微扣 1.1）。",
-      "elimination_reason": "v2.0 終局季軍（94.1 分）：以「苦語臨封終未落，聊書簷外菊初黃」示範何謂真正的含蓄留白與雅俗共賞。",
-      "status": "surviving",
-      "rank": 3,
-      "eliminated_round": null,
-      "is_winner": false,
-      "is_champion": false,
-      "form_label": "七言律詩",
-      "overall_rank": 6
-    },
-    {
-      "id": "R61",
-      "title": "《艋舺青石巷遇修傘老翁四首》",
-      "type": 7,
-      "origin": "v2.0 高詩質零僻字專題",
-      "preface": "驟雨過艋舺舊巷，見白髮老翁於矮簷燈下修傘接骨縫布，有感惜物之道。賦七律四首。",
-      "poems": [
-        {
-          "subtitle": "其一・簷下小攤",
-          "rhyme": "上平四支",
-          "lines": [
-            "驟雨斜侵古巷時",
-            "矮簷燈下白頭師",
-            "一箱鐵骨藏殘件",
-            "半案銀針引細絲",
-            "破布翻成雲錦樣",
-            "彎條扶作舊圓姿",
-            "行人急避長街濕",
-            "小駐微棚託巧醫"
-          ]
-        },
-        {
-          "subtitle": "其二・接骨補針",
-          "rhyme": "下平八庚",
-          "lines": [
-            "指繭摩挲鐵骨輕",
-            "雙鉗細轉極分明",
-            "穿針不借銀燈亮",
-            "辨隙全憑老眼精",
-            "破蓋經風原易折",
-            "神工補缺自難傾",
-            "忽開一傘如花展",
-            "頓覺簷邊雨勢平"
-          ]
-        },
-        {
-          "subtitle": "其三・惜物問世",
-          "rhyme": "下平十一尤",
-          "lines": [
-            "大肆新篷價易求",
-            "微傷便棄滿街溝",
-            "誰知十指縫殘日",
-            "尚護千人渡冷秋",
-            "巧物朝生還暮壞",
-            "古風今世幾家留",
-            "休嫌小費酬勞薄",
-            "一片慈陰抵萬樓"
-          ]
-        },
-        {
-          "subtitle": "其四・撐傘歸去",
-          "rhyme": "上平一東",
-          "lines": [
-            "付資攜傘入煙中",
-            "半巷斜風拂面東",
-            "舊布重張聲更穩",
-            "新針細密雨難通",
-            "回眸白髮垂簷下",
-            "舉步長街映晚紅",
-            "世路飄搖誰可倚",
-            "清陰一柄破迷濛"
-          ]
-        }
-      ],
-      "scores": {
-        "meter": 25.0,
-        "craft": 24.1,
-        "depth": 18.8,
-        "structure": 13.8,
-        "vision": 13.5,
-        "base": 95.2,
-        "prosaic_penalty": 0.0,
-        "rare_penalty": 0.0,
-        "ai_penalty": 1.2,
-        "total_penalty": 1.2,
-        "net": 94.0
-      },
-      "strengths": "比肩 R13 的匠藝理趣與庶民溫度，且完全零生僻字：「破蓋經風原易折，神工補缺自難傾」「巧物朝生還暮壞，古風今世幾家留」「休嫌小費酬勞薄，一片慈陰抵萬樓」。",
-      "weaknesses": "老職人惜物主題與 R13 略有精神呼應（AI 微扣 1.2）。",
-      "elimination_reason": "v2.0 終局第 4 名（94.0 分）：與 R13 並列 94.0，憑零生僻字、零淺露的極致雅俗共賞穩居前六。",
-      "status": "surviving",
-      "rank": 4,
-      "eliminated_round": null,
-      "is_winner": false,
-      "is_champion": false,
-      "form_label": "七言律詩",
-      "overall_rank": 7
-    },
-    {
-      "id": "R13",
-      "title": "《永樂布市二樓觀裁四首》",
-      "type": 7,
-      "origin": "第二階段 (R11-R20)",
-      "preface": "迪化永樂樓二層，布肆鱗次。老裁縫據案運剪，自戲袍嫁衣以至時裝新製，寸尺間見一城經緯遞嬗，賦此四章。",
-      "poems": [
-        {
-          "subtitle": "其一・登樓布陣",
-          "rhyme": "下平七陽",
-          "lines": [
-            "拾級乍辭魚市沸",
-            "推門萬軸暗生涼",
-            "靛棉素葛堆成壑",
-            "碎樣朱籤綴滿廊",
-            "渡口百年通賈舶",
-            "樓中一尺定衣裳",
-            "摩肩各抱新綢去",
-            "轉角初聞鐵剪忙"
-          ]
-        },
-        {
-          "subtitle": "其二・畫粉運剪",
-          "rhyme": "上平十一真",
-          "lines": [
-            "攤綾畫粉勾腰勢",
-            "老剪徐游斷縷勻",
-            "指繭久磨烏鐵暖",
-            "熨煙時拂鬢絲銀",
-            "白痕原待成衣拭",
-            "直幅翻從減寸親",
-            "大肆千衫同一式",
-            "此間偏恤不齊身"
-          ]
-        },
-        {
-          "subtitle": "其三・戲袍新製",
-          "rhyme": "下平一先",
-          "lines": [
-            "戲壁盤龍金未褪",
-            "案頭幻稿色爭鮮",
-            "梨園水袖鑲花錦",
-            "劇社玄披襯革肩",
-            "老眼不諳奇俠號",
-            "寸心只問領襟圓",
-            "試裝對鏡翻身笑",
-            "滿架雲袍影亦翩"
-          ]
-        },
-        {
-          "subtitle": "其四・旗袍嫁衣",
-          "rhyme": "下平八庚",
-          "lines": [
-            "嫁袍已減繁金繡",
-            "只揀冰綃素色清",
-            "略放高襟容笑語",
-            "微寬裙幅展輕盈",
-            "黃箋舊錄慈親度",
-            "彩線新牽愛女盟",
-            "懷抱暖縑辭布肆",
-            "城隍廟外暮燈明"
-          ]
-        }
-      ],
-      "scores": {
-        "meter": 25.0,
-        "craft": 24.8,
-        "depth": 19.0,
-        "structure": 14.0,
-        "vision": 13.5,
-        "base": 96.3,
-        "prosaic_penalty": 0.0,
-        "rare_penalty": 1.5,
-        "ai_penalty": 0.8,
-        "total_penalty": 2.3,
-        "net": 94.0
-      },
-      "strengths": "永樂布市觀裁四首鍊字對仗冠絕全場：「指繭久磨烏鐵暖，熨煙時拂鬢絲銀」「大肆千衫同一式，此間偏恤不齊身」堪稱傳世警聯。",
-      "weaknesses": "含「壑、縑、綃」三處稍古字（客觀扣 1.5），略減普及流暢度。",
-      "elimination_reason": "63 輪第 5 名（94.0 分）：古典詩家語密度與當代人文關懷極致融合，基礎分 96.3 仍居全場第一。",
+      "elimination_reason": "73 輪演化第 5 名（淨分 94.1，總榜第 8 名）：以「苦語臨封終未落，聊書簷外菊初黃」穩守終局前六。",
       "status": "surviving",
       "rank": 5,
       "eliminated_round": null,
@@ -2675,92 +3025,92 @@ window.POETRY_DATA = {
       "overall_rank": 8
     },
     {
-      "id": "R19",
-      "title": "《萬華青草巷尋藥問疾四首》",
+      "id": "R67",
+      "title": "《迪化街歲暮買乾貨遇舊鄰四首》",
       "type": 7,
-      "origin": "第二階段 (R11-R20)",
-      "preface": "盆地多濕，連旬倦怠，遂轉西昌街側青草巷尋方。見竹篩曝草、苦釜騰煙，老肆問疾如常，感而賦此四律。",
+      "form_label": "七言律詩",
+      "is_winner": false,
+      "is_champion": false,
+      "origin": "v2.0 高分嚴選專題（第 64–73 輪）",
+      "preface": "歲闌赴迪化街採辦年貨，轉角忽逢舊巷老鄰，小坐茶軒話舊，復各入人潮而歸。成七律四首。",
       "poems": [
         {
-          "subtitle": "其一",
+          "subtitle": "其一・年街",
           "rhyme": "下平七陽",
           "lines": [
-            "積濕侵肌眠未穩",
-            "曲穿窄巷滿襟香",
-            "竹篩曝午翻青艾",
-            "麻索懸陰束野桑",
-            "帶土根鬚猶認嶺",
-            "度簷煙篆半依牆",
-            "迎風一嗅胸先豁",
-            "早識群峰即藥方"
+            "錦幔連簷十里香",
+            "歲闌南貨列長廊",
+            "乾參滿案浮山色",
+            "蜜棗成筐映日光",
+            "巷狹肩摩忘冷雨",
+            "聲喧客急購冬糧",
+            "百年老市春先到",
+            "未入新正意已忙"
           ]
         },
         {
-          "subtitle": "其二",
+          "subtitle": "其二・忽逢",
           "rhyme": "上平十一真",
           "lines": [
-            "銅鍋晝沸騰濃霧",
-            "一盞烏漿入口辛",
-            "市販停肩揩熱額",
-            "工徒仰首潤焦唇",
-            "甘腴易助心頭火",
-            "苦澀翻生舌底津",
-            "飲罷單衫初透汗",
-            "由來草木不諛人"
+            "轉角人潮忽駐身",
+            "素顏相認兩驚真",
+            "昔居同巷聽風雨",
+            "一別經年各市塵",
+            "故宅全隨新路改",
+            "青絲暗逐歲華銀",
+            "欲詢近況還難盡",
+            "笑指籃中數袋春"
           ]
         },
         {
-          "subtitle": "其三",
+          "subtitle": "其三・茶敘片刻",
+          "rhyme": "上平十三元",
+          "lines": [
+            "暫避人潮入茗軒",
+            "素杯相對話家園",
+            "童時戲月牆難覓",
+            "舊日鄰翁語不存",
+            "半盞烏龍分冷暖",
+            "千重世事閱晨昏",
+            "門前歲序匆匆過",
+            "此席偏留片刻溫"
+          ]
+        },
+        {
+          "subtitle": "其四・揮別",
           "rhyme": "下平八庚",
           "lines": [
-            "瘴雨曾迷三邑渡",
-            "靈籤分劑活民生",
-            "藥櫥密格題鄉語",
-            "舊秤銀星辨重輕",
-            "診簿難名筋骨倦",
-            "巷翁細問起居平",
-            "朱繩繫緊丁寧簡",
-            "慢火徐煎趁暖傾"
-          ]
-        },
-        {
-          "subtitle": "其四",
-          "rhyme": "上平一東",
-          "lines": [
-            "攜囊步出西昌暮",
-            "歸路車流捲北風",
-            "皺葉入湯還故態",
-            "荒山隨氣滿居中",
-            "豈期寸草沉疴去",
-            "但得微溫百脈通",
-            "瓷碗啜殘簷雨細",
-            "餘芬著枕夜初空"
+            "出門揮手入人行",
+            "暮色紅燈夾道明",
+            "滿袋芳馨知歲近",
+            "歸途微語覺身輕",
+            "長街縱使多更易",
+            "舊識猶傳昔日聲",
+            "萬戶炊煙催過客",
+            "淡江新月正臨城"
           ]
         }
       ],
       "scores": {
         "meter": 25.0,
-        "craft": 24.5,
-        "depth": 19.2,
-        "structure": 14.0,
-        "vision": 13.5,
-        "base": 96.2,
+        "craft": 23.9,
+        "depth": 18.8,
+        "structure": 13.9,
+        "vision": 13.6,
+        "base": 95.2,
         "prosaic_penalty": 0.0,
-        "rare_penalty": 1.5,
-        "ai_penalty": 0.8,
-        "total_penalty": 2.3,
-        "net": 93.9
+        "rare_penalty": 0.0,
+        "ai_penalty": 1.1,
+        "total_penalty": 1.1,
+        "net": 94.1
       },
-      "strengths": "萬華青草巷融合宋詩理趣與庶民體感：「帶土根鬚猶認嶺」「早識群峰即藥方」「甘腴易助心頭火，苦澀翻生舌底津」「由來草木不諛人」。",
-      "weaknesses": "含「啜、諛、疴」三處稍古字（客觀扣 1.5）。",
-      "elimination_reason": "63 輪第 6 名（93.9 分）：宋詩理趣深醇、意象鮮活，在 69 組激烈角逐中守住終局門檻。",
+      "strengths": "以迪化街歲暮人潮寫故鄰重逢，極具含蓄留白：「故宅全隨新路改，青絲暗逐歲華銀。欲詢近況還難盡，笑指籃中數袋春」「半盞烏龍分冷暖，千重世事閱晨昏」，完全零生僻字。",
+      "weaknesses": "其四揮別段落略帶溫厚懷城常調（AI 微扣 1.1）。",
+      "elimination_reason": "73 輪演化第 6 名（淨分 94.1，總榜第 8 名）：「笑指籃中數袋春」不言情而情深，強勢挺進終局前六。",
       "status": "surviving",
       "rank": 6,
       "eliminated_round": null,
-      "is_winner": false,
-      "is_champion": false,
-      "form_label": "七言律詩",
-      "overall_rank": 10
+      "overall_rank": 9
     }
   ],
   "all_sets": [
@@ -2850,7 +3200,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 77
+      "overall_rank": 87
     },
     {
       "id": "原#2",
@@ -2938,7 +3288,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 56
+      "overall_rank": 66
     },
     {
       "id": "原#3",
@@ -3026,7 +3376,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 80
+      "overall_rank": 90
     },
     {
       "id": "原#4",
@@ -3114,7 +3464,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 78
+      "overall_rank": 88
     },
     {
       "id": "原#5",
@@ -3202,7 +3552,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 79
+      "overall_rank": 89
     },
     {
       "id": "原#6",
@@ -3290,7 +3640,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 81
+      "overall_rank": 91
     },
     {
       "id": "R1",
@@ -3378,7 +3728,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 55
+      "overall_rank": 65
     },
     {
       "id": "R2",
@@ -3466,7 +3816,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 46
+      "overall_rank": 56
     },
     {
       "id": "R3",
@@ -3554,7 +3904,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 60
+      "overall_rank": 70
     },
     {
       "id": "R4",
@@ -3642,7 +3992,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 52
+      "overall_rank": 62
     },
     {
       "id": "R5",
@@ -3730,7 +4080,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 58
+      "overall_rank": 68
     },
     {
       "id": "R6",
@@ -3818,7 +4168,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 51
+      "overall_rank": 61
     },
     {
       "id": "R7",
@@ -3906,7 +4256,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 40
+      "overall_rank": 50
     },
     {
       "id": "R8",
@@ -3994,7 +4344,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 27
+      "overall_rank": 37
     },
     {
       "id": "R9",
@@ -4082,7 +4432,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 34
+      "overall_rank": 44
     },
     {
       "id": "R10",
@@ -4170,7 +4520,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 21
+      "overall_rank": 30
     },
     {
       "id": "R11",
@@ -4258,7 +4608,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 16
+      "overall_rank": 24
     },
     {
       "id": "R12",
@@ -4339,14 +4689,14 @@ window.POETRY_DATA = {
       },
       "strengths": "五律巔峰之作：「生死歸同宇，榮枯閱一城。此來非訪古，燈下脈難平」「一牆分病健，危脆此身同」，沉鬱含蓄、力透紙背。",
       "weaknesses": "僅其四含一處「牖」字（微扣 0.5），其餘全篇清朗典雅、無半點白話散文氣。",
-      "elimination_reason": "63 輪總亞軍（94.2 分）：不靠僻字、不靠煽情，純以五律精魂與生死含蓄餘韻歷經全場考驗屹立不搖。",
+      "elimination_reason": "73 輪演化第 4 名（淨分 94.2，總榜第 6 名）：自第 12 輪以來連守 62 輪不墜的五律不朽經典。",
       "status": "surviving",
-      "rank": 2,
+      "rank": 4,
       "eliminated_round": null,
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 4
+      "overall_rank": 6
     },
     {
       "id": "R13",
@@ -4427,14 +4777,14 @@ window.POETRY_DATA = {
       },
       "strengths": "永樂布市觀裁四首鍊字對仗冠絕全場：「指繭久磨烏鐵暖，熨煙時拂鬢絲銀」「大肆千衫同一式，此間偏恤不齊身」堪稱傳世警聯。",
       "weaknesses": "含「壑、縑、綃」三處稍古字（客觀扣 1.5），略減普及流暢度。",
-      "elimination_reason": "63 輪第 5 名（94.0 分）：古典詩家語密度與當代人文關懷極致融合，基礎分 96.3 仍居全場第一。",
-      "status": "surviving",
-      "rank": 5,
-      "eliminated_round": null,
+      "elimination_reason": "基礎分 96.3 仍居演化池第一（淨分 94.0），因三處稍古字扣分，於第 67 輪遭零僻字新作 R67（94.1）汰換。",
+      "status": "eliminated",
+      "rank": null,
+      "eliminated_round": 67,
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 8
+      "overall_rank": 11
     },
     {
       "id": "R14",
@@ -4522,7 +4872,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 61
+      "overall_rank": 71
     },
     {
       "id": "R15",
@@ -4610,7 +4960,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 11
+      "overall_rank": 14
     },
     {
       "id": "R16",
@@ -4698,7 +5048,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 29
+      "overall_rank": 39
     },
     {
       "id": "R17",
@@ -4786,7 +5136,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 14
+      "overall_rank": 19
     },
     {
       "id": "R18",
@@ -4874,7 +5224,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 54
+      "overall_rank": 64
     },
     {
       "id": "R19",
@@ -4955,14 +5305,14 @@ window.POETRY_DATA = {
       },
       "strengths": "萬華青草巷融合宋詩理趣與庶民體感：「帶土根鬚猶認嶺」「早識群峰即藥方」「甘腴易助心頭火，苦澀翻生舌底津」「由來草木不諛人」。",
       "weaknesses": "含「啜、諛、疴」三處稍古字（客觀扣 1.5）。",
-      "elimination_reason": "63 輪第 6 名（93.9 分）：宋詩理趣深醇、意象鮮活，在 69 組激烈角逐中守住終局門檻。",
-      "status": "surviving",
-      "rank": 6,
-      "eliminated_round": null,
+      "elimination_reason": "宋詩理趣深醇（淨分 93.9），連守 45 輪前六後，於第 65 輪遭零僻字新作 R65（94.4）汰換。",
+      "status": "eliminated",
+      "rank": null,
+      "eliminated_round": 65,
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 10
+      "overall_rank": 13
     },
     {
       "id": "R20",
@@ -5050,7 +5400,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 50
+      "overall_rank": 60
     },
     {
       "id": "R21",
@@ -5138,7 +5488,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 31
+      "overall_rank": 41
     },
     {
       "id": "R22",
@@ -5226,7 +5576,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 38
+      "overall_rank": 48
     },
     {
       "id": "R23",
@@ -5314,7 +5664,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 47
+      "overall_rank": 57
     },
     {
       "id": "R24",
@@ -5402,7 +5752,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 17
+      "overall_rank": 25
     },
     {
       "id": "R25",
@@ -5490,7 +5840,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 37
+      "overall_rank": 47
     },
     {
       "id": "R26",
@@ -5578,7 +5928,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 49
+      "overall_rank": 59
     },
     {
       "id": "R27",
@@ -5666,7 +6016,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 62
+      "overall_rank": 72
     },
     {
       "id": "R28",
@@ -5754,7 +6104,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 22
+      "overall_rank": 32
     },
     {
       "id": "R29",
@@ -5842,7 +6192,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 32
+      "overall_rank": 42
     },
     {
       "id": "R30",
@@ -5930,7 +6280,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 44
+      "overall_rank": 54
     },
     {
       "id": "R31",
@@ -6018,7 +6368,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 28
+      "overall_rank": 38
     },
     {
       "id": "R32",
@@ -6106,7 +6456,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 63
+      "overall_rank": 73
     },
     {
       "id": "R33",
@@ -6194,7 +6544,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 33
+      "overall_rank": 43
     },
     {
       "id": "R34",
@@ -6282,7 +6632,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 48
+      "overall_rank": 58
     },
     {
       "id": "R35",
@@ -6370,7 +6720,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 35
+      "overall_rank": 45
     },
     {
       "id": "R36",
@@ -6458,7 +6808,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 70
+      "overall_rank": 80
     },
     {
       "id": "R37",
@@ -6546,7 +6896,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 59
+      "overall_rank": 69
     },
     {
       "id": "R38",
@@ -6634,7 +6984,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 72
+      "overall_rank": 82
     },
     {
       "id": "R39",
@@ -6722,7 +7072,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 69
+      "overall_rank": 79
     },
     {
       "id": "R40",
@@ -6810,7 +7160,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 66
+      "overall_rank": 76
     },
     {
       "id": "R41",
@@ -6898,7 +7248,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 76
+      "overall_rank": 86
     },
     {
       "id": "R42",
@@ -6986,7 +7336,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 65
+      "overall_rank": 75
     },
     {
       "id": "R43",
@@ -7074,7 +7424,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 53
+      "overall_rank": 63
     },
     {
       "id": "R44",
@@ -7162,7 +7512,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 73
+      "overall_rank": 83
     },
     {
       "id": "R45",
@@ -7250,7 +7600,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 71
+      "overall_rank": 81
     },
     {
       "id": "R46",
@@ -7338,7 +7688,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 74
+      "overall_rank": 84
     },
     {
       "id": "R47",
@@ -7426,7 +7776,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 67
+      "overall_rank": 77
     },
     {
       "id": "R48",
@@ -7514,7 +7864,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 75
+      "overall_rank": 85
     },
     {
       "id": "R49",
@@ -7602,7 +7952,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 64
+      "overall_rank": 74
     },
     {
       "id": "R50",
@@ -7690,7 +8040,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 68
+      "overall_rank": 78
     },
     {
       "id": "R51",
@@ -7778,7 +8128,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 26
+      "overall_rank": 36
     },
     {
       "id": "R52",
@@ -7866,7 +8216,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 25
+      "overall_rank": 35
     },
     {
       "id": "R53",
@@ -7954,7 +8304,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 19
+      "overall_rank": 27
     },
     {
       "id": "R54",
@@ -8042,7 +8392,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 42
+      "overall_rank": 52
     },
     {
       "id": "R55",
@@ -8130,7 +8480,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 12
+      "overall_rank": 17
     },
     {
       "id": "R56",
@@ -8218,7 +8568,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 13
+      "overall_rank": 18
     },
     {
       "id": "R57",
@@ -8299,14 +8649,14 @@ window.POETRY_DATA = {
       },
       "strengths": "以含蓄典雅的詩家語重寫冬日寄遠，徹底洗去 R50 的白話直白：「電訊爭馳音反促，輕箋細摺意猶溫」「苦語臨封終未落，聊書簷外菊初黃」「手鬆一紙沉幽腹，念逐千山赴遠舟」，零生僻字、零淺露。",
       "weaknesses": "四首情緒整體偏溫厚懷遠（AI 微扣 1.1）。",
-      "elimination_reason": "v2.0 終局季軍（94.1 分）：以「苦語臨封終未落，聊書簷外菊初黃」示範何謂真正的含蓄留白與雅俗共賞。",
+      "elimination_reason": "73 輪演化第 5 名（淨分 94.1，總榜第 8 名）：以「苦語臨封終未落，聊書簷外菊初黃」穩守終局前六。",
       "status": "surviving",
-      "rank": 3,
+      "rank": 5,
       "eliminated_round": null,
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 6
+      "overall_rank": 8
     },
     {
       "id": "R58",
@@ -8394,7 +8744,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 23
+      "overall_rank": 33
     },
     {
       "id": "R59",
@@ -8482,7 +8832,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 15
+      "overall_rank": 20
     },
     {
       "id": "R60",
@@ -8570,7 +8920,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 24
+      "overall_rank": 34
     },
     {
       "id": "R61",
@@ -8651,14 +9001,14 @@ window.POETRY_DATA = {
       },
       "strengths": "比肩 R13 的匠藝理趣與庶民溫度，且完全零生僻字：「破蓋經風原易折，神工補缺自難傾」「巧物朝生還暮壞，古風今世幾家留」「休嫌小費酬勞薄，一片慈陰抵萬樓」。",
       "weaknesses": "老職人惜物主題與 R13 略有精神呼應（AI 微扣 1.2）。",
-      "elimination_reason": "v2.0 終局第 4 名（94.0 分）：與 R13 並列 94.0，憑零生僻字、零淺露的極致雅俗共賞穩居前六。",
-      "status": "surviving",
-      "rank": 4,
-      "eliminated_round": null,
+      "elimination_reason": "零僻字匠藝佳作（淨分 94.0），於第 71 輪遭文化洞見新作 R71（94.3）汰換。",
+      "status": "eliminated",
+      "rank": null,
+      "eliminated_round": 71,
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 7
+      "overall_rank": 10
     },
     {
       "id": "R62",
@@ -8739,7 +9089,7 @@ window.POETRY_DATA = {
       },
       "strengths": "全篇不喊一句「少子／房價」口號，純以五律比興留白寫盡時代靜痛與微光：「白線消泥徑，青苔上短牆」「廊前餘小鏡，照見白頭人」「鐵索垂荒圃，雙繩靜不牽。曾承輕笑起，今共冷雲懸」「忽聞啼一響，清夜覺微溫」，零生僻字、零淺露。",
       "weaknesses": "其二「昔日／今朝」微帶古典對照痕跡（AI 微扣 0.9）。",
-      "elimination_reason": "v2.0 63 輪總冠軍（94.5 分）：零生僻字、零白話氣，以「廊前餘小鏡，照見白頭人」與「忽聞啼一響，清夜覺微溫」立下當代五律含蓄比興標竿。",
+      "elimination_reason": "73 輪演化總冠軍（淨分 94.5，總榜第 3 名）：零生僻字、零白話氣，歷經 73 輪考驗穩坐演化榜首。",
       "status": "surviving",
       "rank": 1,
       "eliminated_round": null,
@@ -8834,7 +9184,887 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 20
+      "overall_rank": 29
+    },
+    {
+      "id": "R64",
+      "title": "《景美夜市雨夜尋舊麵攤四首》",
+      "type": 5,
+      "form_label": "五言律詩",
+      "is_winner": false,
+      "is_champion": false,
+      "origin": "v2.0 高分嚴選專題（第 64–73 輪）",
+      "preface": "冬雨重過景美舊巷，尋求學時常坐之宵夜麵攤，招牌已易而雨氣如昔。賦五律四首。",
+      "poems": [
+        {
+          "subtitle": "其一・舊巷",
+          "rhyme": "上平十一真",
+          "lines": [
+            "細雨尋深巷",
+            "微燈認舊鄰",
+            "招牌移別處",
+            "煙火換新人",
+            "此去經三載",
+            "孤懷對十春",
+            "簷前猶滴水",
+            "不改昔時塵"
+          ]
+        },
+        {
+          "subtitle": "其二・熱氣",
+          "rhyme": "下平七陽",
+          "lines": [
+            "小肆猶存舊",
+            "清湯拂面香",
+            "銀絲沉素碗",
+            "白霧繞昏廊",
+            "客坐肩相近",
+            "寒消語漸長",
+            "一匙溫肺腑",
+            "窗外雨茫茫"
+          ]
+        },
+        {
+          "subtitle": "其三・故人",
+          "rhyme": "下平八庚",
+          "lines": [
+            "昔共寒宵坐",
+            "燈前論世情",
+            "一盤分冷暖",
+            "四座任陰晴",
+            "散後音書少",
+            "歸來歲月輕",
+            "隔街聞驟雨",
+            "獨影對微明"
+          ]
+        },
+        {
+          "subtitle": "其四・歸途",
+          "rhyme": "下平十一尤",
+          "lines": [
+            "舉傘離喧市",
+            "長堤細霧浮",
+            "車光搖濕道",
+            "樹影落孤樓",
+            "舊味存唇齒",
+            "前塵不可留",
+            "回看燈火處",
+            "一水向西流"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 25.0,
+        "craft": 23.2,
+        "depth": 18.2,
+        "structure": 13.6,
+        "vision": 13.0,
+        "base": 93.0,
+        "prosaic_penalty": 0.0,
+        "rare_penalty": 0.0,
+        "ai_penalty": 1.4,
+        "total_penalty": 1.4,
+        "net": 91.6
+      },
+      "strengths": "「招牌移別處，煙火換新人」「一盤分冷暖，四座任陰晴」「舊味存唇齒，前塵不可留」凝練溫厚、零生僻字且毫無白話散文氣。",
+      "weaknesses": "重訪舊巷麵攤題材略近經典懷舊情緒（AI 微扣 1.4）。",
+      "elimination_reason": "達 90+ 優質五律水準（淨分 91.6），但在 93.9+ 頂尖六強池中仍依客觀門檻淘汰。",
+      "status": "eliminated",
+      "rank": null,
+      "eliminated_round": 64,
+      "overall_rank": 31
+    },
+    {
+      "id": "R65",
+      "title": "《公館自來水園區觀舊蓄水池四首》",
+      "type": 7,
+      "form_label": "七言律詩",
+      "is_winner": false,
+      "is_champion": false,
+      "origin": "v2.0 高分嚴選專題（第 64–73 輪）",
+      "preface": "步入公館百年紅磚唧筒室與地下暗蓄水池，仰見高樓林立，感伏流不顯之澤。成七律四首。",
+      "poems": [
+        {
+          "subtitle": "其一・紅磚舊廠",
+          "rhyme": "上平一東",
+          "lines": [
+            "百歲磚樓枕嶺東",
+            "圓廊列柱接清風",
+            "巨輪曾轉千川水",
+            "古館今餘半壁空",
+            "鐵管橫階凝冷露",
+            "銅鐘鎖室映殘紅",
+            "行人但賞雕欄美",
+            "幾憶當年引澗功"
+          ]
+        },
+        {
+          "subtitle": "其二・地下暗池",
+          "rhyme": "下平十二侵",
+          "lines": [
+            "步入幽宮石氣深",
+            "穹門鎖水靜無音",
+            "千尋暗壁分清濁",
+            "萬戶長渠繫古今",
+            "不見星辰浮冷鏡",
+            "猶聞風雨透山陰",
+            "潛流伏地忘喧寂",
+            "百載甘泉本匠心"
+          ]
+        },
+        {
+          "subtitle": "其三・新店溪引水",
+          "rhyme": "下平七陽",
+          "lines": [
+            "水自青峰入市忙",
+            "長堤曲岸接斜陽",
+            "層砂細濾分澄濁",
+            "始化甘泉佐茗嘗",
+            "巨廈爭誇雲外勢",
+            "微渠暗護土中涼",
+            "浮名歷代多喧赫",
+            "厚澤由來在伏藏"
+          ]
+        },
+        {
+          "subtitle": "其四・出園暮望",
+          "rhyme": "下平八庚",
+          "lines": [
+            "出園回望晚煙輕",
+            "古道長街漸次明",
+            "萬盞霓燈浮夜色",
+            "一山松影壓車聲",
+            "寒流暗繞千家夢",
+            "老樹猶存百代情",
+            "莫向高臺誇壯麗",
+            "深藏地脈是真清"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 25.0,
+        "craft": 24.0,
+        "depth": 19.0,
+        "structure": 13.8,
+        "vision": 13.7,
+        "base": 95.5,
+        "prosaic_penalty": 0.0,
+        "rare_penalty": 0.0,
+        "ai_penalty": 1.1,
+        "total_penalty": 1.1,
+        "net": 94.4
+      },
+      "strengths": "將公館百年蓄水池與地下暗渠寫出極深宋詩理趣與比興：「千尋暗壁分清濁，萬戶長渠繫古今」「巨廈爭誇雲外勢，微渠暗護土中涼。浮名歷代多喧赫，厚澤由來在伏藏」，零生僻字、零淺露。",
+      "weaknesses": "其四尾聯略偏說理點題（AI 微扣 1.1）。",
+      "elimination_reason": "73 輪演化亞軍（淨分 94.4，總榜第 4 名）：以地下伏流對照地上高樓，格局沉厚、雅俗共賞。",
+      "status": "surviving",
+      "rank": 2,
+      "eliminated_round": null,
+      "overall_rank": 4
+    },
+    {
+      "id": "R66",
+      "title": "《北投圖書館木廊聽雨四首》",
+      "type": 5,
+      "form_label": "五言律詩",
+      "is_winner": false,
+      "is_champion": false,
+      "origin": "v2.0 高分嚴選專題（第 64–73 輪）",
+      "preface": "冬雨訪北投林間木造書閣，坐對荷池聽雨，與滿座素面同讀至暮。作五律四首。",
+      "poems": [
+        {
+          "subtitle": "其一・木屋",
+          "rhyme": "上平十三元",
+          "lines": [
+            "翠蔭藏書閣",
+            "清溪過木門",
+            "長廊延樹影",
+            "細雨濕窗痕",
+            "霧氣隨風淡",
+            "松香入座溫",
+            "不須尋遠谷",
+            "此地即山村"
+          ]
+        },
+        {
+          "subtitle": "其二・荷池",
+          "rhyme": "下平一先",
+          "lines": [
+            "憑欄臨曲沼",
+            "水氣接雲煙",
+            "點滴敲殘蓋",
+            "微瀾散細圓",
+            "游魚潛石底",
+            "孤鳥立枝邊",
+            "偶自停書卷",
+            "清光落眼前"
+          ]
+        },
+        {
+          "subtitle": "其三・同讀",
+          "rhyme": "上平四支",
+          "lines": [
+            "滿座皆生面",
+            "同聞急雨絲",
+            "翻書聲極細",
+            "低首意偏遲",
+            "各有心中事",
+            "都歸紙上詩",
+            "喧城雖咫尺",
+            "片刻得相宜"
+          ]
+        },
+        {
+          "subtitle": "其四・暮歸",
+          "rhyme": "下平二蕭",
+          "lines": [
+            "雨止燈初上",
+            "穿林濕氣消",
+            "泉煙浮石徑",
+            "山月出松條",
+            "掩卷歸途靜",
+            "回眸木閣遙",
+            "微光猶在目",
+            "清韻伴寒宵"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 25.0,
+        "craft": 23.4,
+        "depth": 18.4,
+        "structure": 13.6,
+        "vision": 13.2,
+        "base": 93.6,
+        "prosaic_penalty": 0.0,
+        "rare_penalty": 0.0,
+        "ai_penalty": 1.4,
+        "total_penalty": 1.4,
+        "net": 92.2
+      },
+      "strengths": "北投木造書閣聽雨清雅靜謐：「滿座皆生面，同聞急雨絲」「各有心中事，都歸紙上詩」，全篇零僻字、零白話。",
+      "weaknesses": "四首整體偏靜觀幽微，戲劇張力較柔（AI 微扣 1.4）。",
+      "elimination_reason": "清淨雅潔的 92+ 佳作（淨分 92.2），因 94+ 前六門檻極高而於當輪淘汰。",
+      "status": "eliminated",
+      "rank": null,
+      "eliminated_round": 66,
+      "overall_rank": 28
+    },
+    {
+      "id": "R67",
+      "title": "《迪化街歲暮買乾貨遇舊鄰四首》",
+      "type": 7,
+      "form_label": "七言律詩",
+      "is_winner": false,
+      "is_champion": false,
+      "origin": "v2.0 高分嚴選專題（第 64–73 輪）",
+      "preface": "歲闌赴迪化街採辦年貨，轉角忽逢舊巷老鄰，小坐茶軒話舊，復各入人潮而歸。成七律四首。",
+      "poems": [
+        {
+          "subtitle": "其一・年街",
+          "rhyme": "下平七陽",
+          "lines": [
+            "錦幔連簷十里香",
+            "歲闌南貨列長廊",
+            "乾參滿案浮山色",
+            "蜜棗成筐映日光",
+            "巷狹肩摩忘冷雨",
+            "聲喧客急購冬糧",
+            "百年老市春先到",
+            "未入新正意已忙"
+          ]
+        },
+        {
+          "subtitle": "其二・忽逢",
+          "rhyme": "上平十一真",
+          "lines": [
+            "轉角人潮忽駐身",
+            "素顏相認兩驚真",
+            "昔居同巷聽風雨",
+            "一別經年各市塵",
+            "故宅全隨新路改",
+            "青絲暗逐歲華銀",
+            "欲詢近況還難盡",
+            "笑指籃中數袋春"
+          ]
+        },
+        {
+          "subtitle": "其三・茶敘片刻",
+          "rhyme": "上平十三元",
+          "lines": [
+            "暫避人潮入茗軒",
+            "素杯相對話家園",
+            "童時戲月牆難覓",
+            "舊日鄰翁語不存",
+            "半盞烏龍分冷暖",
+            "千重世事閱晨昏",
+            "門前歲序匆匆過",
+            "此席偏留片刻溫"
+          ]
+        },
+        {
+          "subtitle": "其四・揮別",
+          "rhyme": "下平八庚",
+          "lines": [
+            "出門揮手入人行",
+            "暮色紅燈夾道明",
+            "滿袋芳馨知歲近",
+            "歸途微語覺身輕",
+            "長街縱使多更易",
+            "舊識猶傳昔日聲",
+            "萬戶炊煙催過客",
+            "淡江新月正臨城"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 25.0,
+        "craft": 23.9,
+        "depth": 18.8,
+        "structure": 13.9,
+        "vision": 13.6,
+        "base": 95.2,
+        "prosaic_penalty": 0.0,
+        "rare_penalty": 0.0,
+        "ai_penalty": 1.1,
+        "total_penalty": 1.1,
+        "net": 94.1
+      },
+      "strengths": "以迪化街歲暮人潮寫故鄰重逢，極具含蓄留白：「故宅全隨新路改，青絲暗逐歲華銀。欲詢近況還難盡，笑指籃中數袋春」「半盞烏龍分冷暖，千重世事閱晨昏」，完全零生僻字。",
+      "weaknesses": "其四揮別段落略帶溫厚懷城常調（AI 微扣 1.1）。",
+      "elimination_reason": "73 輪演化第 6 名（淨分 94.1，總榜第 8 名）：「笑指籃中數袋春」不言情而情深，強勢挺進終局前六。",
+      "status": "surviving",
+      "rank": 6,
+      "eliminated_round": null,
+      "overall_rank": 9
+    },
+    {
+      "id": "R68",
+      "title": "《大直橋下清晨觀划舟四首》",
+      "type": 5,
+      "form_label": "五言律詩",
+      "is_winner": false,
+      "is_champion": false,
+      "origin": "v2.0 高分嚴選專題（第 64–73 輪）",
+      "preface": "清晨步大直橋下河岸，見輕舟無聲破霧，對照橋上奔流車陣，動靜殊途。賦五律四首。",
+      "poems": [
+        {
+          "subtitle": "其一・晨霧",
+          "rhyme": "上平一東",
+          "lines": [
+            "曙色開河岸",
+            "長橋聳霧中",
+            "斜弦連白日",
+            "細浪捲清風",
+            "水闊群山靜",
+            "堤寒宿鳥空",
+            "忽看微影動",
+            "一葉破煙東"
+          ]
+        },
+        {
+          "subtitle": "其二・雙槳",
+          "rhyme": "下平一先",
+          "lines": [
+            "狹艇輕如箭",
+            "飛舟破霧前",
+            "無聲分浪直",
+            "斜影逐波圓",
+            "臂健凝晨力",
+            "心澄靜世緣",
+            "豈誇川上速",
+            "只愛水連天"
+          ]
+        },
+        {
+          "subtitle": "其三・橋上車",
+          "rhyme": "下平八庚",
+          "lines": [
+            "日出車聲沸",
+            "長龍逐曉行",
+            "千輪爭寸隙",
+            "一艇守孤清",
+            "動靜分高下",
+            "塵心各自輕",
+            "俯看川裡客",
+            "緩緩破雲晴"
+          ]
+        },
+        {
+          "subtitle": "其四・收舟",
+          "rhyme": "下平七陽",
+          "lines": [
+            "日高收短艇",
+            "岸草帶微涼",
+            "汗氣蒸晨露",
+            "衣痕映水光",
+            "歸途仍入市",
+            "餘韻滿襟長",
+            "再待風波靜",
+            "還看白鷺翔"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 25.0,
+        "craft": 23.5,
+        "depth": 18.4,
+        "structure": 13.6,
+        "vision": 13.5,
+        "base": 94.0,
+        "prosaic_penalty": 0.0,
+        "rare_penalty": 0.0,
+        "ai_penalty": 1.3,
+        "total_penalty": 1.3,
+        "net": 92.7
+      },
+      "strengths": "大直橋下清晨划舟與橋上車陣動靜對比俐落：「千輪爭寸隙，一艇守孤清」「動靜分高下，塵心各自輕」，零僻字且意象鮮活。",
+      "weaknesses": "其四收舟轉折稍平（AI 微扣 1.3）。",
+      "elimination_reason": "92.7 分高水準五律，現代河岸動靜兼得，唯未能突破 94.0+ 演化六強高牆。",
+      "status": "eliminated",
+      "rank": null,
+      "eliminated_round": 68,
+      "overall_rank": 23
+    },
+    {
+      "id": "R69",
+      "title": "《臺大椰林大道秋風過舊院四首》",
+      "type": 7,
+      "form_label": "七言律詩",
+      "is_winner": false,
+      "is_champion": false,
+      "origin": "v2.0 高分嚴選專題（第 64–73 輪）",
+      "preface": "秋風步椰林大道，過文學院紅磚拱廊，念算器瞬息成文之世，聽傅鐘二十一響而出。作七律四首。",
+      "poems": [
+        {
+          "subtitle": "其一・椰道",
+          "rhyme": "下平七陽",
+          "lines": [
+            "百樹高椰夾道長",
+            "秋風拂過舊磚涼",
+            "鐘亭影落青階靜",
+            "滿徑車行細霧香",
+            "昔歲先賢曾駐步",
+            "今朝學子正奔忙",
+            "斯文一脈猶盈耳",
+            "莫任浮雲蔽講堂"
+          ]
+        },
+        {
+          "subtitle": "其二・文院迴廊",
+          "rhyme": "上平十一真",
+          "lines": [
+            "紅磚拱券隔城塵",
+            "院靜階深草色新",
+            "老樹垂陰遮午日",
+            "微風入室暢心神",
+            "曾聞問難論今古",
+            "偶見抄箋辨偽真",
+            "世事翻騰如急浪",
+            "長廊猶守讀書人"
+          ]
+        },
+        {
+          "subtitle": "其三・算器與詩心",
+          "rhyme": "下平八庚",
+          "lines": [
+            "巧算須臾萬卷成",
+            "時人競道舊文輕",
+            "雕詞縱許機心擬",
+            "血淚終難鐵線生",
+            "字裡星霜憑自歷",
+            "胸中風雨豈虛名",
+            "秋庭坐對黃花老",
+            "一片孤吟徹底清"
+          ]
+        },
+        {
+          "subtitle": "其四・暮鐘出校",
+          "rhyme": "下平十一尤",
+          "lines": [
+            "鐘鳴二十一聲收",
+            "暮色蒼然滿樹頭",
+            "學子成群穿影去",
+            "行人獨步帶風留",
+            "前途莫問雲深處",
+            "此日猶懷歲晚秋",
+            "且向長街迎夜市",
+            "千門燈海接星流"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 25.0,
+        "craft": 23.8,
+        "depth": 18.6,
+        "structure": 13.8,
+        "vision": 13.8,
+        "base": 95.0,
+        "prosaic_penalty": 0.0,
+        "rare_penalty": 0.0,
+        "ai_penalty": 1.2,
+        "total_penalty": 1.2,
+        "net": 93.8
+      },
+      "strengths": "以臺大椰林與傅鐘二十一響思辨 AI 時代詩心：「雕詞縱許機心擬，血淚終難鐵線生。字裡星霜憑自歷，胸中風雨豈虛名」，零生僻字、風骨清朗。",
+      "weaknesses": "其三較側重議論自陳，其一、二校園景語偏端正（AI 微扣 1.2）。",
+      "elimination_reason": "93.8 分高階佳作，思辨與詩質兼具，以 0.2 分微差止步於演化前六門檻外。",
+      "status": "eliminated",
+      "rank": null,
+      "eliminated_round": 69,
+      "overall_rank": 16
+    },
+    {
+      "id": "R70",
+      "title": "《華江雁鴨公園冬暮觀候鳥四首》",
+      "type": 5,
+      "form_label": "五言律詩",
+      "is_winner": false,
+      "is_champion": false,
+      "origin": "v2.0 高分嚴選專題（第 64–73 輪）",
+      "preface": "冬暮立華江橋畔沙洲，看北來候鳥棲息盤飛，感世局浮動與天涯去住。賦五律四首。",
+      "poems": [
+        {
+          "subtitle": "其一・沙洲",
+          "rhyme": "上平十四寒",
+          "lines": [
+            "水落沙洲出",
+            "江風透袖寒",
+            "群禽棲淺渚",
+            "夕照映微瀾",
+            "萬里辭霜北",
+            "三冬寄岸端",
+            "不須驚過客",
+            "孤嶼自能安"
+          ]
+        },
+        {
+          "subtitle": "其二・振翼",
+          "rhyme": "下平七陽",
+          "lines": [
+            "忽起千重翼",
+            "盤空向夕陽",
+            "影遮高架道",
+            "聲度柳陰涼",
+            "世局風雲變",
+            "天涯去路長",
+            "南來原暫寄",
+            "何處是家鄉"
+          ]
+        },
+        {
+          "subtitle": "其三・觀鳥人",
+          "rhyme": "上平四支",
+          "lines": [
+            "堤邊多靜客",
+            "舉鏡望低枝",
+            "斂息看飛羽",
+            "凝神識舊姿",
+            "煙波無定界",
+            "草木有佳期",
+            "世事原難料",
+            "清心似此時"
+          ]
+        },
+        {
+          "subtitle": "其四・入夜",
+          "rhyme": "下平十二侵",
+          "lines": [
+            "暮色平江水",
+            "歸舟沒遠陰",
+            "橋燈連兩岸",
+            "鳥夢入深林",
+            "北望雲濤暗",
+            "南城夜氣沉",
+            "春回還振舉",
+            "留影在孤襟"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 25.0,
+        "craft": 23.5,
+        "depth": 18.6,
+        "structure": 13.6,
+        "vision": 13.5,
+        "base": 94.2,
+        "prosaic_penalty": 0.0,
+        "rare_penalty": 0.0,
+        "ai_penalty": 1.3,
+        "total_penalty": 1.3,
+        "net": 92.9
+      },
+      "strengths": "借華江沙洲冬候鳥寄託世局去住之思：「影遮高架道，聲度柳陰涼。世局風雲變，天涯去路長。南來原暫寄，何處是家鄉」，含蓄不說破且零僻字。",
+      "weaknesses": "其三、四略歸平靜觀鳥常景（AI 微扣 1.3）。",
+      "elimination_reason": "92.9 分含蓄比興五律，品質穩健，於 94+ 終局池中淘汰。",
+      "status": "eliminated",
+      "rank": null,
+      "eliminated_round": 70,
+      "overall_rank": 21
+    },
+    {
+      "id": "R71",
+      "title": "《萬華剝皮寮紅磚長廊冬午四首》",
+      "type": 7,
+      "form_label": "七言律詩",
+      "is_winner": false,
+      "is_champion": false,
+      "origin": "v2.0 高分嚴選專題（第 64–73 輪）",
+      "preface": "冬午行過修整一新之剝皮寮古街，復望對街矮簷茶攤老客，感古蹟空殼與活水煙火之辨。成七律四首。",
+      "poems": [
+        {
+          "subtitle": "其一・修舊磚街",
+          "rhyme": "上平十灰",
+          "lines": [
+            "紅磚整飾舊街開",
+            "木戶長廊淨絕埃",
+            "大字新題添古意",
+            "遊人緩步踏晴來",
+            "亭臺寂靜留空架",
+            "屋室雖全冷灶灰",
+            "莫道前朝猶宛在",
+            "誰知煙火已難回"
+          ]
+        },
+        {
+          "subtitle": "其二・隔街老翁",
+          "rhyme": "下平一先",
+          "lines": [
+            "對面低簷午影妍",
+            "街邊老客話當年",
+            "粗茶半盞談寒暑",
+            "白髮迎風帶暮煙",
+            "那畔雕梁供畫賞",
+            "人間歲月自天然",
+            "莫將故物封櫥裡",
+            "活水原流古巷前"
+          ]
+        },
+        {
+          "subtitle": "其三・牌樓與展館",
+          "rhyme": "下平八庚",
+          "lines": [
+            "牌樓高起照冬晴",
+            "展室幽燈寫舊情",
+            "故影連牆存昔貌",
+            "圖書數架記繁榮",
+            "當年木匠揮斤地",
+            "此日詞人試筆輕",
+            "往事全成空殼賞",
+            "磚紅雖好少真聲"
+          ]
+        },
+        {
+          "subtitle": "其四・暮色歸步",
+          "rhyme": "上平四支",
+          "lines": [
+            "斜陽徐下石階時",
+            "步出長廊晚霧滋",
+            "巷口青煙騰菜氣",
+            "廟前紅燭映霜絲",
+            "古今相接無痕跡",
+            "新舊交融各有姿",
+            "卻愛鄰街喧鬧處",
+            "滿城燈火即真詩"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 25.0,
+        "craft": 24.0,
+        "depth": 18.8,
+        "structure": 13.8,
+        "vision": 13.8,
+        "base": 95.4,
+        "prosaic_penalty": 0.0,
+        "rare_penalty": 0.0,
+        "ai_penalty": 1.1,
+        "total_penalty": 1.1,
+        "net": 94.3
+      },
+      "strengths": "對照整修一新的剝皮寮古街與對街茶攤老客，反諷犀利且完全零僻字：「亭臺寂靜留空架，屋室雖全冷灶灰」「那畔雕梁供畫賞，人間歲月自天然。莫將故物封櫥裡，活水原流古巷前」「往事全成空殼賞，磚紅雖好少真聲」。",
+      "weaknesses": "其一、三皆批判空殼展館，論旨略有呼應（AI 微扣 1.1）。",
+      "elimination_reason": "73 輪演化季軍（淨分 94.3，總榜第 5 名）：兼具 R10 級文化洞見與零生僻字可讀性。",
+      "status": "surviving",
+      "rank": 3,
+      "eliminated_round": null,
+      "overall_rank": 5
+    },
+    {
+      "id": "R72",
+      "title": "《深夜淡水信義線末班車四首》",
+      "type": 5,
+      "form_label": "五言律詩",
+      "is_winner": false,
+      "is_champion": false,
+      "origin": "v2.0 高分嚴選專題（第 64–73 輪）",
+      "preface": "深夜乘淡水線末班車北返，車出地下隧道豁然見燈海，窗玻璃映照滿廂歸人。成五律四首。",
+      "poems": [
+        {
+          "subtitle": "其一・出隧道",
+          "rhyme": "下平十一尤",
+          "lines": [
+            "地底穿長暗",
+            "銀廂忽破幽",
+            "高梁浮夜色",
+            "萬戶映星流",
+            "倦客垂雙目",
+            "微燈照一舟",
+            "窗寒分內外",
+            "風氣入深秋"
+          ]
+        },
+        {
+          "subtitle": "其二・窗影",
+          "rhyme": "上平十一真",
+          "lines": [
+            "玻璃成暗鏡",
+            "相對盡歸人",
+            "領解風塵累",
+            "眉藏歲月真",
+            "同廂皆過客",
+            "一語不曾親",
+            "晃動車光裡",
+            "誰非負重身"
+          ]
+        },
+        {
+          "subtitle": "其三・過關渡",
+          "rhyme": "下平七陽",
+          "lines": [
+            "站遠人初少",
+            "江風透隙涼",
+            "山腰明寺火",
+            "河口靜漁光",
+            "急勢隨川緩",
+            "孤心入夜長",
+            "微聞輪軌響",
+            "已近水雲鄉"
+          ]
+        },
+        {
+          "subtitle": "其四・終站出門",
+          "rhyme": "上平一東",
+          "lines": [
+            "末站開雙戶",
+            "清潮拂面東",
+            "零星歸客散",
+            "寂寞大江空",
+            "市浪消煙外",
+            "漁燈落水中",
+            "明朝仍赴早",
+            "獨步入寒風"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 25.0,
+        "craft": 23.7,
+        "depth": 18.8,
+        "structure": 13.7,
+        "vision": 13.7,
+        "base": 94.9,
+        "prosaic_penalty": 0.0,
+        "rare_penalty": 0.0,
+        "ai_penalty": 1.1,
+        "total_penalty": 1.1,
+        "net": 93.8
+      },
+      "strengths": "寫淡水線末班車出隧道與窗影群像極為精悍：「玻璃成暗鏡，相對盡歸人」「同廂皆過客，一語不曾親。晃動車光裡，誰非負重身」，零僻字、深得都會同情。",
+      "weaknesses": "其四終站散去略近常規夜歸收束（AI 微扣 1.1）。",
+      "elimination_reason": "93.8 分當代五律代表作，切中深夜通勤孤寂，僅以 0.3 分惜敗於 94.1 終局線。",
+      "status": "eliminated",
+      "rank": null,
+      "eliminated_round": 72,
+      "overall_rank": 15
+    },
+    {
+      "id": "R73",
+      "title": "《關渡宮前冬晴看淡水河入海四首》",
+      "type": 7,
+      "form_label": "七言律詩",
+      "is_winner": false,
+      "is_champion": false,
+      "origin": "v2.0 高分嚴選專題（第 64–73 輪）",
+      "preface": "冬日放晴，登關渡宮前石坪西望八里與海口，紅橋橫水，香煙與海風相融。賦七律四首。",
+      "poems": [
+        {
+          "subtitle": "其一・廟前望海",
+          "rhyme": "下平七陽",
+          "lines": [
+            "冬晴駐步古宮旁",
+            "一水西奔赴大洋",
+            "百載香煙融海氣",
+            "紅橋十里映霞光",
+            "層巒暮靄沉波靜",
+            "闊浦潮聲入岸長",
+            "莫向微途愁日短",
+            "此間川嶽正蒼茫"
+          ]
+        },
+        {
+          "subtitle": "其二・紅橋帆影",
+          "rhyme": "下平二蕭",
+          "lines": [
+            "朱虹一跨鎖江腰",
+            "水闊天高接遠潮",
+            "昔日商帆穿霧至",
+            "今朝畫舫逐風搖",
+            "沙洲白鷺閒分影",
+            "古寺清鐘緩度橋",
+            "百代興亡皆過眼",
+            "長川碧浪映晴霄"
+          ]
+        },
+        {
+          "subtitle": "其三・八里對岸",
+          "rhyme": "上平十三元",
+          "lines": [
+            "對岸青山擁舊村",
+            "白雲低覆海西門",
+            "渡船來去分明滅",
+            "嶼影浮沉記曉昏",
+            "島國千秋通萬里",
+            "人心何必守孤園",
+            "清風掃盡胸中鬱",
+            "一望平川氣自溫"
+          ]
+        },
+        {
+          "subtitle": "其四・日落回城",
+          "rhyme": "下平八庚",
+          "lines": [
+            "金輪徐落大江平",
+            "萬頃波光碎作明",
+            "宿鳥成行穿紫靄",
+            "微鐘度水報初更",
+            "休將得失論今古",
+            "未許愁心累此生",
+            "踏月歸來衣尚暖",
+            "滿城燈火正相迎"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 25.0,
+        "craft": 23.6,
+        "depth": 18.5,
+        "structure": 13.8,
+        "vision": 13.4,
+        "base": 94.3,
+        "prosaic_penalty": 0.0,
+        "rare_penalty": 0.0,
+        "ai_penalty": 1.4,
+        "total_penalty": 1.4,
+        "net": 92.9
+      },
+      "strengths": "關渡宮前望淡水河入海，氣象開朗：「朱虹一跨鎖江腰，水闊天高接遠潮」「島國千秋通萬里，人心何必守孤園」「休將得失論今古，未許愁心累此生」，零僻字。",
+      "weaknesses": "登臨望海結構較近傳統大景範式（AI 微扣 1.4）。",
+      "elimination_reason": "92.9 分開闊收束之作，氣度軒昂，依 94.1 客觀門檻不破例入榜。",
+      "status": "eliminated",
+      "rank": null,
+      "eliminated_round": 73,
+      "overall_rank": 22
     }
   ],
   "past_winners": [
@@ -9080,7 +10310,7 @@ window.POETRY_DATA = {
       "winner_rank": 3,
       "rank": null,
       "eliminated_round": null,
-      "overall_rank": 5
+      "overall_rank": 7
     },
     {
       "id": "W26-4",
@@ -9156,7 +10386,7 @@ window.POETRY_DATA = {
       "winner_rank": 4,
       "rank": null,
       "eliminated_round": null,
-      "overall_rank": 9
+      "overall_rank": 12
     },
     {
       "id": "W28-2",
@@ -9232,7 +10462,7 @@ window.POETRY_DATA = {
       "winner_rank": 5,
       "rank": null,
       "eliminated_round": null,
-      "overall_rank": 18
+      "overall_rank": 26
     },
     {
       "id": "W28-4",
@@ -9308,7 +10538,7 @@ window.POETRY_DATA = {
       "winner_rank": 6,
       "rank": null,
       "eliminated_round": null,
-      "overall_rank": 30
+      "overall_rank": 40
     },
     {
       "id": "W28-3",
@@ -9384,7 +10614,7 @@ window.POETRY_DATA = {
       "winner_rank": 7,
       "rank": null,
       "eliminated_round": null,
-      "overall_rank": 36
+      "overall_rank": 46
     },
     {
       "id": "W27-2",
@@ -9476,7 +10706,7 @@ window.POETRY_DATA = {
       "winner_rank": 8,
       "rank": null,
       "eliminated_round": null,
-      "overall_rank": 39
+      "overall_rank": 49
     },
     {
       "id": "W27-3",
@@ -9568,7 +10798,7 @@ window.POETRY_DATA = {
       "winner_rank": 9,
       "rank": null,
       "eliminated_round": null,
-      "overall_rank": 41
+      "overall_rank": 51
     },
     {
       "id": "W27-4",
@@ -9660,7 +10890,7 @@ window.POETRY_DATA = {
       "winner_rank": 10,
       "rank": null,
       "eliminated_round": null,
-      "overall_rank": 43
+      "overall_rank": 53
     },
     {
       "id": "W26-2",
@@ -9736,7 +10966,7 @@ window.POETRY_DATA = {
       "winner_rank": 11,
       "rank": null,
       "eliminated_round": null,
-      "overall_rank": 45
+      "overall_rank": 55
     },
     {
       "id": "W26-3",
@@ -9812,7 +11042,7 @@ window.POETRY_DATA = {
       "winner_rank": 12,
       "rank": null,
       "eliminated_round": null,
-      "overall_rank": 57
+      "overall_rank": 67
     }
   ],
   "overall_ranking": [
@@ -10047,7 +11277,7 @@ window.POETRY_DATA = {
       },
       "strengths": "全篇不喊一句「少子／房價」口號，純以五律比興留白寫盡時代靜痛與微光：「白線消泥徑，青苔上短牆」「廊前餘小鏡，照見白頭人」「鐵索垂荒圃，雙繩靜不牽。曾承輕笑起，今共冷雲懸」「忽聞啼一響，清夜覺微溫」，零生僻字、零淺露。",
       "weaknesses": "其二「昔日／今朝」微帶古典對照痕跡（AI 微扣 0.9）。",
-      "elimination_reason": "v2.0 63 輪總冠軍（94.5 分）：零生僻字、零白話氣，以「廊前餘小鏡，照見白頭人」與「忽聞啼一響，清夜覺微溫」立下當代五律含蓄比興標竿。",
+      "elimination_reason": "73 輪演化總冠軍（淨分 94.5，總榜第 3 名）：零生僻字、零白話氣，歷經 73 輪考驗穩坐演化榜首。",
       "status": "surviving",
       "rank": 1,
       "eliminated_round": null,
@@ -10055,6 +11285,182 @@ window.POETRY_DATA = {
       "is_champion": false,
       "form_label": "五言律詩",
       "overall_rank": 3
+    },
+    {
+      "id": "R65",
+      "title": "《公館自來水園區觀舊蓄水池四首》",
+      "type": 7,
+      "form_label": "七言律詩",
+      "is_winner": false,
+      "is_champion": false,
+      "origin": "v2.0 高分嚴選專題（第 64–73 輪）",
+      "preface": "步入公館百年紅磚唧筒室與地下暗蓄水池，仰見高樓林立，感伏流不顯之澤。成七律四首。",
+      "poems": [
+        {
+          "subtitle": "其一・紅磚舊廠",
+          "rhyme": "上平一東",
+          "lines": [
+            "百歲磚樓枕嶺東",
+            "圓廊列柱接清風",
+            "巨輪曾轉千川水",
+            "古館今餘半壁空",
+            "鐵管橫階凝冷露",
+            "銅鐘鎖室映殘紅",
+            "行人但賞雕欄美",
+            "幾憶當年引澗功"
+          ]
+        },
+        {
+          "subtitle": "其二・地下暗池",
+          "rhyme": "下平十二侵",
+          "lines": [
+            "步入幽宮石氣深",
+            "穹門鎖水靜無音",
+            "千尋暗壁分清濁",
+            "萬戶長渠繫古今",
+            "不見星辰浮冷鏡",
+            "猶聞風雨透山陰",
+            "潛流伏地忘喧寂",
+            "百載甘泉本匠心"
+          ]
+        },
+        {
+          "subtitle": "其三・新店溪引水",
+          "rhyme": "下平七陽",
+          "lines": [
+            "水自青峰入市忙",
+            "長堤曲岸接斜陽",
+            "層砂細濾分澄濁",
+            "始化甘泉佐茗嘗",
+            "巨廈爭誇雲外勢",
+            "微渠暗護土中涼",
+            "浮名歷代多喧赫",
+            "厚澤由來在伏藏"
+          ]
+        },
+        {
+          "subtitle": "其四・出園暮望",
+          "rhyme": "下平八庚",
+          "lines": [
+            "出園回望晚煙輕",
+            "古道長街漸次明",
+            "萬盞霓燈浮夜色",
+            "一山松影壓車聲",
+            "寒流暗繞千家夢",
+            "老樹猶存百代情",
+            "莫向高臺誇壯麗",
+            "深藏地脈是真清"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 25.0,
+        "craft": 24.0,
+        "depth": 19.0,
+        "structure": 13.8,
+        "vision": 13.7,
+        "base": 95.5,
+        "prosaic_penalty": 0.0,
+        "rare_penalty": 0.0,
+        "ai_penalty": 1.1,
+        "total_penalty": 1.1,
+        "net": 94.4
+      },
+      "strengths": "將公館百年蓄水池與地下暗渠寫出極深宋詩理趣與比興：「千尋暗壁分清濁，萬戶長渠繫古今」「巨廈爭誇雲外勢，微渠暗護土中涼。浮名歷代多喧赫，厚澤由來在伏藏」，零生僻字、零淺露。",
+      "weaknesses": "其四尾聯略偏說理點題（AI 微扣 1.1）。",
+      "elimination_reason": "73 輪演化亞軍（淨分 94.4，總榜第 4 名）：以地下伏流對照地上高樓，格局沉厚、雅俗共賞。",
+      "status": "surviving",
+      "rank": 2,
+      "eliminated_round": null,
+      "overall_rank": 4
+    },
+    {
+      "id": "R71",
+      "title": "《萬華剝皮寮紅磚長廊冬午四首》",
+      "type": 7,
+      "form_label": "七言律詩",
+      "is_winner": false,
+      "is_champion": false,
+      "origin": "v2.0 高分嚴選專題（第 64–73 輪）",
+      "preface": "冬午行過修整一新之剝皮寮古街，復望對街矮簷茶攤老客，感古蹟空殼與活水煙火之辨。成七律四首。",
+      "poems": [
+        {
+          "subtitle": "其一・修舊磚街",
+          "rhyme": "上平十灰",
+          "lines": [
+            "紅磚整飾舊街開",
+            "木戶長廊淨絕埃",
+            "大字新題添古意",
+            "遊人緩步踏晴來",
+            "亭臺寂靜留空架",
+            "屋室雖全冷灶灰",
+            "莫道前朝猶宛在",
+            "誰知煙火已難回"
+          ]
+        },
+        {
+          "subtitle": "其二・隔街老翁",
+          "rhyme": "下平一先",
+          "lines": [
+            "對面低簷午影妍",
+            "街邊老客話當年",
+            "粗茶半盞談寒暑",
+            "白髮迎風帶暮煙",
+            "那畔雕梁供畫賞",
+            "人間歲月自天然",
+            "莫將故物封櫥裡",
+            "活水原流古巷前"
+          ]
+        },
+        {
+          "subtitle": "其三・牌樓與展館",
+          "rhyme": "下平八庚",
+          "lines": [
+            "牌樓高起照冬晴",
+            "展室幽燈寫舊情",
+            "故影連牆存昔貌",
+            "圖書數架記繁榮",
+            "當年木匠揮斤地",
+            "此日詞人試筆輕",
+            "往事全成空殼賞",
+            "磚紅雖好少真聲"
+          ]
+        },
+        {
+          "subtitle": "其四・暮色歸步",
+          "rhyme": "上平四支",
+          "lines": [
+            "斜陽徐下石階時",
+            "步出長廊晚霧滋",
+            "巷口青煙騰菜氣",
+            "廟前紅燭映霜絲",
+            "古今相接無痕跡",
+            "新舊交融各有姿",
+            "卻愛鄰街喧鬧處",
+            "滿城燈火即真詩"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 25.0,
+        "craft": 24.0,
+        "depth": 18.8,
+        "structure": 13.8,
+        "vision": 13.8,
+        "base": 95.4,
+        "prosaic_penalty": 0.0,
+        "rare_penalty": 0.0,
+        "ai_penalty": 1.1,
+        "total_penalty": 1.1,
+        "net": 94.3
+      },
+      "strengths": "對照整修一新的剝皮寮古街與對街茶攤老客，反諷犀利且完全零僻字：「亭臺寂靜留空架，屋室雖全冷灶灰」「那畔雕梁供畫賞，人間歲月自天然。莫將故物封櫥裡，活水原流古巷前」「往事全成空殼賞，磚紅雖好少真聲」。",
+      "weaknesses": "其一、三皆批判空殼展館，論旨略有呼應（AI 微扣 1.1）。",
+      "elimination_reason": "73 輪演化季軍（淨分 94.3，總榜第 5 名）：兼具 R10 級文化洞見與零生僻字可讀性。",
+      "status": "surviving",
+      "rank": 3,
+      "eliminated_round": null,
+      "overall_rank": 5
     },
     {
       "id": "R12",
@@ -10135,14 +11541,14 @@ window.POETRY_DATA = {
       },
       "strengths": "五律巔峰之作：「生死歸同宇，榮枯閱一城。此來非訪古，燈下脈難平」「一牆分病健，危脆此身同」，沉鬱含蓄、力透紙背。",
       "weaknesses": "僅其四含一處「牖」字（微扣 0.5），其餘全篇清朗典雅、無半點白話散文氣。",
-      "elimination_reason": "63 輪總亞軍（94.2 分）：不靠僻字、不靠煽情，純以五律精魂與生死含蓄餘韻歷經全場考驗屹立不搖。",
+      "elimination_reason": "73 輪演化第 4 名（淨分 94.2，總榜第 6 名）：自第 12 輪以來連守 62 輪不墜的五律不朽經典。",
       "status": "surviving",
-      "rank": 2,
+      "rank": 4,
       "eliminated_round": null,
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 4
+      "overall_rank": 6
     },
     {
       "id": "W27-1",
@@ -10234,7 +11640,7 @@ window.POETRY_DATA = {
       "winner_rank": 3,
       "rank": null,
       "eliminated_round": null,
-      "overall_rank": 5
+      "overall_rank": 7
     },
     {
       "id": "R57",
@@ -10315,14 +11721,102 @@ window.POETRY_DATA = {
       },
       "strengths": "以含蓄典雅的詩家語重寫冬日寄遠，徹底洗去 R50 的白話直白：「電訊爭馳音反促，輕箋細摺意猶溫」「苦語臨封終未落，聊書簷外菊初黃」「手鬆一紙沉幽腹，念逐千山赴遠舟」，零生僻字、零淺露。",
       "weaknesses": "四首情緒整體偏溫厚懷遠（AI 微扣 1.1）。",
-      "elimination_reason": "v2.0 終局季軍（94.1 分）：以「苦語臨封終未落，聊書簷外菊初黃」示範何謂真正的含蓄留白與雅俗共賞。",
+      "elimination_reason": "73 輪演化第 5 名（淨分 94.1，總榜第 8 名）：以「苦語臨封終未落，聊書簷外菊初黃」穩守終局前六。",
       "status": "surviving",
-      "rank": 3,
+      "rank": 5,
       "eliminated_round": null,
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 6
+      "overall_rank": 8
+    },
+    {
+      "id": "R67",
+      "title": "《迪化街歲暮買乾貨遇舊鄰四首》",
+      "type": 7,
+      "form_label": "七言律詩",
+      "is_winner": false,
+      "is_champion": false,
+      "origin": "v2.0 高分嚴選專題（第 64–73 輪）",
+      "preface": "歲闌赴迪化街採辦年貨，轉角忽逢舊巷老鄰，小坐茶軒話舊，復各入人潮而歸。成七律四首。",
+      "poems": [
+        {
+          "subtitle": "其一・年街",
+          "rhyme": "下平七陽",
+          "lines": [
+            "錦幔連簷十里香",
+            "歲闌南貨列長廊",
+            "乾參滿案浮山色",
+            "蜜棗成筐映日光",
+            "巷狹肩摩忘冷雨",
+            "聲喧客急購冬糧",
+            "百年老市春先到",
+            "未入新正意已忙"
+          ]
+        },
+        {
+          "subtitle": "其二・忽逢",
+          "rhyme": "上平十一真",
+          "lines": [
+            "轉角人潮忽駐身",
+            "素顏相認兩驚真",
+            "昔居同巷聽風雨",
+            "一別經年各市塵",
+            "故宅全隨新路改",
+            "青絲暗逐歲華銀",
+            "欲詢近況還難盡",
+            "笑指籃中數袋春"
+          ]
+        },
+        {
+          "subtitle": "其三・茶敘片刻",
+          "rhyme": "上平十三元",
+          "lines": [
+            "暫避人潮入茗軒",
+            "素杯相對話家園",
+            "童時戲月牆難覓",
+            "舊日鄰翁語不存",
+            "半盞烏龍分冷暖",
+            "千重世事閱晨昏",
+            "門前歲序匆匆過",
+            "此席偏留片刻溫"
+          ]
+        },
+        {
+          "subtitle": "其四・揮別",
+          "rhyme": "下平八庚",
+          "lines": [
+            "出門揮手入人行",
+            "暮色紅燈夾道明",
+            "滿袋芳馨知歲近",
+            "歸途微語覺身輕",
+            "長街縱使多更易",
+            "舊識猶傳昔日聲",
+            "萬戶炊煙催過客",
+            "淡江新月正臨城"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 25.0,
+        "craft": 23.9,
+        "depth": 18.8,
+        "structure": 13.9,
+        "vision": 13.6,
+        "base": 95.2,
+        "prosaic_penalty": 0.0,
+        "rare_penalty": 0.0,
+        "ai_penalty": 1.1,
+        "total_penalty": 1.1,
+        "net": 94.1
+      },
+      "strengths": "以迪化街歲暮人潮寫故鄰重逢，極具含蓄留白：「故宅全隨新路改，青絲暗逐歲華銀。欲詢近況還難盡，笑指籃中數袋春」「半盞烏龍分冷暖，千重世事閱晨昏」，完全零生僻字。",
+      "weaknesses": "其四揮別段落略帶溫厚懷城常調（AI 微扣 1.1）。",
+      "elimination_reason": "73 輪演化第 6 名（淨分 94.1，總榜第 8 名）：「笑指籃中數袋春」不言情而情深，強勢挺進終局前六。",
+      "status": "surviving",
+      "rank": 6,
+      "eliminated_round": null,
+      "overall_rank": 9
     },
     {
       "id": "R61",
@@ -10403,14 +11897,14 @@ window.POETRY_DATA = {
       },
       "strengths": "比肩 R13 的匠藝理趣與庶民溫度，且完全零生僻字：「破蓋經風原易折，神工補缺自難傾」「巧物朝生還暮壞，古風今世幾家留」「休嫌小費酬勞薄，一片慈陰抵萬樓」。",
       "weaknesses": "老職人惜物主題與 R13 略有精神呼應（AI 微扣 1.2）。",
-      "elimination_reason": "v2.0 終局第 4 名（94.0 分）：與 R13 並列 94.0，憑零生僻字、零淺露的極致雅俗共賞穩居前六。",
-      "status": "surviving",
-      "rank": 4,
-      "eliminated_round": null,
+      "elimination_reason": "零僻字匠藝佳作（淨分 94.0），於第 71 輪遭文化洞見新作 R71（94.3）汰換。",
+      "status": "eliminated",
+      "rank": null,
+      "eliminated_round": 71,
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 7
+      "overall_rank": 10
     },
     {
       "id": "R13",
@@ -10491,14 +11985,14 @@ window.POETRY_DATA = {
       },
       "strengths": "永樂布市觀裁四首鍊字對仗冠絕全場：「指繭久磨烏鐵暖，熨煙時拂鬢絲銀」「大肆千衫同一式，此間偏恤不齊身」堪稱傳世警聯。",
       "weaknesses": "含「壑、縑、綃」三處稍古字（客觀扣 1.5），略減普及流暢度。",
-      "elimination_reason": "63 輪第 5 名（94.0 分）：古典詩家語密度與當代人文關懷極致融合，基礎分 96.3 仍居全場第一。",
-      "status": "surviving",
-      "rank": 5,
-      "eliminated_round": null,
+      "elimination_reason": "基礎分 96.3 仍居演化池第一（淨分 94.0），因三處稍古字扣分，於第 67 輪遭零僻字新作 R67（94.1）汰換。",
+      "status": "eliminated",
+      "rank": null,
+      "eliminated_round": 67,
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 8
+      "overall_rank": 11
     },
     {
       "id": "W26-4",
@@ -10574,7 +12068,7 @@ window.POETRY_DATA = {
       "winner_rank": 4,
       "rank": null,
       "eliminated_round": null,
-      "overall_rank": 9
+      "overall_rank": 12
     },
     {
       "id": "R19",
@@ -10655,14 +12149,14 @@ window.POETRY_DATA = {
       },
       "strengths": "萬華青草巷融合宋詩理趣與庶民體感：「帶土根鬚猶認嶺」「早識群峰即藥方」「甘腴易助心頭火，苦澀翻生舌底津」「由來草木不諛人」。",
       "weaknesses": "含「啜、諛、疴」三處稍古字（客觀扣 1.5）。",
-      "elimination_reason": "63 輪第 6 名（93.9 分）：宋詩理趣深醇、意象鮮活，在 69 組激烈角逐中守住終局門檻。",
-      "status": "surviving",
-      "rank": 6,
-      "eliminated_round": null,
+      "elimination_reason": "宋詩理趣深醇（淨分 93.9），連守 45 輪前六後，於第 65 輪遭零僻字新作 R65（94.4）汰換。",
+      "status": "eliminated",
+      "rank": null,
+      "eliminated_round": 65,
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 10
+      "overall_rank": 13
     },
     {
       "id": "R15",
@@ -10750,7 +12244,183 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 11
+      "overall_rank": 14
+    },
+    {
+      "id": "R72",
+      "title": "《深夜淡水信義線末班車四首》",
+      "type": 5,
+      "form_label": "五言律詩",
+      "is_winner": false,
+      "is_champion": false,
+      "origin": "v2.0 高分嚴選專題（第 64–73 輪）",
+      "preface": "深夜乘淡水線末班車北返，車出地下隧道豁然見燈海，窗玻璃映照滿廂歸人。成五律四首。",
+      "poems": [
+        {
+          "subtitle": "其一・出隧道",
+          "rhyme": "下平十一尤",
+          "lines": [
+            "地底穿長暗",
+            "銀廂忽破幽",
+            "高梁浮夜色",
+            "萬戶映星流",
+            "倦客垂雙目",
+            "微燈照一舟",
+            "窗寒分內外",
+            "風氣入深秋"
+          ]
+        },
+        {
+          "subtitle": "其二・窗影",
+          "rhyme": "上平十一真",
+          "lines": [
+            "玻璃成暗鏡",
+            "相對盡歸人",
+            "領解風塵累",
+            "眉藏歲月真",
+            "同廂皆過客",
+            "一語不曾親",
+            "晃動車光裡",
+            "誰非負重身"
+          ]
+        },
+        {
+          "subtitle": "其三・過關渡",
+          "rhyme": "下平七陽",
+          "lines": [
+            "站遠人初少",
+            "江風透隙涼",
+            "山腰明寺火",
+            "河口靜漁光",
+            "急勢隨川緩",
+            "孤心入夜長",
+            "微聞輪軌響",
+            "已近水雲鄉"
+          ]
+        },
+        {
+          "subtitle": "其四・終站出門",
+          "rhyme": "上平一東",
+          "lines": [
+            "末站開雙戶",
+            "清潮拂面東",
+            "零星歸客散",
+            "寂寞大江空",
+            "市浪消煙外",
+            "漁燈落水中",
+            "明朝仍赴早",
+            "獨步入寒風"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 25.0,
+        "craft": 23.7,
+        "depth": 18.8,
+        "structure": 13.7,
+        "vision": 13.7,
+        "base": 94.9,
+        "prosaic_penalty": 0.0,
+        "rare_penalty": 0.0,
+        "ai_penalty": 1.1,
+        "total_penalty": 1.1,
+        "net": 93.8
+      },
+      "strengths": "寫淡水線末班車出隧道與窗影群像極為精悍：「玻璃成暗鏡，相對盡歸人」「同廂皆過客，一語不曾親。晃動車光裡，誰非負重身」，零僻字、深得都會同情。",
+      "weaknesses": "其四終站散去略近常規夜歸收束（AI 微扣 1.1）。",
+      "elimination_reason": "93.8 分當代五律代表作，切中深夜通勤孤寂，僅以 0.3 分惜敗於 94.1 終局線。",
+      "status": "eliminated",
+      "rank": null,
+      "eliminated_round": 72,
+      "overall_rank": 15
+    },
+    {
+      "id": "R69",
+      "title": "《臺大椰林大道秋風過舊院四首》",
+      "type": 7,
+      "form_label": "七言律詩",
+      "is_winner": false,
+      "is_champion": false,
+      "origin": "v2.0 高分嚴選專題（第 64–73 輪）",
+      "preface": "秋風步椰林大道，過文學院紅磚拱廊，念算器瞬息成文之世，聽傅鐘二十一響而出。作七律四首。",
+      "poems": [
+        {
+          "subtitle": "其一・椰道",
+          "rhyme": "下平七陽",
+          "lines": [
+            "百樹高椰夾道長",
+            "秋風拂過舊磚涼",
+            "鐘亭影落青階靜",
+            "滿徑車行細霧香",
+            "昔歲先賢曾駐步",
+            "今朝學子正奔忙",
+            "斯文一脈猶盈耳",
+            "莫任浮雲蔽講堂"
+          ]
+        },
+        {
+          "subtitle": "其二・文院迴廊",
+          "rhyme": "上平十一真",
+          "lines": [
+            "紅磚拱券隔城塵",
+            "院靜階深草色新",
+            "老樹垂陰遮午日",
+            "微風入室暢心神",
+            "曾聞問難論今古",
+            "偶見抄箋辨偽真",
+            "世事翻騰如急浪",
+            "長廊猶守讀書人"
+          ]
+        },
+        {
+          "subtitle": "其三・算器與詩心",
+          "rhyme": "下平八庚",
+          "lines": [
+            "巧算須臾萬卷成",
+            "時人競道舊文輕",
+            "雕詞縱許機心擬",
+            "血淚終難鐵線生",
+            "字裡星霜憑自歷",
+            "胸中風雨豈虛名",
+            "秋庭坐對黃花老",
+            "一片孤吟徹底清"
+          ]
+        },
+        {
+          "subtitle": "其四・暮鐘出校",
+          "rhyme": "下平十一尤",
+          "lines": [
+            "鐘鳴二十一聲收",
+            "暮色蒼然滿樹頭",
+            "學子成群穿影去",
+            "行人獨步帶風留",
+            "前途莫問雲深處",
+            "此日猶懷歲晚秋",
+            "且向長街迎夜市",
+            "千門燈海接星流"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 25.0,
+        "craft": 23.8,
+        "depth": 18.6,
+        "structure": 13.8,
+        "vision": 13.8,
+        "base": 95.0,
+        "prosaic_penalty": 0.0,
+        "rare_penalty": 0.0,
+        "ai_penalty": 1.2,
+        "total_penalty": 1.2,
+        "net": 93.8
+      },
+      "strengths": "以臺大椰林與傅鐘二十一響思辨 AI 時代詩心：「雕詞縱許機心擬，血淚終難鐵線生。字裡星霜憑自歷，胸中風雨豈虛名」，零生僻字、風骨清朗。",
+      "weaknesses": "其三較側重議論自陳，其一、二校園景語偏端正（AI 微扣 1.2）。",
+      "elimination_reason": "93.8 分高階佳作，思辨與詩質兼具，以 0.2 分微差止步於演化前六門檻外。",
+      "status": "eliminated",
+      "rank": null,
+      "eliminated_round": 69,
+      "overall_rank": 16
     },
     {
       "id": "R55",
@@ -10838,7 +12508,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 12
+      "overall_rank": 17
     },
     {
       "id": "R56",
@@ -10926,7 +12596,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 13
+      "overall_rank": 18
     },
     {
       "id": "R17",
@@ -11014,7 +12684,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 14
+      "overall_rank": 19
     },
     {
       "id": "R59",
@@ -11102,7 +12772,271 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 15
+      "overall_rank": 20
+    },
+    {
+      "id": "R70",
+      "title": "《華江雁鴨公園冬暮觀候鳥四首》",
+      "type": 5,
+      "form_label": "五言律詩",
+      "is_winner": false,
+      "is_champion": false,
+      "origin": "v2.0 高分嚴選專題（第 64–73 輪）",
+      "preface": "冬暮立華江橋畔沙洲，看北來候鳥棲息盤飛，感世局浮動與天涯去住。賦五律四首。",
+      "poems": [
+        {
+          "subtitle": "其一・沙洲",
+          "rhyme": "上平十四寒",
+          "lines": [
+            "水落沙洲出",
+            "江風透袖寒",
+            "群禽棲淺渚",
+            "夕照映微瀾",
+            "萬里辭霜北",
+            "三冬寄岸端",
+            "不須驚過客",
+            "孤嶼自能安"
+          ]
+        },
+        {
+          "subtitle": "其二・振翼",
+          "rhyme": "下平七陽",
+          "lines": [
+            "忽起千重翼",
+            "盤空向夕陽",
+            "影遮高架道",
+            "聲度柳陰涼",
+            "世局風雲變",
+            "天涯去路長",
+            "南來原暫寄",
+            "何處是家鄉"
+          ]
+        },
+        {
+          "subtitle": "其三・觀鳥人",
+          "rhyme": "上平四支",
+          "lines": [
+            "堤邊多靜客",
+            "舉鏡望低枝",
+            "斂息看飛羽",
+            "凝神識舊姿",
+            "煙波無定界",
+            "草木有佳期",
+            "世事原難料",
+            "清心似此時"
+          ]
+        },
+        {
+          "subtitle": "其四・入夜",
+          "rhyme": "下平十二侵",
+          "lines": [
+            "暮色平江水",
+            "歸舟沒遠陰",
+            "橋燈連兩岸",
+            "鳥夢入深林",
+            "北望雲濤暗",
+            "南城夜氣沉",
+            "春回還振舉",
+            "留影在孤襟"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 25.0,
+        "craft": 23.5,
+        "depth": 18.6,
+        "structure": 13.6,
+        "vision": 13.5,
+        "base": 94.2,
+        "prosaic_penalty": 0.0,
+        "rare_penalty": 0.0,
+        "ai_penalty": 1.3,
+        "total_penalty": 1.3,
+        "net": 92.9
+      },
+      "strengths": "借華江沙洲冬候鳥寄託世局去住之思：「影遮高架道，聲度柳陰涼。世局風雲變，天涯去路長。南來原暫寄，何處是家鄉」，含蓄不說破且零僻字。",
+      "weaknesses": "其三、四略歸平靜觀鳥常景（AI 微扣 1.3）。",
+      "elimination_reason": "92.9 分含蓄比興五律，品質穩健，於 94+ 終局池中淘汰。",
+      "status": "eliminated",
+      "rank": null,
+      "eliminated_round": 70,
+      "overall_rank": 21
+    },
+    {
+      "id": "R73",
+      "title": "《關渡宮前冬晴看淡水河入海四首》",
+      "type": 7,
+      "form_label": "七言律詩",
+      "is_winner": false,
+      "is_champion": false,
+      "origin": "v2.0 高分嚴選專題（第 64–73 輪）",
+      "preface": "冬日放晴，登關渡宮前石坪西望八里與海口，紅橋橫水，香煙與海風相融。賦七律四首。",
+      "poems": [
+        {
+          "subtitle": "其一・廟前望海",
+          "rhyme": "下平七陽",
+          "lines": [
+            "冬晴駐步古宮旁",
+            "一水西奔赴大洋",
+            "百載香煙融海氣",
+            "紅橋十里映霞光",
+            "層巒暮靄沉波靜",
+            "闊浦潮聲入岸長",
+            "莫向微途愁日短",
+            "此間川嶽正蒼茫"
+          ]
+        },
+        {
+          "subtitle": "其二・紅橋帆影",
+          "rhyme": "下平二蕭",
+          "lines": [
+            "朱虹一跨鎖江腰",
+            "水闊天高接遠潮",
+            "昔日商帆穿霧至",
+            "今朝畫舫逐風搖",
+            "沙洲白鷺閒分影",
+            "古寺清鐘緩度橋",
+            "百代興亡皆過眼",
+            "長川碧浪映晴霄"
+          ]
+        },
+        {
+          "subtitle": "其三・八里對岸",
+          "rhyme": "上平十三元",
+          "lines": [
+            "對岸青山擁舊村",
+            "白雲低覆海西門",
+            "渡船來去分明滅",
+            "嶼影浮沉記曉昏",
+            "島國千秋通萬里",
+            "人心何必守孤園",
+            "清風掃盡胸中鬱",
+            "一望平川氣自溫"
+          ]
+        },
+        {
+          "subtitle": "其四・日落回城",
+          "rhyme": "下平八庚",
+          "lines": [
+            "金輪徐落大江平",
+            "萬頃波光碎作明",
+            "宿鳥成行穿紫靄",
+            "微鐘度水報初更",
+            "休將得失論今古",
+            "未許愁心累此生",
+            "踏月歸來衣尚暖",
+            "滿城燈火正相迎"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 25.0,
+        "craft": 23.6,
+        "depth": 18.5,
+        "structure": 13.8,
+        "vision": 13.4,
+        "base": 94.3,
+        "prosaic_penalty": 0.0,
+        "rare_penalty": 0.0,
+        "ai_penalty": 1.4,
+        "total_penalty": 1.4,
+        "net": 92.9
+      },
+      "strengths": "關渡宮前望淡水河入海，氣象開朗：「朱虹一跨鎖江腰，水闊天高接遠潮」「島國千秋通萬里，人心何必守孤園」「休將得失論今古，未許愁心累此生」，零僻字。",
+      "weaknesses": "登臨望海結構較近傳統大景範式（AI 微扣 1.4）。",
+      "elimination_reason": "92.9 分開闊收束之作，氣度軒昂，依 94.1 客觀門檻不破例入榜。",
+      "status": "eliminated",
+      "rank": null,
+      "eliminated_round": 73,
+      "overall_rank": 22
+    },
+    {
+      "id": "R68",
+      "title": "《大直橋下清晨觀划舟四首》",
+      "type": 5,
+      "form_label": "五言律詩",
+      "is_winner": false,
+      "is_champion": false,
+      "origin": "v2.0 高分嚴選專題（第 64–73 輪）",
+      "preface": "清晨步大直橋下河岸，見輕舟無聲破霧，對照橋上奔流車陣，動靜殊途。賦五律四首。",
+      "poems": [
+        {
+          "subtitle": "其一・晨霧",
+          "rhyme": "上平一東",
+          "lines": [
+            "曙色開河岸",
+            "長橋聳霧中",
+            "斜弦連白日",
+            "細浪捲清風",
+            "水闊群山靜",
+            "堤寒宿鳥空",
+            "忽看微影動",
+            "一葉破煙東"
+          ]
+        },
+        {
+          "subtitle": "其二・雙槳",
+          "rhyme": "下平一先",
+          "lines": [
+            "狹艇輕如箭",
+            "飛舟破霧前",
+            "無聲分浪直",
+            "斜影逐波圓",
+            "臂健凝晨力",
+            "心澄靜世緣",
+            "豈誇川上速",
+            "只愛水連天"
+          ]
+        },
+        {
+          "subtitle": "其三・橋上車",
+          "rhyme": "下平八庚",
+          "lines": [
+            "日出車聲沸",
+            "長龍逐曉行",
+            "千輪爭寸隙",
+            "一艇守孤清",
+            "動靜分高下",
+            "塵心各自輕",
+            "俯看川裡客",
+            "緩緩破雲晴"
+          ]
+        },
+        {
+          "subtitle": "其四・收舟",
+          "rhyme": "下平七陽",
+          "lines": [
+            "日高收短艇",
+            "岸草帶微涼",
+            "汗氣蒸晨露",
+            "衣痕映水光",
+            "歸途仍入市",
+            "餘韻滿襟長",
+            "再待風波靜",
+            "還看白鷺翔"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 25.0,
+        "craft": 23.5,
+        "depth": 18.4,
+        "structure": 13.6,
+        "vision": 13.5,
+        "base": 94.0,
+        "prosaic_penalty": 0.0,
+        "rare_penalty": 0.0,
+        "ai_penalty": 1.3,
+        "total_penalty": 1.3,
+        "net": 92.7
+      },
+      "strengths": "大直橋下清晨划舟與橋上車陣動靜對比俐落：「千輪爭寸隙，一艇守孤清」「動靜分高下，塵心各自輕」，零僻字且意象鮮活。",
+      "weaknesses": "其四收舟轉折稍平（AI 微扣 1.3）。",
+      "elimination_reason": "92.7 分高水準五律，現代河岸動靜兼得，唯未能突破 94.0+ 演化六強高牆。",
+      "status": "eliminated",
+      "rank": null,
+      "eliminated_round": 68,
+      "overall_rank": 23
     },
     {
       "id": "R11",
@@ -11190,7 +13124,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 16
+      "overall_rank": 24
     },
     {
       "id": "R24",
@@ -11278,7 +13212,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 17
+      "overall_rank": 25
     },
     {
       "id": "W28-2",
@@ -11354,7 +13288,7 @@ window.POETRY_DATA = {
       "winner_rank": 5,
       "rank": null,
       "eliminated_round": null,
-      "overall_rank": 18
+      "overall_rank": 26
     },
     {
       "id": "R53",
@@ -11442,7 +13376,95 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 19
+      "overall_rank": 27
+    },
+    {
+      "id": "R66",
+      "title": "《北投圖書館木廊聽雨四首》",
+      "type": 5,
+      "form_label": "五言律詩",
+      "is_winner": false,
+      "is_champion": false,
+      "origin": "v2.0 高分嚴選專題（第 64–73 輪）",
+      "preface": "冬雨訪北投林間木造書閣，坐對荷池聽雨，與滿座素面同讀至暮。作五律四首。",
+      "poems": [
+        {
+          "subtitle": "其一・木屋",
+          "rhyme": "上平十三元",
+          "lines": [
+            "翠蔭藏書閣",
+            "清溪過木門",
+            "長廊延樹影",
+            "細雨濕窗痕",
+            "霧氣隨風淡",
+            "松香入座溫",
+            "不須尋遠谷",
+            "此地即山村"
+          ]
+        },
+        {
+          "subtitle": "其二・荷池",
+          "rhyme": "下平一先",
+          "lines": [
+            "憑欄臨曲沼",
+            "水氣接雲煙",
+            "點滴敲殘蓋",
+            "微瀾散細圓",
+            "游魚潛石底",
+            "孤鳥立枝邊",
+            "偶自停書卷",
+            "清光落眼前"
+          ]
+        },
+        {
+          "subtitle": "其三・同讀",
+          "rhyme": "上平四支",
+          "lines": [
+            "滿座皆生面",
+            "同聞急雨絲",
+            "翻書聲極細",
+            "低首意偏遲",
+            "各有心中事",
+            "都歸紙上詩",
+            "喧城雖咫尺",
+            "片刻得相宜"
+          ]
+        },
+        {
+          "subtitle": "其四・暮歸",
+          "rhyme": "下平二蕭",
+          "lines": [
+            "雨止燈初上",
+            "穿林濕氣消",
+            "泉煙浮石徑",
+            "山月出松條",
+            "掩卷歸途靜",
+            "回眸木閣遙",
+            "微光猶在目",
+            "清韻伴寒宵"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 25.0,
+        "craft": 23.4,
+        "depth": 18.4,
+        "structure": 13.6,
+        "vision": 13.2,
+        "base": 93.6,
+        "prosaic_penalty": 0.0,
+        "rare_penalty": 0.0,
+        "ai_penalty": 1.4,
+        "total_penalty": 1.4,
+        "net": 92.2
+      },
+      "strengths": "北投木造書閣聽雨清雅靜謐：「滿座皆生面，同聞急雨絲」「各有心中事，都歸紙上詩」，全篇零僻字、零白話。",
+      "weaknesses": "四首整體偏靜觀幽微，戲劇張力較柔（AI 微扣 1.4）。",
+      "elimination_reason": "清淨雅潔的 92+ 佳作（淨分 92.2），因 94+ 前六門檻極高而於當輪淘汰。",
+      "status": "eliminated",
+      "rank": null,
+      "eliminated_round": 66,
+      "overall_rank": 28
     },
     {
       "id": "R63",
@@ -11530,7 +13552,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 20
+      "overall_rank": 29
     },
     {
       "id": "R10",
@@ -11618,7 +13640,95 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 21
+      "overall_rank": 30
+    },
+    {
+      "id": "R64",
+      "title": "《景美夜市雨夜尋舊麵攤四首》",
+      "type": 5,
+      "form_label": "五言律詩",
+      "is_winner": false,
+      "is_champion": false,
+      "origin": "v2.0 高分嚴選專題（第 64–73 輪）",
+      "preface": "冬雨重過景美舊巷，尋求學時常坐之宵夜麵攤，招牌已易而雨氣如昔。賦五律四首。",
+      "poems": [
+        {
+          "subtitle": "其一・舊巷",
+          "rhyme": "上平十一真",
+          "lines": [
+            "細雨尋深巷",
+            "微燈認舊鄰",
+            "招牌移別處",
+            "煙火換新人",
+            "此去經三載",
+            "孤懷對十春",
+            "簷前猶滴水",
+            "不改昔時塵"
+          ]
+        },
+        {
+          "subtitle": "其二・熱氣",
+          "rhyme": "下平七陽",
+          "lines": [
+            "小肆猶存舊",
+            "清湯拂面香",
+            "銀絲沉素碗",
+            "白霧繞昏廊",
+            "客坐肩相近",
+            "寒消語漸長",
+            "一匙溫肺腑",
+            "窗外雨茫茫"
+          ]
+        },
+        {
+          "subtitle": "其三・故人",
+          "rhyme": "下平八庚",
+          "lines": [
+            "昔共寒宵坐",
+            "燈前論世情",
+            "一盤分冷暖",
+            "四座任陰晴",
+            "散後音書少",
+            "歸來歲月輕",
+            "隔街聞驟雨",
+            "獨影對微明"
+          ]
+        },
+        {
+          "subtitle": "其四・歸途",
+          "rhyme": "下平十一尤",
+          "lines": [
+            "舉傘離喧市",
+            "長堤細霧浮",
+            "車光搖濕道",
+            "樹影落孤樓",
+            "舊味存唇齒",
+            "前塵不可留",
+            "回看燈火處",
+            "一水向西流"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 25.0,
+        "craft": 23.2,
+        "depth": 18.2,
+        "structure": 13.6,
+        "vision": 13.0,
+        "base": 93.0,
+        "prosaic_penalty": 0.0,
+        "rare_penalty": 0.0,
+        "ai_penalty": 1.4,
+        "total_penalty": 1.4,
+        "net": 91.6
+      },
+      "strengths": "「招牌移別處，煙火換新人」「一盤分冷暖，四座任陰晴」「舊味存唇齒，前塵不可留」凝練溫厚、零生僻字且毫無白話散文氣。",
+      "weaknesses": "重訪舊巷麵攤題材略近經典懷舊情緒（AI 微扣 1.4）。",
+      "elimination_reason": "達 90+ 優質五律水準（淨分 91.6），但在 93.9+ 頂尖六強池中仍依客觀門檻淘汰。",
+      "status": "eliminated",
+      "rank": null,
+      "eliminated_round": 64,
+      "overall_rank": 31
     },
     {
       "id": "R28",
@@ -11706,7 +13816,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 22
+      "overall_rank": 32
     },
     {
       "id": "R58",
@@ -11794,7 +13904,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 23
+      "overall_rank": 33
     },
     {
       "id": "R60",
@@ -11882,7 +13992,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 24
+      "overall_rank": 34
     },
     {
       "id": "R52",
@@ -11970,7 +14080,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 25
+      "overall_rank": 35
     },
     {
       "id": "R51",
@@ -12058,7 +14168,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 26
+      "overall_rank": 36
     },
     {
       "id": "R8",
@@ -12146,7 +14256,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 27
+      "overall_rank": 37
     },
     {
       "id": "R31",
@@ -12234,7 +14344,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 28
+      "overall_rank": 38
     },
     {
       "id": "R16",
@@ -12322,7 +14432,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 29
+      "overall_rank": 39
     },
     {
       "id": "W28-4",
@@ -12398,7 +14508,7 @@ window.POETRY_DATA = {
       "winner_rank": 6,
       "rank": null,
       "eliminated_round": null,
-      "overall_rank": 30
+      "overall_rank": 40
     },
     {
       "id": "R21",
@@ -12486,7 +14596,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 31
+      "overall_rank": 41
     },
     {
       "id": "R29",
@@ -12574,7 +14684,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 32
+      "overall_rank": 42
     },
     {
       "id": "R33",
@@ -12662,7 +14772,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 33
+      "overall_rank": 43
     },
     {
       "id": "R9",
@@ -12750,7 +14860,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 34
+      "overall_rank": 44
     },
     {
       "id": "R35",
@@ -12838,7 +14948,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 35
+      "overall_rank": 45
     },
     {
       "id": "W28-3",
@@ -12914,7 +15024,7 @@ window.POETRY_DATA = {
       "winner_rank": 7,
       "rank": null,
       "eliminated_round": null,
-      "overall_rank": 36
+      "overall_rank": 46
     },
     {
       "id": "R25",
@@ -13002,7 +15112,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 37
+      "overall_rank": 47
     },
     {
       "id": "R22",
@@ -13090,7 +15200,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 38
+      "overall_rank": 48
     },
     {
       "id": "W27-2",
@@ -13182,7 +15292,7 @@ window.POETRY_DATA = {
       "winner_rank": 8,
       "rank": null,
       "eliminated_round": null,
-      "overall_rank": 39
+      "overall_rank": 49
     },
     {
       "id": "R7",
@@ -13270,7 +15380,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 40
+      "overall_rank": 50
     },
     {
       "id": "W27-3",
@@ -13362,7 +15472,7 @@ window.POETRY_DATA = {
       "winner_rank": 9,
       "rank": null,
       "eliminated_round": null,
-      "overall_rank": 41
+      "overall_rank": 51
     },
     {
       "id": "R54",
@@ -13450,7 +15560,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 42
+      "overall_rank": 52
     },
     {
       "id": "W27-4",
@@ -13542,7 +15652,7 @@ window.POETRY_DATA = {
       "winner_rank": 10,
       "rank": null,
       "eliminated_round": null,
-      "overall_rank": 43
+      "overall_rank": 53
     },
     {
       "id": "R30",
@@ -13630,7 +15740,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 44
+      "overall_rank": 54
     },
     {
       "id": "W26-2",
@@ -13706,7 +15816,7 @@ window.POETRY_DATA = {
       "winner_rank": 11,
       "rank": null,
       "eliminated_round": null,
-      "overall_rank": 45
+      "overall_rank": 55
     },
     {
       "id": "R2",
@@ -13794,7 +15904,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 46
+      "overall_rank": 56
     },
     {
       "id": "R23",
@@ -13882,7 +15992,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 47
+      "overall_rank": 57
     },
     {
       "id": "R34",
@@ -13970,7 +16080,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 48
+      "overall_rank": 58
     },
     {
       "id": "R26",
@@ -14058,7 +16168,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 49
+      "overall_rank": 59
     },
     {
       "id": "R20",
@@ -14146,7 +16256,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 50
+      "overall_rank": 60
     },
     {
       "id": "R6",
@@ -14234,7 +16344,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 51
+      "overall_rank": 61
     },
     {
       "id": "R4",
@@ -14322,7 +16432,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 52
+      "overall_rank": 62
     },
     {
       "id": "R43",
@@ -14410,7 +16520,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 53
+      "overall_rank": 63
     },
     {
       "id": "R18",
@@ -14498,7 +16608,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 54
+      "overall_rank": 64
     },
     {
       "id": "R1",
@@ -14586,7 +16696,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 55
+      "overall_rank": 65
     },
     {
       "id": "原#2",
@@ -14674,7 +16784,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 56
+      "overall_rank": 66
     },
     {
       "id": "W26-3",
@@ -14750,7 +16860,7 @@ window.POETRY_DATA = {
       "winner_rank": 12,
       "rank": null,
       "eliminated_round": null,
-      "overall_rank": 57
+      "overall_rank": 67
     },
     {
       "id": "R5",
@@ -14838,7 +16948,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 58
+      "overall_rank": 68
     },
     {
       "id": "R37",
@@ -14926,7 +17036,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 59
+      "overall_rank": 69
     },
     {
       "id": "R3",
@@ -15014,7 +17124,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 60
+      "overall_rank": 70
     },
     {
       "id": "R14",
@@ -15102,7 +17212,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 61
+      "overall_rank": 71
     },
     {
       "id": "R27",
@@ -15190,7 +17300,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 62
+      "overall_rank": 72
     },
     {
       "id": "R32",
@@ -15278,7 +17388,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 63
+      "overall_rank": 73
     },
     {
       "id": "R49",
@@ -15366,7 +17476,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 64
+      "overall_rank": 74
     },
     {
       "id": "R42",
@@ -15454,7 +17564,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 65
+      "overall_rank": 75
     },
     {
       "id": "R40",
@@ -15542,7 +17652,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 66
+      "overall_rank": 76
     },
     {
       "id": "R47",
@@ -15630,7 +17740,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 67
+      "overall_rank": 77
     },
     {
       "id": "R50",
@@ -15718,7 +17828,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 68
+      "overall_rank": 78
     },
     {
       "id": "R39",
@@ -15806,7 +17916,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 69
+      "overall_rank": 79
     },
     {
       "id": "R36",
@@ -15894,7 +18004,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 70
+      "overall_rank": 80
     },
     {
       "id": "R45",
@@ -15982,7 +18092,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 71
+      "overall_rank": 81
     },
     {
       "id": "R38",
@@ -16070,7 +18180,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 72
+      "overall_rank": 82
     },
     {
       "id": "R44",
@@ -16158,7 +18268,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 73
+      "overall_rank": 83
     },
     {
       "id": "R46",
@@ -16246,7 +18356,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 74
+      "overall_rank": 84
     },
     {
       "id": "R48",
@@ -16334,7 +18444,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 75
+      "overall_rank": 85
     },
     {
       "id": "R41",
@@ -16422,7 +18532,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 76
+      "overall_rank": 86
     },
     {
       "id": "原#1",
@@ -16510,7 +18620,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 77
+      "overall_rank": 87
     },
     {
       "id": "原#4",
@@ -16598,7 +18708,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 78
+      "overall_rank": 88
     },
     {
       "id": "原#5",
@@ -16686,7 +18796,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "五言律詩",
-      "overall_rank": 79
+      "overall_rank": 89
     },
     {
       "id": "原#3",
@@ -16774,7 +18884,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 80
+      "overall_rank": 90
     },
     {
       "id": "原#6",
@@ -16862,7 +18972,7 @@ window.POETRY_DATA = {
       "is_winner": false,
       "is_champion": false,
       "form_label": "七言律詩",
-      "overall_rank": 81
+      "overall_rank": 91
     }
   ]
 };

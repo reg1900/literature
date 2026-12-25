@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>古典詩組詩 63 輪演化與歷屆得獎總榜（v2.0）</title>
+  <title>古典詩組詩 73 輪演化與歷屆得獎總榜（v2.0）</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@500;600;700;900&display=swap" rel="stylesheet" />
@@ -558,7 +558,7 @@
     <section class="section-card">
       <div class="section-head">
         <div>
-          <h2 class="serif" id="chart-title">演化趨勢圖（初始 → 第 63 輪）</h2>
+          <h2 class="serif" id="chart-title">演化趨勢圖（初始 → 第 73 輪）</h2>
           <div style="font-size:12.5px;color:var(--ink-mute);margin-top:2px;">滑鼠移至各輪節點可檢視該輪新增與淘汰作品詳情</div>
         </div>
         <div class="legend">
@@ -576,8 +576,8 @@
     <nav class="tabs" role="tablist">
       <button class="tab-btn active" data-tab="top6">🏆 總排名榜（含歷屆得獎）</button>
       <button class="tab-btn" data-tab="winners" id="tab-winners">🏅 歷屆得獎作品 (12)</button>
-      <button class="tab-btn" data-tab="elims" id="tab-elims">📉 63 輪淘汰全紀錄 (63)</button>
-      <button class="tab-btn" data-tab="archive" id="tab-archive">📚 全 81 組詩集總檔案庫 (324 首)</button>
+      <button class="tab-btn" data-tab="elims" id="tab-elims">📉 73 輪淘汰全紀錄 (73)</button>
+      <button class="tab-btn" data-tab="archive" id="tab-archive">📚 全 91 組詩集總檔案庫 (364 首)</button>
       <button class="tab-btn" data-tab="rubric">📜 客觀評審標準與扣分尺規</button>
     </nav>
 
@@ -585,11 +585,11 @@
       <div class="toolbar">
         <input class="search-input" id="overall-search" placeholder="在總排名中搜尋篇名、作者、編號或詩句（如：辛芳薇、鄒丹娜、北城登樓、空校）..." />
         <button class="chip active" data-ofilter="top10">綜合前十強 (10)</button>
-        <button class="chip" data-ofilter="all">全部總排名 (81)</button>
+        <button class="chip" data-ofilter="all">全部總排名 (91)</button>
         <button class="chip" data-ofilter="evolved6">演化存活前六 (6)</button>
         <button class="chip" data-ofilter="champions">歷屆冠軍首獎 (3)</button>
         <button class="chip" data-ofilter="winners">全部歷屆得獎 (12)</button>
-        <button class="chip" data-ofilter="reg">只看律詩 (73)</button>
+        <button class="chip" data-ofilter="reg">只看律詩 (83)</button>
       </div>
       <div class="cards-grid" id="top6-grid"></div>
     </section>
@@ -609,9 +609,9 @@
     <section class="panel" id="panel-elims">
       <div class="toolbar">
         <input class="search-input" id="elim-search" placeholder="搜尋篇名、編號或淘汰理由（如：出韻、AI 味、六連仄、懷舊）..." />
-        <button class="chip active" data-efilter="all" id="ef-all">全部 (63)</button>
+        <button class="chip active" data-efilter="all" id="ef-all">全部 (73)</button>
         <button class="chip" data-efilter="orig">初始六組淘汰 (6)</button>
-        <button class="chip" data-efilter="gen" id="ef-gen">自寫精英淘汰 (57)</button>
+        <button class="chip" data-efilter="gen" id="ef-gen">自寫精英淘汰 (67)</button>
       </div>
       <div class="table-wrap">
         <table>
@@ -635,11 +635,11 @@
 
     <section class="panel" id="panel-archive">
       <div class="toolbar">
-        <input class="search-input" id="arch-search" placeholder="全文檢索 324 首詩句、作者、篇名、韻部或關鍵字（如：辛芳薇、北城登樓、空校、北門郵局、修傘）..." />
-        <button class="chip active" data-afilter="all">全部 (81)</button>
+        <input class="search-input" id="arch-search" placeholder="全文檢索 364 首詩句、作者、篇名、韻部或關鍵字（如：辛芳薇、蓄水池、剝皮寮、空校、末班車）..." />
+        <button class="chip active" data-afilter="all">全部 (91)</button>
         <button class="chip" data-afilter="winner">歷屆得獎 (12)</button>
         <button class="chip" data-afilter="surviving">演化前六 (6)</button>
-        <button class="chip" data-afilter="eliminated">已淘汰 (63)</button>
+        <button class="chip" data-afilter="eliminated">已淘汰 (73)</button>
         <button class="chip" data-afilter="7律">七言律詩</button>
         <button class="chip" data-afilter="5律">五言律詩</button>
         <button class="chip" data-afilter="7絕">七言絕句</button>
@@ -677,7 +677,7 @@
           <ul>
             <li><strong>模板複製型（-8 ~ -12）</strong>：反覆「最是／唯有」尾聯、跨首撞句、單韻死磕。</li>
             <li><strong>高階文藝型（-3 ~ -8.5）</strong>：高頻憂鬱安全牌堆疊、四首標準昇華或對稱微問結尾。</li>
-            <li><strong>反分數通膨紀律</strong>：所有 81 組（含 12 組歷屆真實得獎作）站在同一天平盲評，真人巔峰首獎達 95.4–95.8，演化頂尖佳作落在 93.9–94.5 分區間，絕不虛胖通膨。</li>
+            <li><strong>反分數通膨紀律</strong>：所有 91 組（含 12 組歷屆真實得獎作）站在同一天平盲評，真人巔峰首獎達 95.4–95.8，演化頂尖佳作落在 94.1–94.5 分區間，絕不虛胖通膨。</li>
           </ul>
         </div>
       </div>
@@ -708,7 +708,7 @@
       <div class="kpi">
         <div class="kpi-label">總收錄作品規模</div>
         <div class="kpi-val">${D.meta.grand_total_sets || allUnified.length} 組</div>
-        <div class="kpi-sub">63 輪演化 69 組 ＋ 歷屆得獎 12 組（共 ${D.meta.grand_total_poems || allUnified.length * 4} 首）</div>
+        <div class="kpi-sub">73 輪演化 79 組 ＋ 歷屆得獎 12 組（共 ${D.meta.grand_total_poems || allUnified.length * 4} 首）</div>
       </div>
       <div class="kpi">
         <div class="kpi-label">演化六組池平均淨分</div>
@@ -721,7 +721,7 @@
         <div class="kpi-sub">v2.0 淨分 ${overallTop.scores.net.toFixed(1)}（${overallTop.edition || overallTop.id}・${overallTop.award || ""}）</div>
       </div>
       <div class="kpi" style="cursor:pointer" onclick="openModal('${evoChamp.id}')">
-        <div class="kpi-label">63 輪演化總冠軍（總榜第 ${evoChamp.overall_rank} 名）</div>
+        <div class="kpi-label">73 輪演化總冠軍（總榜第 ${evoChamp.overall_rank} 名）</div>
         <div class="kpi-val jade serif" style="font-size:16.5px">${evoChamp.id} ${evoChamp.title}</div>
         <div class="kpi-sub">淨分 ${evoChamp.scores.net.toFixed(1)}（基礎 ${evoChamp.scores.base.toFixed(1)} / 扣 -${evoChamp.scores.total_penalty.toFixed(1)}）</div>
       </div>

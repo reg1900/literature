@@ -1,11 +1,11 @@
 window.POETRY_DATA = {
   "meta": {
-    "title": "古典律詩組詩 50 輪客觀重評檔案（v2.0 嚴格詩質尺規）",
-    "subtitle": "反通膨・反淺白散文化・反生僻字炫學｜以資深中文教授標準統一重評全部 56 組（224 首）律詩",
-    "completed_rounds": 50,
-    "total_sets": 56,
-    "total_poems": 224,
-    "updated_at": "2026-12-25（v2.0 客觀重校版）"
+    "title": "古典律詩組詩 63 輪演化與客觀評審檔案（v2.0 嚴格詩質尺規）",
+    "subtitle": "反通膨・反淺白散文化・反生僻字炫學｜共收錄 69 組（276 首）律詩，新增第 51–63 輪（52 首）高詩質零僻字專題並統一盲評淘汰",
+    "completed_rounds": 63,
+    "total_sets": 69,
+    "total_poems": 276,
+    "updated_at": "2026-12-25（第 63 輪・v2.0 嚴格尺規版）"
   },
   "timeline": [
     {
@@ -870,6 +870,227 @@ window.POETRY_DATA = {
       "eliminated_id": "R50",
       "eliminated_title": "《歲暮寫家書四首》",
       "eliminated_net": 79.3
+    },
+    {
+      "round": 51,
+      "label": "R51",
+      "avg_net": 93.63,
+      "avg_ai": 0.93,
+      "avg_pen": 1.6,
+      "top1_net": 94.2,
+      "top1_id": "R12",
+      "top1_title": "《臺大醫院舊館紅磚長廊陪病四首》",
+      "cutline_net": 92.5,
+      "added_id": "R51",
+      "added_title": "《圓山舊鐵橋夜聽列車四首》",
+      "added_net": 90.8,
+      "eliminated_id": "R51",
+      "eliminated_title": "《圓山舊鐵橋夜聽列車四首》",
+      "eliminated_net": 90.8
+    },
+    {
+      "round": 52,
+      "label": "R52",
+      "avg_net": 93.63,
+      "avg_ai": 0.93,
+      "avg_pen": 1.6,
+      "top1_net": 94.2,
+      "top1_id": "R12",
+      "top1_title": "《臺大醫院舊館紅磚長廊陪病四首》",
+      "cutline_net": 92.5,
+      "added_id": "R52",
+      "added_title": "《牯嶺舊肆尋殘卷四首》",
+      "added_net": 91.2,
+      "eliminated_id": "R52",
+      "eliminated_title": "《牯嶺舊肆尋殘卷四首》",
+      "eliminated_net": 91.2
+    },
+    {
+      "round": 53,
+      "label": "R53",
+      "avg_net": 93.63,
+      "avg_ai": 0.93,
+      "avg_pen": 1.6,
+      "top1_net": 94.2,
+      "top1_id": "R12",
+      "top1_title": "《臺大醫院舊館紅磚長廊陪病四首》",
+      "cutline_net": 92.5,
+      "added_id": "R53",
+      "added_title": "《松山機場看起降四首》",
+      "added_net": 92.4,
+      "eliminated_id": "R53",
+      "eliminated_title": "《松山機場看起降四首》",
+      "eliminated_net": 92.4
+    },
+    {
+      "round": 54,
+      "label": "R54",
+      "avg_net": 93.63,
+      "avg_ai": 0.93,
+      "avg_pen": 1.6,
+      "top1_net": 94.2,
+      "top1_id": "R12",
+      "top1_title": "《臺大醫院舊館紅磚長廊陪病四首》",
+      "cutline_net": 92.5,
+      "added_id": "R54",
+      "added_title": "《龍山寺冬雨晨課四首》",
+      "added_net": 88.9,
+      "eliminated_id": "R54",
+      "eliminated_title": "《龍山寺冬雨晨課四首》",
+      "eliminated_net": 88.9
+    },
+    {
+      "round": 55,
+      "label": "R55",
+      "avg_net": 93.85,
+      "avg_ai": 0.93,
+      "avg_pen": 1.55,
+      "top1_net": 94.2,
+      "top1_id": "R12",
+      "top1_title": "《臺大醫院舊館紅磚長廊陪病四首》",
+      "cutline_net": 93.4,
+      "added_id": "R55",
+      "added_title": "《大稻埕茶行焙茶四首》",
+      "added_net": 93.8,
+      "eliminated_id": "R11",
+      "eliminated_title": "《建國高架橋下週末花市四首》",
+      "eliminated_net": 92.5
+    },
+    {
+      "round": 56,
+      "label": "R56",
+      "avg_net": 93.87,
+      "avg_ai": 0.93,
+      "avg_pen": 1.55,
+      "top1_net": 94.2,
+      "top1_id": "R12",
+      "top1_title": "《臺大醫院舊館紅磚長廊陪病四首》",
+      "cutline_net": 93.5,
+      "added_id": "R56",
+      "added_title": "《高樓夜雨看算屏四首》",
+      "added_net": 93.5,
+      "eliminated_id": "R17",
+      "eliminated_title": "《溫州街桂巷夜訪舊書肆四首》",
+      "eliminated_net": 93.4
+    },
+    {
+      "round": 57,
+      "label": "R57",
+      "avg_net": 93.97,
+      "avg_ai": 0.92,
+      "avg_pen": 1.53,
+      "top1_net": 94.2,
+      "top1_id": "R12",
+      "top1_title": "《臺大醫院舊館紅磚長廊陪病四首》",
+      "cutline_net": 93.8,
+      "added_id": "R57",
+      "added_title": "《北門郵局冬日寄遠四首》",
+      "added_net": 94.1,
+      "eliminated_id": "R56",
+      "eliminated_title": "《高樓夜雨看算屏四首》",
+      "eliminated_net": 93.5
+    },
+    {
+      "round": 58,
+      "label": "R58",
+      "avg_net": 93.97,
+      "avg_ai": 0.92,
+      "avg_pen": 1.53,
+      "top1_net": 94.2,
+      "top1_id": "R12",
+      "top1_title": "《臺大醫院舊館紅磚長廊陪病四首》",
+      "cutline_net": 93.8,
+      "added_id": "R58",
+      "added_title": "《基隆河口冬霧看潮四首》",
+      "added_net": 91.4,
+      "eliminated_id": "R58",
+      "eliminated_title": "《基隆河口冬霧看潮四首》",
+      "eliminated_net": 91.4
+    },
+    {
+      "round": 59,
+      "label": "R59",
+      "avg_net": 93.97,
+      "avg_ai": 0.92,
+      "avg_pen": 1.53,
+      "top1_net": 94.2,
+      "top1_id": "R12",
+      "top1_title": "《臺大醫院舊館紅磚長廊陪病四首》",
+      "cutline_net": 93.8,
+      "added_id": "R59",
+      "added_title": "《重慶南路舊書街改肆四首》",
+      "added_net": 93.4,
+      "eliminated_id": "R59",
+      "eliminated_title": "《重慶南路舊書街改肆四首》",
+      "eliminated_net": 93.4
+    },
+    {
+      "round": 60,
+      "label": "R60",
+      "avg_net": 93.97,
+      "avg_ai": 0.92,
+      "avg_pen": 1.53,
+      "top1_net": 94.2,
+      "top1_id": "R12",
+      "top1_title": "《臺大醫院舊館紅磚長廊陪病四首》",
+      "cutline_net": 93.8,
+      "added_id": "R60",
+      "added_title": "《秋夜獨坐高架橋畔四首》",
+      "added_net": 91.4,
+      "eliminated_id": "R60",
+      "eliminated_title": "《秋夜獨坐高架橋畔四首》",
+      "eliminated_net": 91.4
+    },
+    {
+      "round": 61,
+      "label": "R61",
+      "avg_net": 94.0,
+      "avg_ai": 0.95,
+      "avg_pen": 1.53,
+      "top1_net": 94.2,
+      "top1_id": "R12",
+      "top1_title": "《臺大醫院舊館紅磚長廊陪病四首》",
+      "cutline_net": 93.8,
+      "added_id": "R61",
+      "added_title": "《艋舺青石巷遇修傘老翁四首》",
+      "added_net": 94.0,
+      "eliminated_id": "R55",
+      "eliminated_title": "《大稻埕茶行焙茶四首》",
+      "eliminated_net": 93.8
+    },
+    {
+      "round": 62,
+      "label": "R62",
+      "avg_net": 94.12,
+      "avg_ai": 0.93,
+      "avg_pen": 1.52,
+      "top1_net": 94.5,
+      "top1_id": "R62",
+      "top1_title": "《冬日過空校聽風四首》",
+      "cutline_net": 93.9,
+      "added_id": "R62",
+      "added_title": "《冬日過空校聽風四首》",
+      "added_net": 94.5,
+      "eliminated_id": "R15",
+      "eliminated_title": "《西門町老戲院雨夜散場四首》",
+      "eliminated_net": 93.8
+    },
+    {
+      "round": 63,
+      "label": "R63",
+      "avg_net": 94.12,
+      "avg_ai": 0.93,
+      "avg_pen": 1.52,
+      "top1_net": 94.5,
+      "top1_id": "R62",
+      "top1_title": "《冬日過空校聽風四首》",
+      "cutline_net": 93.9,
+      "added_id": "R63",
+      "added_title": "《歲暮登觀音山望臺北盆地四首》",
+      "added_net": 92.0,
+      "eliminated_id": "R63",
+      "eliminated_title": "《歲暮登觀音山望臺北盆地四首》",
+      "eliminated_net": 92.0
     }
   ],
   "eliminations": [
@@ -1772,9 +1993,327 @@ window.POETRY_DATA = {
       "eliminated_ai": 1.2,
       "eliminated_net": 79.3,
       "reason": "原本受分數通膨與白話偏誤虛高至 98.0；依客觀教授尺規因淺露直白、缺詩家語留白（扣 4.5 分）實評 79.3 分！"
+    },
+    {
+      "round": 51,
+      "round_code": "R51",
+      "added_id": "R51",
+      "added_title": "《圓山舊鐵橋夜聽列車四首》",
+      "added_type": 7,
+      "added_net": 90.8,
+      "eliminated_id": "R51",
+      "eliminated_title": "《圓山舊鐵橋夜聽列車四首》",
+      "eliminated_type": 7,
+      "eliminated_origin": "v2.0 高詩質零僻字專題",
+      "eliminated_base": 92.3,
+      "eliminated_prosaic": 0.0,
+      "eliminated_rare": 0.0,
+      "eliminated_ai": 1.5,
+      "eliminated_net": 90.8,
+      "reason": "格律精純且零生僻字（淨分 90.8），惟意境偏穩重傳統，未能突破 92.5 前六門檻。"
+    },
+    {
+      "round": 52,
+      "round_code": "R52",
+      "added_id": "R52",
+      "added_title": "《牯嶺舊肆尋殘卷四首》",
+      "added_type": 5,
+      "added_net": 91.2,
+      "eliminated_id": "R52",
+      "eliminated_title": "《牯嶺舊肆尋殘卷四首》",
+      "eliminated_type": 5,
+      "eliminated_origin": "v2.0 高詩質零僻字專題",
+      "eliminated_base": 92.8,
+      "eliminated_prosaic": 0.0,
+      "eliminated_rare": 0.0,
+      "eliminated_ai": 1.6,
+      "eliminated_net": 91.2,
+      "reason": "五律字句精潔（淨分 91.2），唯與既有舊書肆名篇題材相近，未能取代現有前六。"
+    },
+    {
+      "round": 53,
+      "round_code": "R53",
+      "added_id": "R53",
+      "added_title": "《松山機場看起降四首》",
+      "added_type": 7,
+      "added_net": 92.4,
+      "eliminated_id": "R53",
+      "eliminated_title": "《松山機場看起降四首》",
+      "eliminated_type": 7,
+      "eliminated_origin": "v2.0 高詩質零僻字專題",
+      "eliminated_base": 94.2,
+      "eliminated_prosaic": 0.4,
+      "eliminated_rare": 0.0,
+      "eliminated_ai": 1.4,
+      "eliminated_net": 92.4,
+      "reason": "都市空間張力極佳（淨分 92.4），僅以 0.1 分之微差惜敗於當時第 6 名 R11（92.5）。"
+    },
+    {
+      "round": 54,
+      "round_code": "R54",
+      "added_id": "R54",
+      "added_title": "《龍山寺冬雨晨課四首》",
+      "added_type": 5,
+      "added_net": 88.9,
+      "eliminated_id": "R54",
+      "eliminated_title": "《龍山寺冬雨晨課四首》",
+      "eliminated_type": 5,
+      "eliminated_origin": "v2.0 高詩質零僻字專題",
+      "eliminated_base": 91.2,
+      "eliminated_prosaic": 0.5,
+      "eliminated_rare": 0.0,
+      "eliminated_ai": 1.8,
+      "eliminated_net": 88.9,
+      "reason": "清靜合律（淨分 88.9），但題材新意與語詞張力較平，當輪淘汰。"
+    },
+    {
+      "round": 55,
+      "round_code": "R55",
+      "added_id": "R55",
+      "added_title": "《大稻埕茶行焙茶四首》",
+      "added_type": 7,
+      "added_net": 93.8,
+      "eliminated_id": "R11",
+      "eliminated_title": "《建國高架橋下週末花市四首》",
+      "eliminated_type": 7,
+      "eliminated_origin": "第二階段 (R11-R20)",
+      "eliminated_base": 94.0,
+      "eliminated_prosaic": 0.0,
+      "eliminated_rare": 0.5,
+      "eliminated_ai": 1.0,
+      "eliminated_net": 92.5,
+      "reason": "兼得詩家語凝練與生活機趣（淨分 92.5），穩居前五十輪前六，第 55 輪遭零僻字高詩質新作 R55（93.8）汰換。"
+    },
+    {
+      "round": 56,
+      "round_code": "R56",
+      "added_id": "R56",
+      "added_title": "《高樓夜雨看算屏四首》",
+      "added_type": 5,
+      "added_net": 93.5,
+      "eliminated_id": "R17",
+      "eliminated_title": "《溫州街桂巷夜訪舊書肆四首》",
+      "eliminated_type": 7,
+      "eliminated_origin": "第二階段 (R11-R20)",
+      "eliminated_base": 94.6,
+      "eliminated_prosaic": 0.0,
+      "eliminated_rare": 0.0,
+      "eliminated_ai": 1.2,
+      "eliminated_net": 93.4,
+      "reason": "零生僻字且書卷氣與現實對比鋒利（淨分 93.4），穩守至第 56 輪方以 0.1 分微差惜敗於 R56（93.5）。"
+    },
+    {
+      "round": 57,
+      "round_code": "R57",
+      "added_id": "R57",
+      "added_title": "《北門郵局冬日寄遠四首》",
+      "added_type": 7,
+      "added_net": 94.1,
+      "eliminated_id": "R56",
+      "eliminated_title": "《高樓夜雨看算屏四首》",
+      "eliminated_type": 5,
+      "eliminated_origin": "v2.0 高詩質零僻字專題",
+      "eliminated_base": 94.7,
+      "eliminated_prosaic": 0.0,
+      "eliminated_rare": 0.0,
+      "eliminated_ai": 1.2,
+      "eliminated_net": 93.5,
+      "reason": "當代 AI 議題零白話化佳作（淨分 93.5），一度挺進前六強，後在 93.8+ 終局對決中讓位。"
+    },
+    {
+      "round": 58,
+      "round_code": "R58",
+      "added_id": "R58",
+      "added_title": "《基隆河口冬霧看潮四首》",
+      "added_type": 5,
+      "added_net": 91.4,
+      "eliminated_id": "R58",
+      "eliminated_title": "《基隆河口冬霧看潮四首》",
+      "eliminated_type": 5,
+      "eliminated_origin": "v2.0 高詩質零僻字專題",
+      "eliminated_base": 92.9,
+      "eliminated_prosaic": 0.0,
+      "eliminated_rare": 0.0,
+      "eliminated_ai": 1.5,
+      "eliminated_net": 91.4,
+      "reason": "景語清絕（淨分 91.4），唯在 93.8+ 超精英池中以題材新意略遜而淘汰。"
+    },
+    {
+      "round": 59,
+      "round_code": "R59",
+      "added_id": "R59",
+      "added_title": "《重慶南路舊書街改肆四首》",
+      "added_type": 7,
+      "added_net": 93.4,
+      "eliminated_id": "R59",
+      "eliminated_title": "《重慶南路舊書街改肆四首》",
+      "eliminated_type": 7,
+      "eliminated_origin": "v2.0 高詩質零僻字專題",
+      "eliminated_base": 94.7,
+      "eliminated_prosaic": 0.0,
+      "eliminated_rare": 0.0,
+      "eliminated_ai": 1.3,
+      "eliminated_net": 93.4,
+      "reason": "文化批判與雅度兼具（淨分 93.4），惜遇 93.8+ 終局高牆而未能晉級前六。"
+    },
+    {
+      "round": 60,
+      "round_code": "R60",
+      "added_id": "R60",
+      "added_title": "《秋夜獨坐高架橋畔四首》",
+      "added_type": 5,
+      "added_net": 91.4,
+      "eliminated_id": "R60",
+      "eliminated_title": "《秋夜獨坐高架橋畔四首》",
+      "eliminated_type": 5,
+      "eliminated_origin": "v2.0 高詩質零僻字專題",
+      "eliminated_base": 93.0,
+      "eliminated_prosaic": 0.0,
+      "eliminated_rare": 0.0,
+      "eliminated_ai": 1.6,
+      "eliminated_net": 91.4,
+      "reason": "單首警句極高（淨分 91.4），但全組均勻度不及 93.8+ 前六強，當輪淘汰。"
+    },
+    {
+      "round": 61,
+      "round_code": "R61",
+      "added_id": "R61",
+      "added_title": "《艋舺青石巷遇修傘老翁四首》",
+      "added_type": 7,
+      "added_net": 94.0,
+      "eliminated_id": "R55",
+      "eliminated_title": "《大稻埕茶行焙茶四首》",
+      "eliminated_type": 7,
+      "eliminated_origin": "v2.0 高詩質零僻字專題",
+      "eliminated_base": 95.0,
+      "eliminated_prosaic": 0.2,
+      "eliminated_rare": 0.0,
+      "eliminated_ai": 1.0,
+      "eliminated_net": 93.8,
+      "reason": "工藝理趣俱佳、零生僻字（淨分 93.8），曾強勢挺進前六強，後於白熱化 93.9+ 巔峰戰中惜敗（並列 R15）。"
+    },
+    {
+      "round": 62,
+      "round_code": "R62",
+      "added_id": "R62",
+      "added_title": "《冬日過空校聽風四首》",
+      "added_type": 5,
+      "added_net": 94.5,
+      "eliminated_id": "R15",
+      "eliminated_title": "《西門町老戲院雨夜散場四首》",
+      "eliminated_type": 7,
+      "eliminated_origin": "第二階段 (R11-R20)",
+      "eliminated_base": 94.8,
+      "eliminated_prosaic": 0.0,
+      "eliminated_rare": 0.0,
+      "eliminated_ai": 1.0,
+      "eliminated_net": 93.8,
+      "reason": "全篇零生僻字卻極具詩家語深度（淨分 93.8），長期穩居前四，直至第 62 輪遭總冠軍 R62（94.5）擠出終局前六。"
+    },
+    {
+      "round": 63,
+      "round_code": "R63",
+      "added_id": "R63",
+      "added_title": "《歲暮登觀音山望臺北盆地四首》",
+      "added_type": 7,
+      "added_net": 92.0,
+      "eliminated_id": "R63",
+      "eliminated_title": "《歲暮登觀音山望臺北盆地四首》",
+      "eliminated_type": 7,
+      "eliminated_origin": "v2.0 高詩質零僻字專題",
+      "eliminated_base": 93.5,
+      "eliminated_prosaic": 0.0,
+      "eliminated_rare": 0.0,
+      "eliminated_ai": 1.5,
+      "eliminated_net": 92.0,
+      "reason": "氣象宏朗（淨分 92.0），作為壓軸收尾極具餘韻，唯依客觀高門檻（93.9）不破例留榜。"
     }
   ],
   "top6": [
+    {
+      "id": "R62",
+      "title": "《冬日過空校聽風四首》",
+      "type": 5,
+      "origin": "v2.0 高詩質零僻字專題",
+      "preface": "冬日過舊城併班空校，操場白線漸淡、廊前小鏡照見白髮，唯聞傍晚巷中一聲初啼。作五律四首。",
+      "poems": [
+        {
+          "subtitle": "其一・空場",
+          "rhyme": "下平七陽",
+          "lines": [
+            "歲晚臨空校",
+            "長門鎖夕陽",
+            "舊鈴懸不響",
+            "高樹立微涼",
+            "白線消泥徑",
+            "青苔上短牆",
+            "穿風猶似昔",
+            "無復讀書郎"
+          ]
+        },
+        {
+          "subtitle": "其二・空窗",
+          "rhyme": "上平十一真",
+          "lines": [
+            "列案臨窗冷",
+            "空堂積素塵",
+            "畫圖垂舊壁",
+            "細草蔓階頻",
+            "昔日喧聲遠",
+            "今朝鳥雀親",
+            "廊前餘小鏡",
+            "照見白頭人"
+          ]
+        },
+        {
+          "subtitle": "其三・鞦韆",
+          "rhyme": "下平一先",
+          "lines": [
+            "鐵索垂荒圃",
+            "雙繩靜不牽",
+            "曾承輕笑起",
+            "今共冷雲懸",
+            "日落搖微影",
+            "霜侵鏽昔年",
+            "一園寒木在",
+            "猶自對晴天"
+          ]
+        },
+        {
+          "subtitle": "其四・傍晚過巷",
+          "rhyme": "上平十三元",
+          "lines": [
+            "出校行深巷",
+            "鄰燈映石門",
+            "樓高多靜戶",
+            "街闊少童喧",
+            "老樹猶生葉",
+            "寒枝尚護根",
+            "忽聞啼一響",
+            "清夜覺微溫"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 25.0,
+        "craft": 23.8,
+        "depth": 19.2,
+        "structure": 13.8,
+        "vision": 13.6,
+        "base": 95.4,
+        "prosaic_penalty": 0.0,
+        "rare_penalty": 0.0,
+        "ai_penalty": 0.9,
+        "total_penalty": 0.9,
+        "net": 94.5
+      },
+      "strengths": "全篇不喊一句「少子／房價」口號，純以五律比興留白寫盡時代靜痛與微光：「白線消泥徑，青苔上短牆」「廊前餘小鏡，照見白頭人」「鐵索垂荒圃，雙繩靜不牽。曾承輕笑起，今共冷雲懸」「忽聞啼一響，清夜覺微溫」，零生僻字、零淺露。",
+      "weaknesses": "其二「昔日／今朝」微帶古典對照痕跡（AI 微扣 0.9）。",
+      "elimination_reason": "v2.0 63 輪總冠軍（94.5 分）：零生僻字、零白話氣，以「廊前餘小鏡，照見白頭人」與「忽聞啼一響，清夜覺微溫」立下當代五律含蓄比興標竿。",
+      "status": "surviving",
+      "rank": 1,
+      "eliminated_round": null
+    },
     {
       "id": "R12",
       "title": "《臺大醫院舊館紅磚長廊陪病四首》",
@@ -1854,9 +2393,177 @@ window.POETRY_DATA = {
       },
       "strengths": "五律巔峰之作：「生死歸同宇，榮枯閱一城。此來非訪古，燈下脈難平」「一牆分病健，危脆此身同」，沉鬱含蓄、力透紙背。",
       "weaknesses": "僅其四含一處「牖」字（微扣 0.5），其餘全篇清朗典雅、無半點白話散文氣。",
-      "elimination_reason": "v2.0 客觀教授尺規總冠軍（94.2 分）：不靠生僻字、不靠白話煽情，純以五律精魂與含蓄餘韻登頂。",
+      "elimination_reason": "63 輪總亞軍（94.2 分）：不靠僻字、不靠煽情，純以五律精魂與生死含蓄餘韻歷經全場考驗屹立不搖。",
       "status": "surviving",
-      "rank": 1,
+      "rank": 2,
+      "eliminated_round": null
+    },
+    {
+      "id": "R57",
+      "title": "《北門郵局冬日寄遠四首》",
+      "type": 7,
+      "origin": "v2.0 高詩質零僻字專題",
+      "preface": "冬日過北門百年紅磚郵局，於長廊木案手書遠箋，貼票投筒而出。成七律四首。",
+      "poems": [
+        {
+          "subtitle": "其一・紅磚舊署",
+          "rhyme": "上平十三元",
+          "lines": [
+            "百歲紅磚對北門",
+            "拱廊高敞隔街喧",
+            "銅欄久拂生清澤",
+            "木案長留寄遠痕",
+            "電訊爭馳音反促",
+            "輕箋細摺意猶溫",
+            "莫言郵驛今垂老",
+            "尚載天涯數寸魂"
+          ]
+        },
+        {
+          "subtitle": "其二・臨窗裁紙",
+          "rhyme": "下平七陽",
+          "lines": [
+            "高廊冬日影微涼",
+            "伏案研詞筆漸忙",
+            "半紙家常刪又寫",
+            "千重歲月短偏長",
+            "窗前雨細催城暮",
+            "墨底風輕護硯香",
+            "苦語臨封終未落",
+            "聊書簷外菊初黃"
+          ]
+        },
+        {
+          "subtitle": "其三・鈐印貼票",
+          "rhyme": "上平四支",
+          "lines": [
+            "小幅煙波綴細絲",
+            "朱泥輕壓定歸期",
+            "山川縮作方圓印",
+            "海國懸為旦暮思",
+            "不藉飛鴻傳尺素",
+            "全憑舟楫度寒時",
+            "隔窗老吏垂頭算",
+            "幾許人間未決詞"
+          ]
+        },
+        {
+          "subtitle": "其四・投筒出門",
+          "rhyme": "下平十一尤",
+          "lines": [
+            "步下寒階細霧浮",
+            "雙筒靜立古街頭",
+            "手鬆一紙沉幽腹",
+            "念逐千山赴遠舟",
+            "北闕車河喧似海",
+            "南簷燈火淡如流",
+            "回身忽覺征衫暖",
+            "半世微情託此郵"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 25.0,
+        "craft": 24.0,
+        "depth": 19.0,
+        "structure": 14.0,
+        "vision": 13.2,
+        "base": 95.2,
+        "prosaic_penalty": 0.0,
+        "rare_penalty": 0.0,
+        "ai_penalty": 1.1,
+        "total_penalty": 1.1,
+        "net": 94.1
+      },
+      "strengths": "以含蓄典雅的詩家語重寫冬日寄遠，徹底洗去 R50 的白話直白：「電訊爭馳音反促，輕箋細摺意猶溫」「苦語臨封終未落，聊書簷外菊初黃」「手鬆一紙沉幽腹，念逐千山赴遠舟」，零生僻字、零淺露。",
+      "weaknesses": "四首情緒整體偏溫厚懷遠（AI 微扣 1.1）。",
+      "elimination_reason": "v2.0 終局季軍（94.1 分）：以「苦語臨封終未落，聊書簷外菊初黃」示範何謂真正的含蓄留白與雅俗共賞。",
+      "status": "surviving",
+      "rank": 3,
+      "eliminated_round": null
+    },
+    {
+      "id": "R61",
+      "title": "《艋舺青石巷遇修傘老翁四首》",
+      "type": 7,
+      "origin": "v2.0 高詩質零僻字專題",
+      "preface": "驟雨過艋舺舊巷，見白髮老翁於矮簷燈下修傘接骨縫布，有感惜物之道。賦七律四首。",
+      "poems": [
+        {
+          "subtitle": "其一・簷下小攤",
+          "rhyme": "上平四支",
+          "lines": [
+            "驟雨斜侵古巷時",
+            "矮簷燈下白頭師",
+            "一箱鐵骨藏殘件",
+            "半案銀針引細絲",
+            "破布翻成雲錦樣",
+            "彎條扶作舊圓姿",
+            "行人急避長街濕",
+            "小駐微棚託巧醫"
+          ]
+        },
+        {
+          "subtitle": "其二・接骨補針",
+          "rhyme": "下平八庚",
+          "lines": [
+            "指繭摩挲鐵骨輕",
+            "雙鉗細轉極分明",
+            "穿針不借銀燈亮",
+            "辨隙全憑老眼精",
+            "破蓋經風原易折",
+            "神工補缺自難傾",
+            "忽開一傘如花展",
+            "頓覺簷邊雨勢平"
+          ]
+        },
+        {
+          "subtitle": "其三・惜物問世",
+          "rhyme": "下平十一尤",
+          "lines": [
+            "大肆新篷價易求",
+            "微傷便棄滿街溝",
+            "誰知十指縫殘日",
+            "尚護千人渡冷秋",
+            "巧物朝生還暮壞",
+            "古風今世幾家留",
+            "休嫌小費酬勞薄",
+            "一片慈陰抵萬樓"
+          ]
+        },
+        {
+          "subtitle": "其四・撐傘歸去",
+          "rhyme": "上平一東",
+          "lines": [
+            "付資攜傘入煙中",
+            "半巷斜風拂面東",
+            "舊布重張聲更穩",
+            "新針細密雨難通",
+            "回眸白髮垂簷下",
+            "舉步長街映晚紅",
+            "世路飄搖誰可倚",
+            "清陰一柄破迷濛"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 25.0,
+        "craft": 24.1,
+        "depth": 18.8,
+        "structure": 13.8,
+        "vision": 13.5,
+        "base": 95.2,
+        "prosaic_penalty": 0.0,
+        "rare_penalty": 0.0,
+        "ai_penalty": 1.2,
+        "total_penalty": 1.2,
+        "net": 94.0
+      },
+      "strengths": "比肩 R13 的匠藝理趣與庶民溫度，且完全零生僻字：「破蓋經風原易折，神工補缺自難傾」「巧物朝生還暮壞，古風今世幾家留」「休嫌小費酬勞薄，一片慈陰抵萬樓」。",
+      "weaknesses": "老職人惜物主題與 R13 略有精神呼應（AI 微扣 1.2）。",
+      "elimination_reason": "v2.0 終局第 4 名（94.0 分）：與 R13 並列 94.0，憑零生僻字、零淺露的極致雅俗共賞穩居前六。",
+      "status": "surviving",
+      "rank": 4,
       "eliminated_round": null
     },
     {
@@ -1938,9 +2645,9 @@ window.POETRY_DATA = {
       },
       "strengths": "永樂布市觀裁四首鍊字對仗冠絕全場：「指繭久磨烏鐵暖，熨煙時拂鬢絲銀」「大肆千衫同一式，此間偏恤不齊身」堪稱傳世警聯。",
       "weaknesses": "含「壑、縑、綃」三處稍古字（客觀扣 1.5），略減普及流暢度。",
-      "elimination_reason": "v2.0 客觀教授尺規亞軍（94.0 分）：古典詩家語密度與當代人文關懷完美融合。",
+      "elimination_reason": "63 輪第 5 名（94.0 分）：古典詩家語密度與當代人文關懷極致融合，基礎分 96.3 仍居全場第一。",
       "status": "surviving",
-      "rank": 2,
+      "rank": 5,
       "eliminated_round": null
     },
     {
@@ -2022,259 +2729,7 @@ window.POETRY_DATA = {
       },
       "strengths": "萬華青草巷融合宋詩理趣與庶民體感：「帶土根鬚猶認嶺」「早識群峰即藥方」「甘腴易助心頭火，苦澀翻生舌底津」「由來草木不諛人」。",
       "weaknesses": "含「啜、諛、疴」三處稍古字（客觀扣 1.5）。",
-      "elimination_reason": "v2.0 客觀教授尺規季軍（93.9 分）：理趣深醇、意象鮮活，久讀彌新。",
-      "status": "surviving",
-      "rank": 3,
-      "eliminated_round": null
-    },
-    {
-      "id": "R15",
-      "title": "《西門町老戲院雨夜散場四首》",
-      "type": 7,
-      "origin": "第二階段 (R11-R20)",
-      "preface": "冬夜細雨，獨至西門舊戲院觀晚場。暗廳寥落，惟銀幕微光與雨聲相應。既散，步出街廊，霓虹碎於潦水，因賦四章。",
-      "poems": [
-        {
-          "subtitle": "其一・暗廳獨影",
-          "rhyme": "下平八庚",
-          "lines": [
-            "舊座微潮寒透袂",
-            "浮埃暗湧一光橫",
-            "眉端笑淚懸銀幕",
-            "耳畔雷霆隔雨聲",
-            "數客同宵誰識面",
-            "百年幻境暫偷生",
-            "殘音繞柱燈徐啟",
-            "卻恐推門世已更"
-          ]
-        },
-        {
-          "subtitle": "其二・霓虹積潦",
-          "rhyme": "下平七陽",
-          "lines": [
-            "重扉緩闢簷珠急",
-            "十丈霓虹浸市廊",
-            "淺潦浮天搖紫焰",
-            "歸靴蹴影碎紅妝",
-            "街隅沸鼎騰溫氣",
-            "傘底孤肩怯驟涼",
-            "步遠波平還自合",
-            "新開幻鏡照宵長"
-          ]
-        },
-        {
-          "subtitle": "其三・武昌舊陌",
-          "rhyme": "上平十一真",
-          "lines": [
-            "舊陌連簷留鐵架",
-            "丹青幾度閱遊人",
-            "圓窗遞券痕猶在",
-            "粉壁懸燈榜屢新",
-            "萬戶垂頭窺寸鏡",
-            "一街仰首拾餘春",
-            "紅樓濕瓦凝煙霧",
-            "未冷銀光暖客身"
-          ]
-        },
-        {
-          "subtitle": "其四・雨巷歸途",
-          "rhyme": "下平一先",
-          "lines": [
-            "尋歸緩步喧聲歇",
-            "滿郭殘霖散作煙",
-            "掌裡餘箋猶記座",
-            "耳邊斷曲尚牽緣",
-            "流輪劃水穿城去",
-            "巷肆收篷枕雨眠",
-            "傘外雲層涵淺絳",
-            "翻疑幕落未停弦"
-          ]
-        }
-      ],
-      "scores": {
-        "meter": 25.0,
-        "craft": 23.8,
-        "depth": 19.0,
-        "structure": 13.8,
-        "vision": 13.2,
-        "base": 94.8,
-        "prosaic_penalty": 0.0,
-        "rare_penalty": 0.0,
-        "ai_penalty": 1.0,
-        "total_penalty": 1.0,
-        "net": 93.8
-      },
-      "strengths": "全篇完全零生僻字，卻寫出極高古典詩韻：「數客同宵誰識面，百年幻境暫偷生。殘音繞柱燈徐啟，卻恐推門世已更」「萬戶垂頭窺寸鏡，一街仰首拾餘春」。",
-      "weaknesses": "四首情緒偏微涼懷舊，微扣 AI 韻味 1.0。",
-      "elimination_reason": "v2.0 客觀教授尺規第 4 名（93.8 分）：「零生僻字卻極具詩家語深度」的最佳雅俗共賞典範。",
-      "status": "surviving",
-      "rank": 4,
-      "eliminated_round": null
-    },
-    {
-      "id": "R17",
-      "title": "《溫州街桂巷夜訪舊書肆四首》",
-      "type": 7,
-      "origin": "第二階段 (R11-R20)",
-      "preface": "溫州街存舊木屋數椽，紅牆植桂，巷中藏二手書肆。比歲鄰陌起危樓，簷影益仄。秋夜訪書，因賦四律。",
-      "poems": [
-        {
-          "subtitle": "其一・桂巷矮牆",
-          "rhyme": "下平七陽",
-          "lines": [
-            "烏瓦舊垣斜出桂",
-            "暗飄秋屑滿衣香",
-            "濕苔靜蝕紅磚角",
-            "新廈高裁窄巷光",
-            "燈暈木櫺寒漸褪",
-            "紙薰陳架夜偏長",
-            "鄰街競築青雲第",
-            "難遏幽芬越矮牆"
-          ]
-        },
-        {
-          "subtitle": "其二・蠹紙眉批",
-          "rhyme": "上平十一真",
-          "lines": [
-            "抽編偶落枯花片",
-            "一室微浮故紙塵",
-            "朱筆細批前客意",
-            "素箋猶署少年春",
-            "零錢竟易千秋眼",
-            "狹架偏容百代人",
-            "門外萬金爭寸土",
-            "古書翻比市樓新"
-          ]
-        },
-        {
-          "subtitle": "其三・夜讀夾縫",
-          "rhyme": "下平八庚",
-          "lines": [
-            "臨案夜披蟲語細",
-            "隔垣高宇冷光明",
-            "層窗矗霧星河窄",
-            "矮屋含陰竹影清",
-            "危閣鎖冰人跡絕",
-            "古編開卷墨華生",
-            "休言隙地容身仄",
-            "讀徹方知萬境平"
-          ]
-        },
-        {
-          "subtitle": "其四・攜書歸巷",
-          "rhyme": "下平一先",
-          "lines": [
-            "攜書緩出幽扉外",
-            "冷蕊微沾故帙邊",
-            "街底暗渠流舊脈",
-            "樹頭危廈沒寒煙",
-            "孤燈斂影紅磚畔",
-            "數冊生溫客袖前",
-            "難卜此坊存幾歲",
-            "桂香潛入未翻篇"
-          ]
-        }
-      ],
-      "scores": {
-        "meter": 25.0,
-        "craft": 23.8,
-        "depth": 18.8,
-        "structure": 13.8,
-        "vision": 13.2,
-        "base": 94.6,
-        "prosaic_penalty": 0.0,
-        "rare_penalty": 0.0,
-        "ai_penalty": 1.2,
-        "total_penalty": 1.2,
-        "net": 93.4
-      },
-      "strengths": "完全零生僻字且句句地道詩家語：「零錢竟易千秋眼，狹架偏容百代人。門外萬金爭寸土，古書翻比市樓新」。",
-      "weaknesses": "舊書肆與桂花巷題材略近古典文人傳統雅趣（AI 微扣 1.2）。",
-      "elimination_reason": "v2.0 客觀教授尺規第 5 名（93.4 分）：零生僻字、絕不流於白話，書卷氣與都市現實對比鋒利。",
-      "status": "surviving",
-      "rank": 5,
-      "eliminated_round": null
-    },
-    {
-      "id": "R11",
-      "title": "《建國高架橋下週末花市四首》",
-      "type": 7,
-      "origin": "第二階段 (R11-R20)",
-      "preface": "城東高架長橋，平日車聲轟耳，逢休沐則闢橋陰為花市。農客載芳北至，市民負綠南歸。飛梁壓頂而群芳成市，因賦四章。",
-      "poems": [
-        {
-          "subtitle": "其一・橋陰開市",
-          "rhyme": "下平七陽",
-          "lines": [
-            "飛梁壓市輪聲沸",
-            "石柱分陰草木香",
-            "巨構遮天晴亦晦",
-            "繁燈照葉晝偏涼",
-            "田家宿露隨車至",
-            "百壑幽芳就肆張",
-            "咫尺危途催急轍",
-            "一棚花氣別成鄉"
-          ]
-        },
-        {
-          "subtitle": "其二・花農",
-          "rhyme": "上平十一真",
-          "lines": [
-            "星夜載花離濁水",
-            "開棚早趁北城晨",
-            "分苔護本知晴雨",
-            "計日催苞準臘春",
-            "客請澆培言不倦",
-            "價爭高下笑仍親",
-            "深諳窄檻難留翠",
-            "坐待來旬再問津"
-          ]
-        },
-        {
-          "subtitle": "其三・挑蘭",
-          "rhyme": "下平一先",
-          "lines": [
-            "摩肩駐足群蘭架",
-            "側首端詳細較錢",
-            "撥蘚先評根脈健",
-            "托盆猶數萼枝全",
-            "蝸廬絕少林泉趣",
-            "瓦缽聊收嶺外天",
-            "輕抱一叢歸曲巷",
-            "清芬初度鐵欄邊"
-          ]
-        },
-        {
-          "subtitle": "其四・散市",
-          "rhyme": "上平四支",
-          "lines": [
-            "日落聲稀燈漸滅",
-            "歸車轉軸復南馳",
-            "殘紅委水循溝去",
-            "斷葉黏泥待帚移",
-            "上道奔雷猶未息",
-            "下坪停轂又如期",
-            "宵風繞柱含微濕",
-            "一縷蘭香拂袂隨"
-          ]
-        }
-      ],
-      "scores": {
-        "meter": 25.0,
-        "craft": 23.5,
-        "depth": 18.5,
-        "structure": 13.5,
-        "vision": 13.5,
-        "base": 94.0,
-        "prosaic_penalty": 0.0,
-        "rare_penalty": 0.5,
-        "ai_penalty": 1.0,
-        "total_penalty": 1.5,
-        "net": 92.5
-      },
-      "strengths": "建國花市橋下奇景，「深諳窄檻難留翠，坐待來旬再問津」「蝸廬絕少林泉趣，瓦缽聊收嶺外天」機趣與雅度俱絕。",
-      "weaknesses": "僅含一處「壑」字（微扣 0.5），整體幾乎全篇清通易讀。",
-      "elimination_reason": "兼得詩家語凝練、生活機趣與極高可讀性，於 v2.0 客觀重校中強勢入選終局前六（第 6 名，92.5 分）。",
+      "elimination_reason": "63 輪第 6 名（93.9 分）：宋詩理趣深醇、意象鮮活，在 69 組激烈角逐中守住終局門檻。",
       "status": "surviving",
       "rank": 6,
       "eliminated_round": null
@@ -3704,10 +4159,10 @@ window.POETRY_DATA = {
       },
       "strengths": "建國花市橋下奇景，「深諳窄檻難留翠，坐待來旬再問津」「蝸廬絕少林泉趣，瓦缽聊收嶺外天」機趣與雅度俱絕。",
       "weaknesses": "僅含一處「壑」字（微扣 0.5），整體幾乎全篇清通易讀。",
-      "elimination_reason": "兼得詩家語凝練、生活機趣與極高可讀性，於 v2.0 客觀重校中強勢入選終局前六（第 6 名，92.5 分）。",
-      "status": "surviving",
-      "rank": 6,
-      "eliminated_round": null
+      "elimination_reason": "兼得詩家語凝練與生活機趣（淨分 92.5），穩居前五十輪前六，第 55 輪遭零僻字高詩質新作 R55（93.8）汰換。",
+      "status": "eliminated",
+      "rank": null,
+      "eliminated_round": 55
     },
     {
       "id": "R12",
@@ -3788,9 +4243,9 @@ window.POETRY_DATA = {
       },
       "strengths": "五律巔峰之作：「生死歸同宇，榮枯閱一城。此來非訪古，燈下脈難平」「一牆分病健，危脆此身同」，沉鬱含蓄、力透紙背。",
       "weaknesses": "僅其四含一處「牖」字（微扣 0.5），其餘全篇清朗典雅、無半點白話散文氣。",
-      "elimination_reason": "v2.0 客觀教授尺規總冠軍（94.2 分）：不靠生僻字、不靠白話煽情，純以五律精魂與含蓄餘韻登頂。",
+      "elimination_reason": "63 輪總亞軍（94.2 分）：不靠僻字、不靠煽情，純以五律精魂與生死含蓄餘韻歷經全場考驗屹立不搖。",
       "status": "surviving",
-      "rank": 1,
+      "rank": 2,
       "eliminated_round": null
     },
     {
@@ -3872,9 +4327,9 @@ window.POETRY_DATA = {
       },
       "strengths": "永樂布市觀裁四首鍊字對仗冠絕全場：「指繭久磨烏鐵暖，熨煙時拂鬢絲銀」「大肆千衫同一式，此間偏恤不齊身」堪稱傳世警聯。",
       "weaknesses": "含「壑、縑、綃」三處稍古字（客觀扣 1.5），略減普及流暢度。",
-      "elimination_reason": "v2.0 客觀教授尺規亞軍（94.0 分）：古典詩家語密度與當代人文關懷完美融合。",
+      "elimination_reason": "63 輪第 5 名（94.0 分）：古典詩家語密度與當代人文關懷極致融合，基礎分 96.3 仍居全場第一。",
       "status": "surviving",
-      "rank": 2,
+      "rank": 5,
       "eliminated_round": null
     },
     {
@@ -4040,10 +4495,10 @@ window.POETRY_DATA = {
       },
       "strengths": "全篇完全零生僻字，卻寫出極高古典詩韻：「數客同宵誰識面，百年幻境暫偷生。殘音繞柱燈徐啟，卻恐推門世已更」「萬戶垂頭窺寸鏡，一街仰首拾餘春」。",
       "weaknesses": "四首情緒偏微涼懷舊，微扣 AI 韻味 1.0。",
-      "elimination_reason": "v2.0 客觀教授尺規第 4 名（93.8 分）：「零生僻字卻極具詩家語深度」的最佳雅俗共賞典範。",
-      "status": "surviving",
-      "rank": 4,
-      "eliminated_round": null
+      "elimination_reason": "全篇零生僻字卻極具詩家語深度（淨分 93.8），長期穩居前四，直至第 62 輪遭總冠軍 R62（94.5）擠出終局前六。",
+      "status": "eliminated",
+      "rank": null,
+      "eliminated_round": 62
     },
     {
       "id": "R16",
@@ -4208,10 +4663,10 @@ window.POETRY_DATA = {
       },
       "strengths": "完全零生僻字且句句地道詩家語：「零錢竟易千秋眼，狹架偏容百代人。門外萬金爭寸土，古書翻比市樓新」。",
       "weaknesses": "舊書肆與桂花巷題材略近古典文人傳統雅趣（AI 微扣 1.2）。",
-      "elimination_reason": "v2.0 客觀教授尺規第 5 名（93.4 分）：零生僻字、絕不流於白話，書卷氣與都市現實對比鋒利。",
-      "status": "surviving",
-      "rank": 5,
-      "eliminated_round": null
+      "elimination_reason": "零生僻字且書卷氣與現實對比鋒利（淨分 93.4），穩守至第 56 輪方以 0.1 分微差惜敗於 R56（93.5）。",
+      "status": "eliminated",
+      "rank": null,
+      "eliminated_round": 56
     },
     {
       "id": "R18",
@@ -4376,9 +4831,9 @@ window.POETRY_DATA = {
       },
       "strengths": "萬華青草巷融合宋詩理趣與庶民體感：「帶土根鬚猶認嶺」「早識群峰即藥方」「甘腴易助心頭火，苦澀翻生舌底津」「由來草木不諛人」。",
       "weaknesses": "含「啜、諛、疴」三處稍古字（客觀扣 1.5）。",
-      "elimination_reason": "v2.0 客觀教授尺規季軍（93.9 分）：理趣深醇、意象鮮活，久讀彌新。",
+      "elimination_reason": "63 輪第 6 名（93.9 分）：宋詩理趣深醇、意象鮮活，在 69 組激烈角逐中守住終局門檻。",
       "status": "surviving",
-      "rank": 3,
+      "rank": 6,
       "eliminated_round": null
     },
     {
@@ -6984,6 +7439,1098 @@ window.POETRY_DATA = {
       "status": "eliminated",
       "rank": null,
       "eliminated_round": 50
+    },
+    {
+      "id": "R51",
+      "title": "《圓山舊鐵橋夜聽列車四首》",
+      "type": 7,
+      "origin": "v2.0 高詩質零僻字專題",
+      "preface": "夜步基隆河圓山橋畔，舊鐵橋殘墩沉水，高架捷運銀廂掠林而過，聲影交疊。賦七律四首。",
+      "poems": [
+        {
+          "subtitle": "其一・雙橋夜渡",
+          "rhyme": "上平一東",
+          "lines": [
+            "斷礎沉波枕岸東",
+            "新梁飛電破寒風",
+            "昔年汽笛穿煙去",
+            "此夜銀廂帶影紅",
+            "水面雙虹搖碎月",
+            "山腰暗樹入澄空",
+            "奔雷轉瞬歸幽寂",
+            "一葦孤舟泊霧中"
+          ]
+        },
+        {
+          "subtitle": "其二・車影掠林",
+          "rhyme": "下平七陽",
+          "lines": [
+            "飛廂掠樹閃流光",
+            "隔岸燈河入水長",
+            "座上歸人垂倦眼",
+            "堤邊宿鳥怯秋涼",
+            "輪聲忽震蘆花動",
+            "劍嶺猶橫柏影蒼",
+            "急景誰能留頃刻",
+            "星移霧散各奔忙"
+          ]
+        },
+        {
+          "subtitle": "其三・河畔老客",
+          "rhyme": "上平十一真",
+          "lines": [
+            "倚檻聽潮遠市塵",
+            "橋頭老客話前津",
+            "曾看渡艇橫煙浦",
+            "幾見高梁鐵軌新",
+            "舊事隨波沉岸底",
+            "孤亭抱月照霜身",
+            "清風忽送鐘音落",
+            "隔水樓臺正近鄰"
+          ]
+        },
+        {
+          "subtitle": "其四・夜深橋靜",
+          "rhyme": "下平八庚",
+          "lines": [
+            "末班車過晚河清",
+            "十里長堤霧漸明",
+            "冷露沾衣添寂意",
+            "微波拍柱作幽聲",
+            "紛紜歲序沉寒夜",
+            "浩蕩江流繞靜城",
+            "獨步歸途雲散盡",
+            "星辰垂岸覺身輕"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 25.0,
+        "craft": 22.8,
+        "depth": 17.8,
+        "structure": 13.5,
+        "vision": 13.2,
+        "base": 92.3,
+        "prosaic_penalty": 0.0,
+        "rare_penalty": 0.0,
+        "ai_penalty": 1.5,
+        "total_penalty": 1.5,
+        "net": 90.8
+      },
+      "strengths": "「斷礎沉波枕岸東，新梁飛電破寒風」「舊事隨波沉岸底，孤亭抱月照霜身」雙橋今昔對舉鮮明，零生僻字且無白話氣。",
+      "weaknesses": "四首霧夜河畔意象略偏傳統清冷抒情，破格警句較少（AI 微扣 1.5）。",
+      "elimination_reason": "格律精純且零生僻字（淨分 90.8），惟意境偏穩重傳統，未能突破 92.5 前六門檻。",
+      "status": "eliminated",
+      "rank": null,
+      "eliminated_round": 51
+    },
+    {
+      "id": "R52",
+      "title": "《牯嶺舊肆尋殘卷四首》",
+      "type": 5,
+      "origin": "v2.0 高詩質零僻字專題",
+      "preface": "午後入牯嶺街舊書肆，偶翻殘卷，得前人朱批與夾頁枯葉，微資攜歸。成五律四首。",
+      "poems": [
+        {
+          "subtitle": "其一・窄肆",
+          "rhyme": "下平十一尤",
+          "lines": [
+            "窄巷藏書肆",
+            "推門紙氣幽",
+            "架高遮午日",
+            "塵厚鎖殘秋",
+            "舊印猶堪辨",
+            "前賢似可留",
+            "一燈昏且靜",
+            "不覺暮煙浮"
+          ]
+        },
+        {
+          "subtitle": "其二・墨批",
+          "rhyme": "上平四支",
+          "lines": [
+            "展頁驚朱筆",
+            "行間墨尚滋",
+            "評文存銳氣",
+            "署歲紀芳時",
+            "故主今何在",
+            "遺心竟與知",
+            "輕翻猶恐碎",
+            "斷縫細如絲"
+          ]
+        },
+        {
+          "subtitle": "其三・枯葉夾頁",
+          "rhyme": "下平六麻",
+          "lines": [
+            "卷末藏枯葉",
+            "微黃帶影斜",
+            "昔曾隨客摘",
+            "今已化殘花",
+            "聚散歸塵冊",
+            "陰晴換物華",
+            "不須詢姓氏",
+            "同是惜書家"
+          ]
+        },
+        {
+          "subtitle": "其四・攜歸",
+          "rhyme": "上平十三元",
+          "lines": [
+            "數幣攜編出",
+            "斜陽淡照門",
+            "紙涼含宿墨",
+            "袖暖帶餘溫",
+            "巷狹車聲遠",
+            "城移舊業存",
+            "他年還易主",
+            "留取一眉痕"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 25.0,
+        "craft": 23.2,
+        "depth": 18.2,
+        "structure": 13.6,
+        "vision": 12.8,
+        "base": 92.8,
+        "prosaic_penalty": 0.0,
+        "rare_penalty": 0.0,
+        "ai_penalty": 1.6,
+        "total_penalty": 1.6,
+        "net": 91.2
+      },
+      "strengths": "五律清雅緊湊，「不須詢姓氏，同是惜書家」「他年還易主，留取一眉痕」餘韻溫潤，全篇零生僻字。",
+      "weaknesses": "題材與 R17《溫州街桂巷夜訪舊書肆》及原#2 其四有所重疊，新意略受限（AI 扣 1.6）。",
+      "elimination_reason": "五律字句精潔（淨分 91.2），唯與既有舊書肆名篇題材相近，未能取代現有前六。",
+      "status": "eliminated",
+      "rank": null,
+      "eliminated_round": 52
+    },
+    {
+      "id": "R53",
+      "title": "《松山機場看起降四首》",
+      "type": 7,
+      "origin": "v2.0 高詩質零僻字專題",
+      "preface": "暮立濱江道畔看飛機起降，巨翼掠屋而過，夜靜坪空，遠訊懸心。作七律四首。",
+      "poems": [
+        {
+          "subtitle": "其一・濱江觀道",
+          "rhyme": "下平七陽",
+          "lines": [
+            "柵網圍坪跑道長",
+            "排燈數里劃星光",
+            "銀鵬蓄勢雷聲震",
+            "怒翼凌空鐵氣揚",
+            "捲地狂風吹草伏",
+            "穿雲瘦影帶天涼",
+            "危牆仰目煙痕散",
+            "一瞬千山隔故鄉"
+          ]
+        },
+        {
+          "subtitle": "其二・離亭送別",
+          "rhyme": "下平一先",
+          "lines": [
+            "廣堂燈澈映晴天",
+            "列隊行囊別緒牽",
+            "檢票關前頻顧首",
+            "登門影外隔雲煙",
+            "臨岐欲語還吞吐",
+            "轉眼孤鴻已杳然",
+            "海島由來多過客",
+            "遙憑尺素問歸年"
+          ]
+        },
+        {
+          "subtitle": "其三・城央低掠",
+          "rhyme": "上平十四寒",
+          "lines": [
+            "城央罕見翼垂欄",
+            "屋瓦驚雷過枕寒",
+            "萬戶陽臺迎腹影",
+            "一河燈浪照輪寬",
+            "雲端俯視千街小",
+            "巷底抬眉兩鬢殘",
+            "去住憑誰量遠近",
+            "機聲漸杳暮煙安"
+          ]
+        },
+        {
+          "subtitle": "其四・夜坪收翼",
+          "rhyme": "下平十二侵",
+          "lines": [
+            "夜靜坪空霧氣深",
+            "歸鴻斂羽臥雲陰",
+            "明朝又載天涯夢",
+            "此夕猶溫島嶼心",
+            "遠訊風波懸紙上",
+            "紅燈閃爍破宵沉",
+            "休言世路難憑準",
+            "指北孤星尚可尋"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 25.0,
+        "craft": 23.4,
+        "depth": 18.0,
+        "structure": 13.8,
+        "vision": 14.0,
+        "base": 94.2,
+        "prosaic_penalty": 0.4,
+        "rare_penalty": 0.0,
+        "ai_penalty": 1.4,
+        "total_penalty": 1.8,
+        "net": 92.4
+      },
+      "strengths": "濱江道低掠奇觀極具臺北辨識度：「城央罕見翼垂欄，屋瓦驚雷過枕寒」「雲端俯視千街小，巷底抬眉兩鬢殘」，零生僻字。",
+      "weaknesses": "其四尾聯「休言世路難憑準，指北孤星尚可尋」收束稍近寬慰常調（淺露微扣 0.4、AI 扣 1.4）。",
+      "elimination_reason": "都市空間張力極佳（淨分 92.4），僅以 0.1 分之微差惜敗於當時第 6 名 R11（92.5）。",
+      "status": "eliminated",
+      "rank": null,
+      "eliminated_round": 53
+    },
+    {
+      "id": "R54",
+      "title": "《龍山寺冬雨晨課四首》",
+      "type": 5,
+      "origin": "v2.0 高詩質零僻字專題",
+      "preface": "冬雨清晨過艋舺龍山寺，聞鐘聲木魚，見老幼低眉祈願，課罷歸市。成五律四首。",
+      "poems": [
+        {
+          "subtitle": "其一・晨鐘",
+          "rhyme": "上平一東",
+          "lines": [
+            "冬霖侵古殿",
+            "鐘響破城東",
+            "石柱凝寒露",
+            "雕梁宿霧中",
+            "香煙隨雨細",
+            "人影入廊空",
+            "未曉紅塵息",
+            "先聞誦梵風"
+          ]
+        },
+        {
+          "subtitle": "其二・木魚",
+          "rhyme": "下平八庚",
+          "lines": [
+            "木魚敲暗曉",
+            "齊唱徹廊清",
+            "跪墊承霜膝",
+            "金爐吐篆明",
+            "千愁歸一念",
+            "百慮化孤聲",
+            "莫問靈籤驗",
+            "低眉意自平"
+          ]
+        },
+        {
+          "subtitle": "其三・祈願",
+          "rhyme": "上平十三元",
+          "lines": [
+            "老婦扶欄立",
+            "青襟拜殿門",
+            "各懷難訴事",
+            "同乞此心溫",
+            "雨墜龍池響",
+            "燈搖佛影存",
+            "人生多險阻",
+            "一炬照晨昏"
+          ]
+        },
+        {
+          "subtitle": "其四・出寺",
+          "rhyme": "下平二蕭",
+          "lines": [
+            "課罷穿廊出",
+            "街頭霧漸消",
+            "早攤騰麵氣",
+            "寒樹動風條",
+            "法語猶盈耳",
+            "車聲又湧潮",
+            "攜雲歸鬧市",
+            "眉宇映新朝"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 25.0,
+        "craft": 22.4,
+        "depth": 17.6,
+        "structure": 13.4,
+        "vision": 12.8,
+        "base": 91.2,
+        "prosaic_penalty": 0.5,
+        "rare_penalty": 0.0,
+        "ai_penalty": 1.8,
+        "total_penalty": 2.3,
+        "net": 88.9
+      },
+      "strengths": "「木魚敲暗曉，齊唱徹廊清」「千愁歸一念，百慮化孤聲」「法語猶盈耳，車聲又湧潮」晨課出寺動靜層次分明，零生僻字。",
+      "weaknesses": "古寺晨鐘題材較屬常見安全牌，其三「人生多險阻」略直白（淺露扣 0.5、AI 扣 1.8）。",
+      "elimination_reason": "清靜合律（淨分 88.9），但題材新意與語詞張力較平，當輪淘汰。",
+      "status": "eliminated",
+      "rank": null,
+      "eliminated_round": 54
+    },
+    {
+      "id": "R55",
+      "title": "《大稻埕茶行焙茶四首》",
+      "type": 7,
+      "origin": "v2.0 高詩質零僻字專題",
+      "preface": "過大稻埕百年老茶行，看老師傅以掌背測炭火慢焙烏龍，復試茶論味。成七律四首。",
+      "poems": [
+        {
+          "subtitle": "其一・老行茶氣",
+          "rhyme": "下平七陽",
+          "lines": [
+            "未叩紅門氣已香",
+            "高簷老棧午陰涼",
+            "青缸列壁藏山霧",
+            "竹簍堆堂載歲長",
+            "昔泛帆舟通遠國",
+            "今存炭灶守儒商",
+            "行人駐足忘歸急",
+            "半巷烏龍緩市忙"
+          ]
+        },
+        {
+          "subtitle": "其二・炭火翻籠",
+          "rhyme": "上平十三元",
+          "lines": [
+            "暗炭埋灰護細溫",
+            "竹籠輕覆碧芽存",
+            "師憑掌背知炎候",
+            "耳辨乾聲識葉根",
+            "躁氣消磨歸靜熟",
+            "幽芳逼出徹晨昏",
+            "何須急焰催新焙",
+            "自遣山嵐返舊魂"
+          ]
+        },
+        {
+          "subtitle": "其三・試茶論味",
+          "rhyme": "下平八庚",
+          "lines": [
+            "素碗傾泉琥珀明",
+            "一巡喉韻轉甘清",
+            "乾枝得水還青態",
+            "老客含芳辨重輕",
+            "貴賤休憑箋價定",
+            "高低端自舌根評",
+            "鄰街市浪喧如沸",
+            "坐破浮煙淡俗情"
+          ]
+        },
+        {
+          "subtitle": "其四・暮攜茶包",
+          "rhyme": "上平十灰",
+          "lines": [
+            "牛皮紙袋束繩回",
+            "步出騎樓晚霧開",
+            "舊肆紅磚浮暖暈",
+            "大河歸鳥帶潮來",
+            "千峰雨露藏襟袖",
+            "半兩幽芬佐茗杯",
+            "此夜新烹清澗水",
+            "微煙起處洗塵埃"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 25.0,
+        "craft": 24.0,
+        "depth": 18.8,
+        "structure": 13.8,
+        "vision": 13.4,
+        "base": 95.0,
+        "prosaic_penalty": 0.2,
+        "rare_penalty": 0.0,
+        "ai_penalty": 1.0,
+        "total_penalty": 1.2,
+        "net": 93.8
+      },
+      "strengths": "以宋詩理趣寫大稻埕焙茶：「師憑掌背知炎候，耳辨乾聲識葉根」「貴賤休憑箋價定，高低端自舌根評」「此夜新烹清澗水，微煙起處洗塵埃」，零生僻字且詩味醇厚。",
+      "weaknesses": "其四開篇「牛皮紙袋」略帶口語質地（淺露微扣 0.2），整體偏向溫潤工藝小品。",
+      "elimination_reason": "工藝理趣俱佳、零生僻字（淨分 93.8），曾強勢挺進前六強，後於白熱化 93.9+ 巔峰戰中惜敗（並列 R15）。",
+      "status": "eliminated",
+      "rank": null,
+      "eliminated_round": 61
+    },
+    {
+      "id": "R56",
+      "title": "《高樓夜雨看算屏四首》",
+      "type": 5,
+      "origin": "v2.0 高詩質零僻字專題",
+      "preface": "夜雨獨坐高樓，看算屏瞬息成章，辨真偽於詞影之間，待曉開窗。作五律四首。",
+      "poems": [
+        {
+          "subtitle": "其一・問屏",
+          "rhyme": "下平九青",
+          "lines": [
+            "雨暗高樓夜",
+            "孤燈照冷屏",
+            "千言傾瞬息",
+            "萬象化空靈",
+            "偽作初難辨",
+            "真聲漸莫聽",
+            "推窗迎濕霧",
+            "寒氣入眉醒"
+          ]
+        },
+        {
+          "subtitle": "其二・辨真",
+          "rhyme": "上平十一真",
+          "lines": [
+            "巧句生如湧",
+            "繁花色竟真",
+            "無心偏善喻",
+            "有骨卻難親",
+            "鏡裡千重影",
+            "燈前寂寞身",
+            "誰知言外味",
+            "長託苦吟人"
+          ]
+        },
+        {
+          "subtitle": "其三・失據",
+          "rhyme": "下平一先",
+          "lines": [
+            "一紙憑虛造",
+            "浮名轉瞬遷",
+            "舊途迷霧裡",
+            "新術湧潮前",
+            "世事誰能卜",
+            "人心易暗懸",
+            "宵深聽滴漏",
+            "何處覓青天"
+          ]
+        },
+        {
+          "subtitle": "其四・晨光",
+          "rhyme": "上平十四寒",
+          "lines": [
+            "徹夜風猶緊",
+            "東窗色漸寬",
+            "息屏歸暗寂",
+            "開戶納清寒",
+            "街樹懸新露",
+            "簷禽振羽歡",
+            "漫尋前路遠",
+            "雲破見山巒"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 25.0,
+        "craft": 23.6,
+        "depth": 18.5,
+        "structure": 13.6,
+        "vision": 14.0,
+        "base": 94.7,
+        "prosaic_penalty": 0.0,
+        "rare_penalty": 0.0,
+        "ai_penalty": 1.2,
+        "total_penalty": 1.2,
+        "net": 93.5
+      },
+      "strengths": "以純粹古典詩家語寫 AI 時代真偽焦慮，絕不夾雜生硬白話詞：「無心偏善喻，有骨卻難親。鏡裡千重影，燈前寂寞身。誰知言外味，長託苦吟人」，零生僻字。",
+      "weaknesses": "其三「一紙憑虛造」轉入抽象感慨，具象度略遜其一、其二（AI 扣 1.2）。",
+      "elimination_reason": "當代 AI 議題零白話化佳作（淨分 93.5），一度挺進前六強，後在 93.8+ 終局對決中讓位。",
+      "status": "eliminated",
+      "rank": null,
+      "eliminated_round": 57
+    },
+    {
+      "id": "R57",
+      "title": "《北門郵局冬日寄遠四首》",
+      "type": 7,
+      "origin": "v2.0 高詩質零僻字專題",
+      "preface": "冬日過北門百年紅磚郵局，於長廊木案手書遠箋，貼票投筒而出。成七律四首。",
+      "poems": [
+        {
+          "subtitle": "其一・紅磚舊署",
+          "rhyme": "上平十三元",
+          "lines": [
+            "百歲紅磚對北門",
+            "拱廊高敞隔街喧",
+            "銅欄久拂生清澤",
+            "木案長留寄遠痕",
+            "電訊爭馳音反促",
+            "輕箋細摺意猶溫",
+            "莫言郵驛今垂老",
+            "尚載天涯數寸魂"
+          ]
+        },
+        {
+          "subtitle": "其二・臨窗裁紙",
+          "rhyme": "下平七陽",
+          "lines": [
+            "高廊冬日影微涼",
+            "伏案研詞筆漸忙",
+            "半紙家常刪又寫",
+            "千重歲月短偏長",
+            "窗前雨細催城暮",
+            "墨底風輕護硯香",
+            "苦語臨封終未落",
+            "聊書簷外菊初黃"
+          ]
+        },
+        {
+          "subtitle": "其三・鈐印貼票",
+          "rhyme": "上平四支",
+          "lines": [
+            "小幅煙波綴細絲",
+            "朱泥輕壓定歸期",
+            "山川縮作方圓印",
+            "海國懸為旦暮思",
+            "不藉飛鴻傳尺素",
+            "全憑舟楫度寒時",
+            "隔窗老吏垂頭算",
+            "幾許人間未決詞"
+          ]
+        },
+        {
+          "subtitle": "其四・投筒出門",
+          "rhyme": "下平十一尤",
+          "lines": [
+            "步下寒階細霧浮",
+            "雙筒靜立古街頭",
+            "手鬆一紙沉幽腹",
+            "念逐千山赴遠舟",
+            "北闕車河喧似海",
+            "南簷燈火淡如流",
+            "回身忽覺征衫暖",
+            "半世微情託此郵"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 25.0,
+        "craft": 24.0,
+        "depth": 19.0,
+        "structure": 14.0,
+        "vision": 13.2,
+        "base": 95.2,
+        "prosaic_penalty": 0.0,
+        "rare_penalty": 0.0,
+        "ai_penalty": 1.1,
+        "total_penalty": 1.1,
+        "net": 94.1
+      },
+      "strengths": "以含蓄典雅的詩家語重寫冬日寄遠，徹底洗去 R50 的白話直白：「電訊爭馳音反促，輕箋細摺意猶溫」「苦語臨封終未落，聊書簷外菊初黃」「手鬆一紙沉幽腹，念逐千山赴遠舟」，零生僻字、零淺露。",
+      "weaknesses": "四首情緒整體偏溫厚懷遠（AI 微扣 1.1）。",
+      "elimination_reason": "v2.0 終局季軍（94.1 分）：以「苦語臨封終未落，聊書簷外菊初黃」示範何謂真正的含蓄留白與雅俗共賞。",
+      "status": "surviving",
+      "rank": 3,
+      "eliminated_round": null
+    },
+    {
+      "id": "R58",
+      "title": "《基隆河口冬霧看潮四首》",
+      "type": 5,
+      "origin": "v2.0 高詩質零僻字專題",
+      "preface": "冬霧立基隆河口，看潮汐吐納、沙洲白鷺與遠橋車火。成五律四首。",
+      "poems": [
+        {
+          "subtitle": "其一・平霧",
+          "rhyme": "上平一東",
+          "lines": [
+            "寒潮平岸闊",
+            "大霧合江東",
+            "遠嶼迷青靄",
+            "孤橋隱半空",
+            "蘆花垂露白",
+            "水氣映燈紅",
+            "立久衣初濕",
+            "清鐘落雨中"
+          ]
+        },
+        {
+          "subtitle": "其二・沙洲白鷺",
+          "rhyme": "下平八庚",
+          "lines": [
+            "水退寒沙出",
+            "孤禽立影清",
+            "長翎分霧色",
+            "細步踏潮聲",
+            "岸遠人蹤絕",
+            "天低海氣平",
+            "忽驚飛翼起",
+            "一點破空明"
+          ]
+        },
+        {
+          "subtitle": "其三・遠橋車燈",
+          "rhyme": "下平二蕭",
+          "lines": [
+            "暮色沉雙岸",
+            "長橋隱半腰",
+            "車流連火練",
+            "水影碎星搖",
+            "動靜憑川隔",
+            "行藏向夜消",
+            "不知歸客急",
+            "浪裡一燈遙"
+          ]
+        },
+        {
+          "subtitle": "其四・回望",
+          "rhyme": "下平十二侵",
+          "lines": [
+            "二水交流處",
+            "蒼茫暮氣沉",
+            "風回千頃浪",
+            "雲壓萬山陰",
+            "世事隨潮長",
+            "孤懷對岸深",
+            "歸程無數點",
+            "燈火照寒林"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 25.0,
+        "craft": 23.4,
+        "depth": 18.4,
+        "structure": 13.5,
+        "vision": 12.6,
+        "base": 92.9,
+        "prosaic_penalty": 0.0,
+        "rare_penalty": 0.0,
+        "ai_penalty": 1.5,
+        "total_penalty": 1.5,
+        "net": 91.4
+      },
+      "strengths": "純粹唐人景語功力與以景結情：「忽驚飛翼起，一點破空明」「不知歸客急，浪裡一燈遙」，全篇零生僻字、零白話。",
+      "weaknesses": "河口冬霧白鷺題材較近傳統山水，當代視角新意較斂（AI 扣 1.5）。",
+      "elimination_reason": "景語清絕（淨分 91.4），唯在 93.8+ 超精英池中以題材新意略遜而淘汰。",
+      "status": "eliminated",
+      "rank": null,
+      "eliminated_round": 58
+    },
+    {
+      "id": "R59",
+      "title": "《重慶南路舊書街改肆四首》",
+      "type": 7,
+      "origin": "v2.0 高詩質零僻字專題",
+      "preface": "步過重慶南路舊書街，昔時書城多已易額為旅舍商號，獨餘老肆孤燈。賦七律四首。",
+      "poems": [
+        {
+          "subtitle": "其一・易額",
+          "rhyme": "下平七陽",
+          "lines": [
+            "百年書巷換新裝",
+            "錦額高懸旅肆堂",
+            "昔日門庭喧墨氣",
+            "今朝樓閣散茶香",
+            "磚痕尚辨前賢號",
+            "地貴難容舊卷長",
+            "莫笑寒儒猶駐足",
+            "殘牌半面映斜陽"
+          ]
+        },
+        {
+          "subtitle": "其二・清倉",
+          "rhyme": "上平十灰",
+          "lines": [
+            "半價紅箋貼壁來",
+            "連箱故籍滿階堆",
+            "千秋史筆同塵積",
+            "一代詞華雜市埃",
+            "少客翻看頻問折",
+            "老商低首暗生哀",
+            "誰知此去書燈滅",
+            "只剩遊人踏雨回"
+          ]
+        },
+        {
+          "subtitle": "其三・僅存老肆",
+          "rhyme": "下平八庚",
+          "lines": [
+            "十家今剩一燈明",
+            "窄肆猶聞紙頁聲",
+            "木架排山遮午暑",
+            "孤檯積卷閱陰晴",
+            "時人競逐螢屏影",
+            "老主長留墨韻清",
+            "豈與豪商爭寸土",
+            "微光仍護滿城名"
+          ]
+        },
+        {
+          "subtitle": "其四・過街感懷",
+          "rhyme": "上平十一真",
+          "lines": [
+            "騎樓步盡見煙塵",
+            "過客誰懷捧卷人",
+            "旅舍燈明迎遠賈",
+            "書聲漸歇冷前津",
+            "一城浮利翻新局",
+            "幾頁殘編守故真",
+            "偶向迴廊尋舊字",
+            "霓虹閃處換陽春"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 25.0,
+        "craft": 23.8,
+        "depth": 18.4,
+        "structure": 13.7,
+        "vision": 13.8,
+        "base": 94.7,
+        "prosaic_penalty": 0.0,
+        "rare_penalty": 0.0,
+        "ai_penalty": 1.3,
+        "total_penalty": 1.3,
+        "net": 93.4
+      },
+      "strengths": "記錄重慶南路書街變遷，兼具 R10 文化反諷卻完全零生僻字：「昔日門庭喧墨氣，今朝樓閣散茶香」「千秋史筆同塵積，一代詞華雜市埃」「豈與豪商爭寸土，微光仍護滿城名」。",
+      "weaknesses": "其一、其四皆採「新旅舍／霓虹對照舊書肆」結構，略有對稱設計感（AI 扣 1.3）。",
+      "elimination_reason": "文化批判與雅度兼具（淨分 93.4），惜遇 93.8+ 終局高牆而未能晉級前六。",
+      "status": "eliminated",
+      "rank": null,
+      "eliminated_round": 59
+    },
+    {
+      "id": "R60",
+      "title": "《秋夜獨坐高架橋畔四首》",
+      "type": 5,
+      "origin": "v2.0 高詩質零僻字專題",
+      "preface": "秋夜獨坐城中高架橋畔，望車河綿延與隔巷千窗燈火，感受都會孤寂。作五律四首。",
+      "poems": [
+        {
+          "subtitle": "其一・車河",
+          "rhyme": "下平一先",
+          "lines": [
+            "高梁橫夜色",
+            "燈水湧窗前",
+            "赤尾連千點",
+            "銀光破萬煙",
+            "奔馳忘歲月",
+            "喧雜隔雲天",
+            "靜看長河過",
+            "誰知客未眠"
+          ]
+        },
+        {
+          "subtitle": "其二・萬窗",
+          "rhyme": "下平七陽",
+          "lines": [
+            "隔巷高樓密",
+            "千窗各一方",
+            "明燈浮暗壁",
+            "冷氣滲秋涼",
+            "近影偏無語",
+            "鄰心不可量",
+            "何須愁萬里",
+            "咫尺即他鄉"
+          ]
+        },
+        {
+          "subtitle": "其三・橋下風",
+          "rhyme": "上平十四寒",
+          "lines": [
+            "巨柱擎空穩",
+            "穿風過石欄",
+            "微塵隨影舞",
+            "落葉貼階乾",
+            "獨坐知宵永",
+            "孤懷覺露寒",
+            "行車聲漸少",
+            "一月照林端"
+          ]
+        },
+        {
+          "subtitle": "其四・歸巷",
+          "rhyme": "下平十一尤",
+          "lines": [
+            "起立衣猶冷",
+            "歸途入暗秋",
+            "高燈垂遠影",
+            "薄霧繞孤樓",
+            "世事多歧路",
+            "清霄且暫留",
+            "明朝仍赴市",
+            "一念付江流"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 25.0,
+        "craft": 23.2,
+        "depth": 18.2,
+        "structure": 13.4,
+        "vision": 13.2,
+        "base": 93.0,
+        "prosaic_penalty": 0.0,
+        "rare_penalty": 0.0,
+        "ai_penalty": 1.6,
+        "total_penalty": 1.6,
+        "net": 91.4
+      },
+      "strengths": "其二寫都會隔巷孤寂堪稱絕唱：「近影偏無語，鄰心不可量。何須愁萬里，咫尺即他鄉」，零生僻字、凝練切題。",
+      "weaknesses": "其三、其四「獨坐知宵永」「一念付江流」轉回較傳統夜坐範式（AI 扣 1.6）。",
+      "elimination_reason": "單首警句極高（淨分 91.4），但全組均勻度不及 93.8+ 前六強，當輪淘汰。",
+      "status": "eliminated",
+      "rank": null,
+      "eliminated_round": 60
+    },
+    {
+      "id": "R61",
+      "title": "《艋舺青石巷遇修傘老翁四首》",
+      "type": 7,
+      "origin": "v2.0 高詩質零僻字專題",
+      "preface": "驟雨過艋舺舊巷，見白髮老翁於矮簷燈下修傘接骨縫布，有感惜物之道。賦七律四首。",
+      "poems": [
+        {
+          "subtitle": "其一・簷下小攤",
+          "rhyme": "上平四支",
+          "lines": [
+            "驟雨斜侵古巷時",
+            "矮簷燈下白頭師",
+            "一箱鐵骨藏殘件",
+            "半案銀針引細絲",
+            "破布翻成雲錦樣",
+            "彎條扶作舊圓姿",
+            "行人急避長街濕",
+            "小駐微棚託巧醫"
+          ]
+        },
+        {
+          "subtitle": "其二・接骨補針",
+          "rhyme": "下平八庚",
+          "lines": [
+            "指繭摩挲鐵骨輕",
+            "雙鉗細轉極分明",
+            "穿針不借銀燈亮",
+            "辨隙全憑老眼精",
+            "破蓋經風原易折",
+            "神工補缺自難傾",
+            "忽開一傘如花展",
+            "頓覺簷邊雨勢平"
+          ]
+        },
+        {
+          "subtitle": "其三・惜物問世",
+          "rhyme": "下平十一尤",
+          "lines": [
+            "大肆新篷價易求",
+            "微傷便棄滿街溝",
+            "誰知十指縫殘日",
+            "尚護千人渡冷秋",
+            "巧物朝生還暮壞",
+            "古風今世幾家留",
+            "休嫌小費酬勞薄",
+            "一片慈陰抵萬樓"
+          ]
+        },
+        {
+          "subtitle": "其四・撐傘歸去",
+          "rhyme": "上平一東",
+          "lines": [
+            "付資攜傘入煙中",
+            "半巷斜風拂面東",
+            "舊布重張聲更穩",
+            "新針細密雨難通",
+            "回眸白髮垂簷下",
+            "舉步長街映晚紅",
+            "世路飄搖誰可倚",
+            "清陰一柄破迷濛"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 25.0,
+        "craft": 24.1,
+        "depth": 18.8,
+        "structure": 13.8,
+        "vision": 13.5,
+        "base": 95.2,
+        "prosaic_penalty": 0.0,
+        "rare_penalty": 0.0,
+        "ai_penalty": 1.2,
+        "total_penalty": 1.2,
+        "net": 94.0
+      },
+      "strengths": "比肩 R13 的匠藝理趣與庶民溫度，且完全零生僻字：「破蓋經風原易折，神工補缺自難傾」「巧物朝生還暮壞，古風今世幾家留」「休嫌小費酬勞薄，一片慈陰抵萬樓」。",
+      "weaknesses": "老職人惜物主題與 R13 略有精神呼應（AI 微扣 1.2）。",
+      "elimination_reason": "v2.0 終局第 4 名（94.0 分）：與 R13 並列 94.0，憑零生僻字、零淺露的極致雅俗共賞穩居前六。",
+      "status": "surviving",
+      "rank": 4,
+      "eliminated_round": null
+    },
+    {
+      "id": "R62",
+      "title": "《冬日過空校聽風四首》",
+      "type": 5,
+      "origin": "v2.0 高詩質零僻字專題",
+      "preface": "冬日過舊城併班空校，操場白線漸淡、廊前小鏡照見白髮，唯聞傍晚巷中一聲初啼。作五律四首。",
+      "poems": [
+        {
+          "subtitle": "其一・空場",
+          "rhyme": "下平七陽",
+          "lines": [
+            "歲晚臨空校",
+            "長門鎖夕陽",
+            "舊鈴懸不響",
+            "高樹立微涼",
+            "白線消泥徑",
+            "青苔上短牆",
+            "穿風猶似昔",
+            "無復讀書郎"
+          ]
+        },
+        {
+          "subtitle": "其二・空窗",
+          "rhyme": "上平十一真",
+          "lines": [
+            "列案臨窗冷",
+            "空堂積素塵",
+            "畫圖垂舊壁",
+            "細草蔓階頻",
+            "昔日喧聲遠",
+            "今朝鳥雀親",
+            "廊前餘小鏡",
+            "照見白頭人"
+          ]
+        },
+        {
+          "subtitle": "其三・鞦韆",
+          "rhyme": "下平一先",
+          "lines": [
+            "鐵索垂荒圃",
+            "雙繩靜不牽",
+            "曾承輕笑起",
+            "今共冷雲懸",
+            "日落搖微影",
+            "霜侵鏽昔年",
+            "一園寒木在",
+            "猶自對晴天"
+          ]
+        },
+        {
+          "subtitle": "其四・傍晚過巷",
+          "rhyme": "上平十三元",
+          "lines": [
+            "出校行深巷",
+            "鄰燈映石門",
+            "樓高多靜戶",
+            "街闊少童喧",
+            "老樹猶生葉",
+            "寒枝尚護根",
+            "忽聞啼一響",
+            "清夜覺微溫"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 25.0,
+        "craft": 23.8,
+        "depth": 19.2,
+        "structure": 13.8,
+        "vision": 13.6,
+        "base": 95.4,
+        "prosaic_penalty": 0.0,
+        "rare_penalty": 0.0,
+        "ai_penalty": 0.9,
+        "total_penalty": 0.9,
+        "net": 94.5
+      },
+      "strengths": "全篇不喊一句「少子／房價」口號，純以五律比興留白寫盡時代靜痛與微光：「白線消泥徑，青苔上短牆」「廊前餘小鏡，照見白頭人」「鐵索垂荒圃，雙繩靜不牽。曾承輕笑起，今共冷雲懸」「忽聞啼一響，清夜覺微溫」，零生僻字、零淺露。",
+      "weaknesses": "其二「昔日／今朝」微帶古典對照痕跡（AI 微扣 0.9）。",
+      "elimination_reason": "v2.0 63 輪總冠軍（94.5 分）：零生僻字、零白話氣，以「廊前餘小鏡，照見白頭人」與「忽聞啼一響，清夜覺微溫」立下當代五律含蓄比興標竿。",
+      "status": "surviving",
+      "rank": 1,
+      "eliminated_round": null
+    },
+    {
+      "id": "R63",
+      "title": "《歲暮登觀音山望臺北盆地四首》",
+      "type": 7,
+      "origin": "v2.0 高詩質零僻字專題",
+      "preface": "歲暮獨登觀音山，俯瞰淡水河、基隆河合流與盆地萬燈初上，暮歸入城。賦七律四首。",
+      "poems": [
+        {
+          "subtitle": "其一・石階登覽",
+          "rhyme": "上平一東",
+          "lines": [
+            "歲暮攀梯向海東",
+            "半山寒竹捲清風",
+            "回看萬井收煙底",
+            "直覺千帆出霧中",
+            "峽口雲開分碧浪",
+            "城腰日落染晴空",
+            "登高莫問浮沉事",
+            "一望江天勢已雄"
+          ]
+        },
+        {
+          "subtitle": "其二・俯瞰雙河",
+          "rhyme": "下平七陽",
+          "lines": [
+            "淡江西去接蒼茫",
+            "二水交迴繞岸長",
+            "鐵道連雲穿市過",
+            "高樓疊翠映霞光",
+            "昔年舟楫歸圖誌",
+            "此日車輪滿夕陽",
+            "靜看盆城如掌大",
+            "興衰盡付一川涼"
+          ]
+        },
+        {
+          "subtitle": "其三・萬燈初上",
+          "rhyme": "下平八庚",
+          "lines": [
+            "暮色初沉萬井明",
+            "星河倒瀉滿盆城",
+            "樓臺競耀金銀氣",
+            "巷陌潛藏冷暖情",
+            "一盞孤輝分苦樂",
+            "千窗遠火共陰晴",
+            "山巔未染人間熱",
+            "坐待松濤送晚聲"
+          ]
+        },
+        {
+          "subtitle": "其四・下山入城",
+          "rhyme": "上平十一真",
+          "lines": [
+            "拂露徐行下古津",
+            "回頭嶺月已隨人",
+            "高林宿鳥寒猶警",
+            "遠渡燈微霧漸新",
+            "縱使登臨知世小",
+            "終須俯首入紅塵",
+            "明朝又向煙波去",
+            "尚記山風護此身"
+          ]
+        }
+      ],
+      "scores": {
+        "meter": 25.0,
+        "craft": 23.4,
+        "depth": 18.2,
+        "structure": 13.7,
+        "vision": 13.2,
+        "base": 93.5,
+        "prosaic_penalty": 0.0,
+        "rare_penalty": 0.0,
+        "ai_penalty": 1.5,
+        "total_penalty": 1.5,
+        "net": 92.0
+      },
+      "strengths": "歲暮登高俯瞰雙河盆地，氣勢開闊收束全篇：「星河倒瀉滿盆城」「縱使登臨知世小，終須俯首入紅塵」，零生僻字。",
+      "weaknesses": "登高望城結構與傳統歲暮登覽較近（AI 扣 1.5）。",
+      "elimination_reason": "氣象宏朗（淨分 92.0），作為壓軸收尾極具餘韻，唯依客觀高門檻（93.9）不破例留榜。",
+      "status": "eliminated",
+      "rank": null,
+      "eliminated_round": 63
     }
   ]
 };

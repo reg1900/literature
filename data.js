@@ -1,6 +1,6 @@
 window.POETRY_DATA = {
   "meta": {
-    "title": "臺北文學獎・古典律詩組詩 20 輪自寫自評演化檔案",
+    "title": "古典律詩組詩 20 輪自寫自評演化檔案",
     "subtitle": "對標第 25–28 屆官方《決審會議紀錄》評審標準｜含 AI 味扣分、格律檢核與末位淘汰紀錄",
     "completed_rounds": 20,
     "total_sets": 26,

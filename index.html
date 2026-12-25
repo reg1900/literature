@@ -593,7 +593,9 @@
               <th>本輪新增作品（淨分）</th>
               <th>本輪淘汰作品（第 7 名）</th>
               <th class="num">基礎分</th>
-              <th class="num">AI 扣分</th>
+              <th class="num">淺露</th>
+              <th class="num">生僻</th>
+              <th class="num">AI 味</th>
               <th class="num">最終淨分</th>
               <th>被淘汰的主要理由</th>
             </tr>
@@ -619,30 +621,33 @@
       <div class="rubric-grid">
         <div class="rubric-box">
           <h3 class="serif">1. 格律與聲韻（25 分）</h3>
-          <p>嚴守《平水韻》與近體律詩法度：四首全換韻、精確檢核入聲字、絕不容許出韻、押仄韻、三平尾、奇數句收平、孤平、四連仄或單首重字。</p>
+          <p>嚴守《平水韻》與近體律詩法度：四首全換韻、精確核對入聲字、絕不容許出韻、押仄韻、三平尾、奇數句收平、孤平、四連仄或單首重字。</p>
         </div>
         <div class="rubric-box">
-          <h3 class="serif">2. 實虛相生與在地性（25 分）</h3>
-          <p>對標顏崑陽教授「實中有虛、虛中有實」原則：須具備具體真實的臺北生活座標與當代感，避免純寫景如旅遊手冊，亦避免空泛不著地的想像臺北。</p>
+          <h3 class="serif">2. 詩家語與鍊字對仗（25 分）</h3>
+          <p><strong>反「大白話」核心防線：</strong>檢核意象密度、動詞錘鍊、對仗工穩與古典句法凝練度。僅將現代散文白話切成五七字押韻者，此項絕不給高分。</p>
         </div>
         <div class="rubric-box">
-          <h3 class="serif">3. 組詩布陣與章法（20 分）</h3>
-          <p>對標普義南教授「律詩重視布陣嚴密，嚴整之中見流動」：四首須有時間、空間或情感的必然推進，不可各自孤立，亦不可為湊四首而重複鋪衍。</p>
+          <h3 class="serif">3. 實虛相生與含蓄餘韻（20 分）</h3>
+          <p>對標顏崑陽「實中有虛」與林淑貞「迂迴含蓄、以景結情」：重言外之意與比興轉折；把情緒一次說破、直白催淚或口號說教者扣分。</p>
         </div>
         <div class="rubric-box">
-          <h3 class="serif">4. 煉字對仗與雅俗（15 分）</h3>
-          <p>頷頸聯對仗自然工整；現代都市名詞須典雅轉譯，避開打油俗氣（如「垃圾桶味稠」）與過度濃縮生造詞（王偉勇點名禁忌）。</p>
+          <h3 class="serif">4. 組詩布陣與題材視野（30 分）</h3>
+          <p>布陣（15 分）重四首有機流動、不硬湊；視野（15 分）重真實在地生活與歷史厚度，絕不因特定熱門關鍵字給予偏心加權。</p>
         </div>
         <div class="rubric-box">
-          <h3 class="serif">5. 詩境餘韻與深度（15 分）</h3>
-          <p>對標李建崑六字訣與王文進比興傳統：重視真摯生命體感、歷史縱深、以景結情與言外餘味，而非直白吶喊滄桑。</p>
-        </div>
-        <div class="rubric-box">
-          <h3 class="serif">⚠️ AI 味扣分（0 ～ -15 分）</h3>
+          <h3 class="serif">⚠️ 雙向客觀扣分（防過白・防過僻）</h3>
           <ul>
-            <li><strong>模板複製型（-8 ~ -15）</strong>：反覆「最是／唯有」尾聯、跨首撞句、單韻死磕。</li>
-            <li><strong>高階文藝型（-4 ~ -9）</strong>：高頻憂鬱詞簇（殘舊昏寒渺茫）、四首標準昇華結尾、空腔寫景。</li>
-            <li><strong>輕度結構工整（-1 ~ -3.5）</strong>：四首過於對稱的今昔排比或微問作結。</li>
+            <li><strong>淺露／散文化扣分（0 ～ -8）</strong>：專打白話切句、口語直說、直白煽情與口號感。</li>
+            <li><strong>生僻字／怪詞扣分（0 ～ -5）</strong>：逐字掃描冷僻字（如 堞、牖、糗、縑、媼、鼯 等）與怪造縮寫（如 玻戶），適度扣分以守「雅俗共賞」。</li>
+          </ul>
+        </div>
+        <div class="rubric-box">
+          <h3 class="serif">🤖 AI 味／模板感扣分（0 ～ -12）</h3>
+          <ul>
+            <li><strong>模板複製型（-8 ~ -12）</strong>：反覆「最是／唯有」尾聯、跨首撞句、單韻死磕。</li>
+            <li><strong>高階文藝型（-3 ~ -8.5）</strong>：高頻憂鬱安全牌堆疊、四首標準昇華或對稱微問結尾。</li>
+            <li><strong>反分數通膨紀律</strong>：所有 56 組站在同一天平盲評，頂尖佳作落在 92–94.5 分區間，不再虛胖至 98 分。</li>
           </ul>
         </div>
       </div>
@@ -691,7 +696,7 @@
       <div class="kpi" style="cursor:pointer" onclick="openModal('${champ.id}')">
         <div class="kpi-label">第 ${D.meta.completed_rounds} 輪總冠軍（點看全文）</div>
         <div class="kpi-val accent serif" style="font-size:17px">${champ.id} ${champ.title}</div>
-        <div class="kpi-sub">淨分 ${champ.scores.net.toFixed(1)}（基礎 ${champ.scores.base.toFixed(1)} / AI -${champ.scores.ai_penalty.toFixed(1)}）</div>
+        <div class="kpi-sub">淨分 ${champ.scores.net.toFixed(1)}（基礎 ${champ.scores.base.toFixed(1)} / 總扣 -${champ.scores.total_penalty.toFixed(1)}）</div>
       </div>
     `;
 
@@ -805,16 +810,17 @@
             </div>
             <div class="score-pill">
               <div class="score-num">${sc.net.toFixed(1)}</div>
-              <div class="score-sub">基礎 ${sc.base.toFixed(1)}｜AI -${sc.ai_penalty.toFixed(1)}</div>
+              <div class="score-sub">基礎 ${sc.base.toFixed(1)}｜扣 -${sc.total_penalty.toFixed(1)}</div>
             </div>
           </div>
           <p class="card-preface">${s.preface || s.strengths}</p>
           <p class="preview-couplet serif">${preview}</p>
           <div class="bars">
             <div class="bar-row"><span>格律聲韻</span><div class="bar-track"><div class="bar-fill" style="width:${(sc.meter/25)*100}%"></div></div><span>${sc.meter}/25</span></div>
-            <div class="bar-row"><span>實虛在地</span><div class="bar-track"><div class="bar-fill" style="width:${(sc.reality/25)*100}%"></div></div><span>${sc.reality}/25</span></div>
-            <div class="bar-row"><span>組詩布陣</span><div class="bar-track"><div class="bar-fill" style="width:${(sc.structure/20)*100}%"></div></div><span>${sc.structure}/20</span></div>
-            <div class="bar-row"><span>AI 味扣分</span><div class="bar-track"><div class="bar-fill ai" style="width:${(sc.ai_penalty/15)*100}%"></div></div><span>-${sc.ai_penalty}</span></div>
+            <div class="bar-row"><span>詩家鍊字</span><div class="bar-track"><div class="bar-fill" style="width:${(sc.craft/25)*100}%"></div></div><span>${sc.craft}/25</span></div>
+            <div class="bar-row"><span>實虛含蓄</span><div class="bar-track"><div class="bar-fill" style="width:${(sc.depth/20)*100}%"></div></div><span>${sc.depth}/20</span></div>
+            <div class="bar-row"><span>淺露扣分</span><div class="bar-track"><div class="bar-fill ai" style="width:${(sc.prosaic_penalty/8)*100}%"></div></div><span>-${sc.prosaic_penalty}</span></div>
+            <div class="bar-row"><span>生僻／AI</span><div class="bar-track"><div class="bar-fill ai" style="width:${Math.min(100,((sc.rare_penalty+sc.ai_penalty)/12)*100)}%"></div></div><span>-${(sc.rare_penalty+sc.ai_penalty).toFixed(1)}</span></div>
           </div>
           <div class="card-foot">
             <span>${s.origin}</span>
@@ -843,6 +849,8 @@
           <td>${e.added_id} ${e.added_title} <span style="color:var(--jade);font-weight:700">(${e.added_net.toFixed(1)})</span></td>
           <td><strong>${e.eliminated_id} ${e.eliminated_title}</strong> <span class="type-badge">${e.eliminated_type}律</span></td>
           <td class="num">${e.eliminated_base.toFixed(1)}</td>
+          <td class="num">${e.eliminated_prosaic > 0 ? `<span class="ai-tag">-${e.eliminated_prosaic.toFixed(1)}</span>` : "0.0"}</td>
+          <td class="num">${e.eliminated_rare > 0 ? `<span class="ai-tag">-${e.eliminated_rare.toFixed(1)}</span>` : "0.0"}</td>
           <td class="num"><span class="ai-tag">-${e.eliminated_ai.toFixed(1)}</span></td>
           <td class="num"><strong>${e.eliminated_net.toFixed(1)}</strong></td>
           <td class="reason-cell">${e.reason}</td>
@@ -915,7 +923,7 @@
         </div>
         <h2 class="serif">${s.title}</h2>
         <div style="font-size:14px;color:var(--seal);font-weight:700;margin-bottom:12px;">
-          最終淨分：${sc.net.toFixed(1)} 分（基礎 ${sc.base.toFixed(1)} ＝ 格律 ${sc.meter}＋實虛 ${sc.reality}＋布陣 ${sc.structure}＋煉字 ${sc.diction}＋餘韻 ${sc.resonance}｜AI 味扣 -${sc.ai_penalty}）
+          最終淨分：${sc.net.toFixed(1)} 分（基礎 ${sc.base.toFixed(1)} ＝ 格律 ${sc.meter}＋詩家語 ${sc.craft}＋實虛含蓄 ${sc.depth}＋布陣 ${sc.structure}＋視野 ${sc.vision}｜淺露 -${sc.prosaic_penalty}、生僻 -${sc.rare_penalty}、AI -${sc.ai_penalty}）
         </div>
         ${s.preface ? `<p class="card-preface" style="margin-bottom:16px"><strong>小序：</strong>${s.preface}</p>` : ""}
         ${s.poems.map(p => `

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>古典律詩組詩 63 輪演化與客觀評審檔案</title>
+  <title>古典詩組詩 63 輪演化與歷屆得獎總榜（v2.0）</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@500;600;700;900&display=swap" rel="stylesheet" />
@@ -279,7 +279,13 @@
       color: #7c591e;
     }
     .rank-badge.r1 { background: var(--seal); color: #fff; }
+    .rank-badge.winner { background: linear-gradient(135deg, #b8862b, #8f6216); color: #fff; }
+    .rank-badge.champ { background: linear-gradient(135deg, #9e2a2b, #c58a2a); color: #fff; }
     .rank-badge.elim { background: #ece6dc; color: var(--ink-soft); }
+    .poem-card.is-winner {
+      border-color: rgba(166, 124, 55, 0.55);
+      background: linear-gradient(180deg, #fffdf8 0%, #f9f2e2 100%);
+    }
     .type-badge {
       font-size: 11.5px;
       padding: 2px 8px;
@@ -568,14 +574,36 @@
     </section>
 
     <nav class="tabs" role="tablist">
-      <button class="tab-btn active" data-tab="top6">🏆 存活前六強 (6)</button>
+      <button class="tab-btn active" data-tab="top6">🏆 總排名榜（含歷屆得獎）</button>
+      <button class="tab-btn" data-tab="winners" id="tab-winners">🏅 歷屆得獎作品 (12)</button>
       <button class="tab-btn" data-tab="elims" id="tab-elims">📉 63 輪淘汰全紀錄 (63)</button>
-      <button class="tab-btn" data-tab="archive" id="tab-archive">📚 全 69 組詩集檔案庫 (276 首)</button>
-      <button class="tab-btn" data-tab="rubric">📜 官方評審標準與扣分尺規</button>
+      <button class="tab-btn" data-tab="archive" id="tab-archive">📚 全 81 組詩集總檔案庫 (324 首)</button>
+      <button class="tab-btn" data-tab="rubric">📜 客觀評審標準與扣分尺規</button>
     </nav>
 
     <section class="panel active" id="panel-top6">
+      <div class="toolbar">
+        <input class="search-input" id="overall-search" placeholder="在總排名中搜尋篇名、作者、編號或詩句（如：辛芳薇、鄒丹娜、北城登樓、空校）..." />
+        <button class="chip active" data-ofilter="top10">綜合前十強 (10)</button>
+        <button class="chip" data-ofilter="all">全部總排名 (81)</button>
+        <button class="chip" data-ofilter="evolved6">演化存活前六 (6)</button>
+        <button class="chip" data-ofilter="champions">歷屆冠軍首獎 (3)</button>
+        <button class="chip" data-ofilter="winners">全部歷屆得獎 (12)</button>
+        <button class="chip" data-ofilter="reg">只看律詩 (73)</button>
+      </div>
       <div class="cards-grid" id="top6-grid"></div>
+    </section>
+
+    <section class="panel" id="panel-winners">
+      <div class="toolbar">
+        <input class="search-input" id="win-search" placeholder="搜尋歷屆得獎作者、篇名、屆別或詩句（如：辛芳薇、黃絹文、鄒丹娜、高房價、大安森林公園）..." />
+        <button class="chip active" data-wfilter="all">全部得獎 (12)</button>
+        <button class="chip" data-wfilter="champion">歷屆首獎冠軍 (3)</button>
+        <button class="chip" data-wfilter="27">第 27 屆律詩 (4)</button>
+        <button class="chip" data-wfilter="28">第 28 屆絕句 (4)</button>
+        <button class="chip" data-wfilter="26">第 26 屆絕句 (4)</button>
+      </div>
+      <div class="cards-grid" id="winners-grid"></div>
     </section>
 
     <section class="panel" id="panel-elims">
@@ -607,12 +635,14 @@
 
     <section class="panel" id="panel-archive">
       <div class="toolbar">
-        <input class="search-input" id="arch-search" placeholder="全文檢索 276 首詩句、篇名、韻部或關鍵字（如：空校、北門郵局、修傘、算屏、書街）..." />
-        <button class="chip active" data-afilter="all">全部 (69)</button>
-        <button class="chip" data-afilter="surviving">存活前六 (6)</button>
+        <input class="search-input" id="arch-search" placeholder="全文檢索 324 首詩句、作者、篇名、韻部或關鍵字（如：辛芳薇、北城登樓、空校、北門郵局、修傘）..." />
+        <button class="chip active" data-afilter="all">全部 (81)</button>
+        <button class="chip" data-afilter="winner">歷屆得獎 (12)</button>
+        <button class="chip" data-afilter="surviving">演化前六 (6)</button>
         <button class="chip" data-afilter="eliminated">已淘汰 (63)</button>
-        <button class="chip" data-afilter="7">七言律詩</button>
-        <button class="chip" data-afilter="5">五言律詩</button>
+        <button class="chip" data-afilter="7律">七言律詩</button>
+        <button class="chip" data-afilter="5律">五言律詩</button>
+        <button class="chip" data-afilter="7絕">七言絕句</button>
       </div>
       <div class="cards-grid" id="archive-grid"></div>
     </section>
@@ -647,7 +677,7 @@
           <ul>
             <li><strong>模板複製型（-8 ~ -12）</strong>：反覆「最是／唯有」尾聯、跨首撞句、單韻死磕。</li>
             <li><strong>高階文藝型（-3 ~ -8.5）</strong>：高頻憂鬱安全牌堆疊、四首標準昇華或對稱微問結尾。</li>
-            <li><strong>反分數通膨紀律</strong>：所有 69 組站在同一天平盲評，頂尖佳作落在 92–94.5 分區間，不再虛胖至 98 分。</li>
+            <li><strong>反分數通膨紀律</strong>：所有 81 組（含 12 組歷屆真實得獎作）站在同一天平盲評，真人巔峰首獎達 95.4–95.8，演化頂尖佳作落在 93.9–94.5 分區間，絕不虛胖通膨。</li>
           </ul>
         </div>
       </div>
@@ -662,41 +692,38 @@
   <script src="data.js"></script>
   <script>
     const D = window.POETRY_DATA;
-    const setById = Object.fromEntries(D.all_sets.map(s => [s.id, s]));
+    const allUnified = D.overall_ranking || [...D.all_sets, ...(D.past_winners || [])];
+    const setById = Object.fromEntries(allUnified.map(s => [s.id, s]));
 
     // Header & KPIs
     document.getElementById("hero-title").textContent = D.meta.title;
     document.getElementById("hero-sub").textContent = D.meta.subtitle;
-    document.getElementById("meta-updated").textContent = `資料更新：${D.meta.updated_at}（第 ${D.meta.completed_rounds} 輪完成版）`;
+    document.getElementById("meta-updated").textContent = `資料更新：${D.meta.updated_at}`;
 
     const t0 = D.timeline[0];
     const tLast = D.timeline[D.timeline.length - 1];
-    const champ = D.top6[0];
+    const overallTop = allUnified[0];
+    const evoChamp = D.top6[0];
     document.getElementById("kpi-grid").innerHTML = `
       <div class="kpi">
-        <div class="kpi-label">累計演化輪數</div>
-        <div class="kpi-val">${D.meta.completed_rounds} 輪</div>
-        <div class="kpi-sub">參評 ${D.meta.total_sets} 組／共 ${D.meta.total_poems} 首律詩</div>
+        <div class="kpi-label">總收錄作品規模</div>
+        <div class="kpi-val">${D.meta.grand_total_sets || allUnified.length} 組</div>
+        <div class="kpi-sub">63 輪演化 69 組 ＋ 歷屆得獎 12 組（共 ${D.meta.grand_total_poems || allUnified.length * 4} 首）</div>
       </div>
       <div class="kpi">
-        <div class="kpi-label">六組池平均淨分</div>
+        <div class="kpi-label">演化六組池平均淨分</div>
         <div class="kpi-val jade">${t0.avg_net.toFixed(1)} → ${tLast.avg_net.toFixed(2)}</div>
-        <div class="kpi-sub">累計提升 +${(tLast.avg_net - t0.avg_net).toFixed(2)} 分</div>
+        <div class="kpi-sub">累計提升 +${(tLast.avg_net - t0.avg_net).toFixed(2)} 分｜門檻 ${tLast.cutline_net.toFixed(1)}</div>
       </div>
-      <div class="kpi">
-        <div class="kpi-label">平均 AI 味扣分</div>
-        <div class="kpi-val accent">-${t0.avg_ai.toFixed(2)} → -${tLast.avg_ai.toFixed(2)}</div>
-        <div class="kpi-sub">AI 味顯著降幅 ${Math.round((1 - tLast.avg_ai / t0.avg_ai) * 100)}%</div>
+      <div class="kpi" style="cursor:pointer" onclick="openModal('${overallTop.id}')">
+        <div class="kpi-label">全場總榜第 1 名（點看全文）</div>
+        <div class="kpi-val accent serif" style="font-size:16.5px">${overallTop.author ? overallTop.author + " " : ""}${overallTop.title}</div>
+        <div class="kpi-sub">v2.0 淨分 ${overallTop.scores.net.toFixed(1)}（${overallTop.edition || overallTop.id}・${overallTop.award || ""}）</div>
       </div>
-      <div class="kpi">
-        <div class="kpi-label">目前進榜門檻（第 6 名）</div>
-        <div class="kpi-val">${tLast.cutline_net.toFixed(1)} 分</div>
-        <div class="kpi-sub">初始第 6 名僅 ${t0.cutline_net.toFixed(1)} 分</div>
-      </div>
-      <div class="kpi" style="cursor:pointer" onclick="openModal('${champ.id}')">
-        <div class="kpi-label">第 ${D.meta.completed_rounds} 輪總冠軍（點看全文）</div>
-        <div class="kpi-val accent serif" style="font-size:17px">${champ.id} ${champ.title}</div>
-        <div class="kpi-sub">淨分 ${champ.scores.net.toFixed(1)}（基礎 ${champ.scores.base.toFixed(1)} / 總扣 -${champ.scores.total_penalty.toFixed(1)}）</div>
+      <div class="kpi" style="cursor:pointer" onclick="openModal('${evoChamp.id}')">
+        <div class="kpi-label">63 輪演化總冠軍（總榜第 ${evoChamp.overall_rank} 名）</div>
+        <div class="kpi-val jade serif" style="font-size:16.5px">${evoChamp.id} ${evoChamp.title}</div>
+        <div class="kpi-sub">淨分 ${evoChamp.scores.net.toFixed(1)}（基礎 ${evoChamp.scores.base.toFixed(1)} / 扣 -${evoChamp.scores.total_penalty.toFixed(1)}）</div>
       </div>
     `;
 
@@ -791,20 +818,27 @@
     // Card Builder
     function makeCard(s) {
       const sc = s.scores;
+      const isWin = !!s.is_winner;
       const isTop = s.status === "surviving";
-      const rankBadge = isTop
-        ? `<span class="rank-badge ${s.rank === 1 ? "r1" : ""}">第 ${s.rank} 名</span>`
-        : `<span class="rank-badge elim">第 ${s.eliminated_round} 輪淘汰</span>`;
+      let rankBadge = "";
+      if (isWin) {
+        rankBadge = `<span class="rank-badge ${s.is_champion ? "champ" : "winner"}">總第 ${s.overall_rank} 名｜${s.is_champion ? "🏅 " : ""}${s.edition}${s.award}</span>`;
+      } else if (isTop) {
+        rankBadge = `<span class="rank-badge ${s.rank === 1 ? "r1" : ""}">總第 ${s.overall_rank} 名｜演化第 ${s.rank} 名</span>`;
+      } else {
+        rankBadge = `<span class="rank-badge elim">總第 ${s.overall_rank} 名｜第 ${s.eliminated_round} 輪淘汰</span>`;
+      }
       const p0 = s.poems[0];
       const preview = `${p0.lines[0]}，${p0.lines[1]}。<br/>${p0.lines[2]}，${p0.lines[3]}。`;
+      const formLbl = s.form_label || `${s.type === 7 ? "七" : "五"}言律詩`;
       return `
-        <article class="poem-card ${s.rank === 1 ? "rank-1" : ""}" onclick="openModal('${s.id}')">
+        <article class="poem-card ${s.overall_rank === 1 ? "rank-1" : ""} ${isWin ? "is-winner" : ""}" onclick="openModal('${s.id}')">
           <div class="card-top">
             <div>
               <div class="badge-row">
                 ${rankBadge}
-                <span class="type-badge">${s.id}</span>
-                <span class="type-badge">${s.type}言律詩</span>
+                ${s.author ? `<span class="type-badge">作者：${s.author}</span>` : `<span class="type-badge">${s.id}</span>`}
+                <span class="type-badge">${formLbl}</span>
               </div>
               <h3 class="card-title serif" style="margin-top:8px">${s.title}</h3>
             </div>
@@ -830,8 +864,62 @@
       `;
     }
 
-    // Top 6 render
-    document.getElementById("top6-grid").innerHTML = D.top6.map(makeCard).join("");
+    // Overall Ranking Panel (Tab 1)
+    let oFilter = "top10";
+    function renderOverall() {
+      const q = document.getElementById("overall-search").value.trim().toLowerCase();
+      let list = [...allUnified];
+      if (oFilter === "top10") list = list.slice(0, 10);
+      else if (oFilter === "evolved6") list = list.filter(s => s.status === "surviving");
+      else if (oFilter === "champions") list = list.filter(s => s.is_champion);
+      else if (oFilter === "winners") list = list.filter(s => s.is_winner);
+      else if (oFilter === "reg") list = list.filter(s => (s.form_label || "").includes("律詩"));
+      if (q) {
+        list = list.filter(s => {
+          const poemText = s.poems.map(p => p.subtitle + p.rhyme + p.lines.join("")).join(" ");
+          return `${s.id} ${s.author || ""} ${s.edition || ""} ${s.award || ""} ${s.title} ${s.preface} ${s.strengths} ${poemText}`.toLowerCase().includes(q);
+        });
+      }
+      document.getElementById("top6-grid").innerHTML = list.length
+        ? list.map(makeCard).join("")
+        : `<div style="padding:36px;text-align:center;color:var(--ink-mute);grid-column:1/-1;">查無符合「${q}」的作品。</div>`;
+    }
+    renderOverall();
+    document.getElementById("overall-search").addEventListener("input", renderOverall);
+    document.querySelectorAll("[data-ofilter]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("[data-ofilter]").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        oFilter = btn.dataset.ofilter;
+        renderOverall();
+      });
+    });
+
+    // Dedicated Past Winners Panel (Tab 2)
+    let wFilter = "all";
+    function renderWinners() {
+      const q = document.getElementById("win-search").value.trim().toLowerCase();
+      const list = [...(D.past_winners || [])].filter(s => {
+        if (wFilter === "champion" && !s.is_champion) return false;
+        if ((wFilter === "26" || wFilter === "27" || wFilter === "28") && !(s.edition || "").includes(wFilter)) return false;
+        if (!q) return true;
+        const poemText = s.poems.map(p => p.subtitle + p.rhyme + p.lines.join("")).join(" ");
+        return `${s.author} ${s.edition} ${s.award} ${s.title} ${s.preface} ${s.strengths} ${s.weaknesses} ${poemText}`.toLowerCase().includes(q);
+      });
+      document.getElementById("winners-grid").innerHTML = list.length
+        ? list.map(makeCard).join("")
+        : `<div style="padding:36px;text-align:center;color:var(--ink-mute);grid-column:1/-1;">查無符合「${q}」的歷屆得獎作。</div>`;
+    }
+    renderWinners();
+    document.getElementById("win-search").addEventListener("input", renderWinners);
+    document.querySelectorAll("[data-wfilter]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("[data-wfilter]").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        wFilter = btn.dataset.wfilter;
+        renderWinners();
+      });
+    });
 
     // Eliminations table
     let eFilter = "all";
@@ -868,17 +956,20 @@
       });
     });
 
-    // Archive Gallery
+    // Archive Gallery (all 81 sets)
     let aFilter = "all";
     function renderArchive() {
       const q = document.getElementById("arch-search").value.trim().toLowerCase();
-      const list = [...D.all_sets].sort((a, b) => b.scores.net - a.scores.net).filter(s => {
+      const list = [...allUnified].filter(s => {
+        if (aFilter === "winner" && !s.is_winner) return false;
         if (aFilter === "surviving" && s.status !== "surviving") return false;
         if (aFilter === "eliminated" && s.status !== "eliminated") return false;
-        if ((aFilter === "5" || aFilter === "7") && String(s.type) !== aFilter) return false;
+        if (aFilter === "7律" && s.form_label !== "七言律詩") return false;
+        if (aFilter === "5律" && s.form_label !== "五言律詩") return false;
+        if (aFilter === "7絕" && s.form_label !== "七言絕句") return false;
         if (!q) return true;
         const poemText = s.poems.map(p => p.subtitle + p.rhyme + p.lines.join("")).join(" ");
-        return `${s.id} ${s.title} ${s.preface} ${s.strengths} ${s.weaknesses} ${poemText}`.toLowerCase().includes(q);
+        return `${s.id} ${s.author || ""} ${s.edition || ""} ${s.award || ""} ${s.title} ${s.preface} ${s.strengths} ${s.weaknesses} ${poemText}`.toLowerCase().includes(q);
       });
       document.getElementById("archive-grid").innerHTML = list.length
         ? list.map(makeCard).join("")
@@ -912,20 +1003,31 @@
       const s = setById[id];
       if (!s) return;
       const sc = s.scores;
-      const statusTxt = s.status === "surviving" ? `🏆 存活前六・第 ${s.rank} 名` : `📉 第 ${s.eliminated_round} 輪淘汰`;
+      const formLbl = s.form_label || `${s.type === 7 ? "七" : "五"}言律詩`;
+      const statusTxt = s.is_winner
+        ? `🏅 總榜第 ${s.overall_rank} 名｜${s.edition}${s.award}`
+        : (s.status === "surviving" ? `🏆 總榜第 ${s.overall_rank} 名｜演化存活第 ${s.rank} 名` : `📉 總榜第 ${s.overall_rank} 名｜第 ${s.eliminated_round} 輪淘汰`);
+      const badgeCls = s.is_champion ? "champ" : (s.is_winner ? "winner" : (s.rank === 1 ? "r1" : (s.status === "eliminated" ? "elim" : "")));
+      const formatLines = (lines) => {
+        const rows = [];
+        for (let i = 0; i < lines.length; i += 2) {
+          rows.push(`${lines[i]}，${lines[i + 1] || ""}。`);
+        }
+        return rows.join("<br/>");
+      };
       modalContent.innerHTML = `
         <button class="modal-close" onclick="closeModal()" aria-label="關閉">×</button>
         <div class="badge-row" style="margin-bottom:8px">
-          <span class="rank-badge ${s.rank===1?'r1':(s.status==='eliminated'?'elim':'')}">${statusTxt}</span>
-          <span class="type-badge">${s.id}</span>
-          <span class="type-badge">${s.type}言律詩</span>
+          <span class="rank-badge ${badgeCls}">${statusTxt}</span>
+          ${s.author ? `<span class="type-badge">作者：${s.author}</span>` : `<span class="type-badge">${s.id}</span>`}
+          <span class="type-badge">${formLbl}</span>
           <span class="type-badge">${s.origin}</span>
         </div>
         <h2 class="serif">${s.title}</h2>
         <div style="font-size:14px;color:var(--seal);font-weight:700;margin-bottom:12px;">
-          最終淨分：${sc.net.toFixed(1)} 分（基礎 ${sc.base.toFixed(1)} ＝ 格律 ${sc.meter}＋詩家語 ${sc.craft}＋實虛含蓄 ${sc.depth}＋布陣 ${sc.structure}＋視野 ${sc.vision}｜淺露 -${sc.prosaic_penalty}、生僻 -${sc.rare_penalty}、AI -${sc.ai_penalty}）
+          v2.0 最終淨分：${sc.net.toFixed(1)} 分（基礎 ${sc.base.toFixed(1)} ＝ 格律 ${sc.meter}＋詩家語 ${sc.craft}＋實虛含蓄 ${sc.depth}＋布陣 ${sc.structure}＋視野 ${sc.vision}｜淺露 -${sc.prosaic_penalty}、生僻 -${sc.rare_penalty}、AI／套式 -${sc.ai_penalty}）
         </div>
-        ${s.preface ? `<p class="card-preface" style="margin-bottom:16px"><strong>小序：</strong>${s.preface}</p>` : ""}
+        ${s.preface ? `<p class="card-preface" style="margin-bottom:16px"><strong>小序／附註：</strong>${s.preface}</p>` : ""}
         ${s.poems.map(p => `
           <div class="poem-block">
             <div class="poem-block-head">
@@ -933,17 +1035,14 @@
               <span class="rhyme-tag">${p.rhyme}</span>
             </div>
             <p class="poem-lines serif">
-              ${p.lines[0]}，${p.lines[1]}。<br/>
-              ${p.lines[2]}，${p.lines[3]}。<br/>
-              ${p.lines[4]}，${p.lines[5]}。<br/>
-              ${p.lines[6]}，${p.lines[7]}。
+              ${formatLines(p.lines)}
             </p>
           </div>
         `).join("")}
         <div class="critique-box">
           <p><strong>評審優點：</strong>${s.strengths}</p>
           <p><strong>評審微瑕：</strong>${s.weaknesses}</p>
-          <p><strong>${s.status === "eliminated" ? "淘汰主因" : "現況評註"}：</strong>${s.elimination_reason}</p>
+          <p><strong>${s.status === "eliminated" ? "淘汰主因" : "總榜評註"}：</strong>${s.elimination_reason}</p>
         </div>
       `;
       backdrop.classList.add("open");
